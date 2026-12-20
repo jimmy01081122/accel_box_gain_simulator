@@ -1,0 +1,13 @@
+open loop (arrivals at the recorded t_sent + request latency 0.0 ms), table window all (mean), context split 'DMP', gap model event: 213 requests, 16813 ubatches, 16457 calls
+new conversation break before the first user message (rule 3): start token omp 162; requests with user_break>0: 0
+per-round comparison, 213 rounds:
+  decode (t_done-t_first)    measured   3780.8 s, simulated   3766.6 s (-0.38%); per round % error: median +0.4, p10 -8.8, p90 +11.0; mean abs 7.4%
+  prefill (t_first-t_sent)   measured    593.2 s, simulated    599.1 s (+0.99%); per round % error: median -4.8, p10 -19.1, p90 +10.0; mean abs 10.5%
+  whole round (t_done-t_sent) measured   4374.1 s, simulated   4365.7 s (-0.19%); per round % error: median -1.0, p10 -8.3, p90 +9.9; mean abs 6.6%
+step layer (measured window 1324.6 s, 16755 ubatches; simulated 16813 ubatches):
+  pure decode                                ubatches measured  16008, simulated  16060 (+0.3%); seconds measured    852.9, simulated    853.1
+  mixed (decode + others' 1 prompt token)    ubatches measured    379, simulated    386 (+1.8%); seconds measured     39.4, simulated     40.2
+  reading (n>=2 per sequence)                ubatches measured    368, simulated    367 (-0.3%); seconds measured    188.4, simulated    188.9
+  pure decode ubatches by k (number of decoding sequences): k=1 measured 6328 (192 s) simulated 6284 (190 s); k=2 measured 3792 (169 s) simulated 3940 (176 s); k=3 measured 2334 (145 s) simulated 2323 (144 s); k=4 measured 1486 (119 s) simulated 1488 (119 s); k=5 measured 1060 (99 s) simulated 1038 (97 s); k=6 measured 483 (53 s) simulated 465 (51 s); k=7 measured 166 (21 s) simulated 158 (20 s); k=8 measured 42 (6 s) simulated 46 (6 s); k=9 measured 52 (8 s) simulated 47 (7 s); k=10 measured 120 (20 s) simulated 126 (21 s); k=11 measured 24 (4 s) simulated 26 (5 s); k=12 measured 31 (5 s) simulated 38 (7 s); k=13 measured 18 (3 s) simulated 9 (1 s); k=14 measured 1 (0 s) simulated 1 (0 s); k=15 measured 0 (0 s) simulated 1 (0 s); k=16 measured 71 (9 s) simulated 70 (9 s)
+  decode tokens in pure decode ubatches: measured 40242, simulated 40230; mean k: measured 2.514, simulated 2.505
+  calls (llama_decode)  measured 16402, simulated 16457; calls with decode and reading together: measured 306, simulated 311; reading only: measured 88, simulated 86

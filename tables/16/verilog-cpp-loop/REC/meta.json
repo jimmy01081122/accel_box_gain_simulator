@@ -1,0 +1,274 @@
+{
+  "run_id": "T199-a16-r0.75",
+  "t_zero": "量測開始（暖機結束，barrier 放行）的 CLOCK_MONOTONIC",
+  "t0_monotonic_ns": 4852254468467649,
+  "t_end_monotonic_ns": 4855610234528755,
+  "measure_s": 2400.0,
+  "finish_problem": true,
+  "hard_limit_s": 4800.0,
+  "t_line_monotonic_ns": 4854654468467649,
+  "t_hard_monotonic_ns": 4857054468467649,
+  "agent_end_s": {
+    "0": 3234.834,
+    "1": 3312.463,
+    "2": 2431.96,
+    "3": 3161.26,
+    "4": 3066.556,
+    "5": 2512.56,
+    "6": 2805.59,
+    "7": 3280.447,
+    "8": 2518.974,
+    "9": 2413.014,
+    "10": 2766.685,
+    "11": 3355.766,
+    "12": 2443.347,
+    "13": 2521.455,
+    "14": 2540.536,
+    "15": 2424.493
+  },
+  "completed_after_line": {
+    "0": [
+      "cbv_Prob008_non-integer_data_width_conversion_24to128"
+    ],
+    "1": [
+      "ve2_Prob156_review2015_fancytimer"
+    ],
+    "2": [
+      "cbv_Prob014_sequence_generator"
+    ],
+    "3": [
+      "ve2_Prob116_m2014_q3"
+    ],
+    "4": [
+      "ve2_Prob153_gshare"
+    ],
+    "5": [
+      "ve2_Prob152_lemmings3"
+    ],
+    "6": [
+      "mple_HumanEval_147_get_max_triples"
+    ],
+    "7": [
+      "ve2_Prob054_edgedetect"
+    ],
+    "8": [
+      "ve2_Prob082_lfsr32"
+    ],
+    "9": [
+      "mple_mbpp_578_interleave_lists"
+    ],
+    "10": [
+      "cbv_Prob012_state_machine_overlapping_sequence_detection"
+    ],
+    "11": [
+      "ve2_Prob147_circuit10"
+    ],
+    "12": [
+      "mple_mbpp_261_division_elements"
+    ],
+    "13": [
+      "ve2_Prob133_2014_q3fsm"
+    ],
+    "14": [
+      "mple_mbpp_138_is_Sum_Of_Powers_Of_Two"
+    ],
+    "15": [
+      "ve2_Prob109_fsm1"
+    ]
+  },
+  "problems_completed": {
+    "0": 20,
+    "1": 7,
+    "2": 18,
+    "3": 9,
+    "4": 21,
+    "5": 2,
+    "6": 10,
+    "7": 14,
+    "8": 23,
+    "9": 18,
+    "10": 13,
+    "11": 4,
+    "12": 13,
+    "13": 11,
+    "14": 19,
+    "15": 17
+  },
+  "cut_detail": {},
+  "warmup_s": 120.0,
+  "warmup_actual_s": 158.401,
+  "shared_queue": true,
+  "warmup_queue_ran_out": false,
+  "warmup_list": "/home/USER/workspace/round9/t198/set4/manifest_warm1632.json",
+  "warmup_problems_completed": {
+    "0": [
+      "mple_mbpp_608_bell_Number"
+    ],
+    "1": [
+      "mple_mbpp_59_is_octagonal",
+      "mple_mbpp_567_issort_list"
+    ],
+    "2": [
+      "mple_mbpp_135_hexagonal_num",
+      "mple_mbpp_565_split",
+      "mple_mbpp_171_perimeter_pentagon",
+      "mple_HumanEval_102_choose_num"
+    ],
+    "3": [
+      "mple_mbpp_3_is_not_prime",
+      "mple_mbpp_434_text_match_one",
+      "mple_mbpp_594_diff_even_odd"
+    ],
+    "4": [
+      "mple_mbpp_458_rectangle_area",
+      "mple_mbpp_477_is_lower",
+      "mple_mbpp_436_neg_nos"
+    ],
+    "5": [
+      "mple_mbpp_269_ascii_value",
+      "mple_mbpp_796_return_sum",
+      "mple_mbpp_745_divisible_by_digits"
+    ],
+    "6": [
+      "mple_mbpp_20_is_woodall"
+    ],
+    "7": [
+      "mple_mbpp_404_minimum",
+      "mple_mbpp_293_otherside_rightangle",
+      "mple_mbpp_244_next_Perfect_Square",
+      "mple_HumanEval_150_x_or_y"
+    ],
+    "8": [
+      "mple_mbpp_479_first_Digit",
+      "mple_mbpp_394_check_distinct",
+      "mple_mbpp_388_highest_Power_of_2"
+    ],
+    "9": [
+      "mple_mbpp_397_median_numbers",
+      "mple_mbpp_17_square_perimeter"
+    ],
+    "10": [
+      "mple_mbpp_426_filter_oddnumbers",
+      "mple_mbpp_66_pos_count"
+    ],
+    "11": [
+      "mple_mbpp_420_cube_Sum"
+    ],
+    "12": [
+      "mple_mbpp_62_smallest_num",
+      "mple_mbpp_68_is_Monotonic",
+      "mple_mbpp_88_freq_count"
+    ],
+    "13": [
+      "mple_mbpp_406_find_Parity",
+      "mple_mbpp_598_armstrong_number"
+    ],
+    "14": [
+      "mple_mbpp_593_removezero_ip"
+    ],
+    "15": [
+      "mple_mbpp_113_check_integer",
+      "mple_mbpp_564_count_Pairs"
+    ]
+  },
+  "agents": 16,
+  "endpoint": "http://127.0.0.1:18193",
+  "model": "qwen3.8-flash-next",
+  "max_attempts": 4,
+  "opt_rounds": 1,
+  "max_tokens": 4096,
+  "temperature": 0,
+  "thinking": "off",
+  "verilator_j": 2,
+  "timeouts_s": {
+    "build": 600,
+    "sim": 300,
+    "synth": 30.0
+  },
+  "cores": "8-15",
+  "cut_problem": {},
+  "exhausted_agents": [],
+  "agent_errors": {},
+  "verilator_version": "Verilator 5.053 devel rev v5.052-647-gb1b0142e7 (mod)",
+  "yosys_version": "Yosys 0.66 (git sha1 86f2ddebc, clang++ 11.0.1-2 -fPIC -O3)",
+  "yosys_sv": true,
+  "python": "3.12.3",
+  "keep_build": false,
+  "samples": {
+    "file": "samples.tsv",
+    "period_s": 1.0,
+    "busy_inf_cores": "0-7",
+    "busy_work_cores": "8-15",
+    "gpu": "nvidia-smi utilization.gpu（整數 %，讀取當下）",
+    "busy": "兩組核各自的 (忙 jiffies 加總)/(總 jiffies 加總)，idle 與 iowait 算閒置"
+  },
+  "gpp": {
+    "std": "c++17",
+    "opt": "-O0",
+    "extra": "-w -pipe",
+    "build_timeout_s": 60,
+    "run_timeout_s": 10,
+    "run_mem_mb": 2048,
+    "gpp_version": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "problems_by_lang": {
+      "verilog": 133,
+      "cpp": 379
+    }
+  },
+  "loop_cpu": {
+    "program_start": {
+      "t_monotonic_ns": 4852096011624300,
+      "self_user_s": 0.077624,
+      "self_sys_s": 0.017686,
+      "children_user_s": 0.0,
+      "children_sys_s": 0.0
+    },
+    "warmup_end_measure_start": {
+      "t_monotonic_ns": 4852254468493325,
+      "self_user_s": 1.118344,
+      "self_sys_s": 0.257614,
+      "children_user_s": 38.157867,
+      "children_sys_s": 4.959485
+    },
+    "measure_end": {
+      "t_monotonic_ns": 4855610234706730,
+      "self_user_s": 25.390783,
+      "self_sys_s": 5.820695,
+      "children_user_s": 1236.956398,
+      "children_sys_s": 154.243287
+    }
+  },
+  "warmup_rule": {
+    "each_agent_at_least": 1,
+    "min_s": 120.0,
+    "max_s": 600.0,
+    "extra_manifest": "/home/USER/workspace/round9/t198/set4/manifest_b.json",
+    "order": "shared queue: warm-up list then extra list, in order, no repeats"
+  },
+  "warmup_agents_without_a_completed_problem": {},
+  "warmup_extra_completed": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0,
+    "12": 0,
+    "13": 0,
+    "14": 0,
+    "15": 0
+  },
+  "task": "T-198",
+  "manifest": "/home/USER/workspace/round9/t198/set4/manifest.json",
+  "ratio": 0.75,
+  "program_commit": "e84d08308",
+  "llama": "6f9dfadb66 + R9_STEPREC_END patch (code/6f9dfadb66-stepend); R9_STEPREC=steprec.txt R9_STEPREC_END=1",
+  "server_flags": "-ngl 99 --n-cpu-moe 48 --jinja -c 131072 --load-mode none -np 32 -ub 512 -t 7 --moe-cache-mib 8384 -kvu --moe-cache-cpu-share 0.75 --no-cache-idle-slots -lzm on --metrics; taskset 0-7",
+  "mode": "finish-problem, step end times (R9_STEPREC_END); measure_s=2400 hard_limit_s=4800"
+}

@@ -1,0 +1,25 @@
+=== options_changed (80 columns x 24 rows) ===
+ 加速器效益模擬器
+ 情境選項（workload：omp8comp-loop，4 個 agent）
+ C++/OpenMP 數值運算，只取算力型的題：流體格點（lattice-Boltzmann，lbm）、
+ closest_pi、pixel_hist、spmv、gemv。
+
+  1. 任務核數: [ 兩者都做（8 與 15） ]
+  2. 外部 decode 表: [ （不使用） ]
+  3. 15 核配置: [ 睡眠 ]
+     共用＝15 條執行緒由同時執行的工具分攤；睡眠＝每個工具各 15 條、等待時睡
+     眠。預設為「共用」。
+  4. 推論拖慢表: [ 開 ]
+  5. 拖慢表也套用編譯等段: [ 關 ]
+  6. 執行
+  7. 返回
+
+
+
+
+
+
+
+
+
+ 上下 移動  左右/Enter 改值  數字 跳  ? 說明  q 返回

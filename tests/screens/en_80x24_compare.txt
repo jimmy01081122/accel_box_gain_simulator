@@ -1,0 +1,25 @@
+=== compare (80 columns x 24 rows) ===
+ Accelerator box gain simulator
+ Compare (last 1 runs)
+ Rows marked simulated are estimates, not measurements; only the measured row
+ was measured on the original system.
+
+ YYYY-MM-DD HH:MM:SS  omp8comp-loop 4  [(default)]  measured 1311.8  sim8
+     1317.8  sim15 1182.3  validation error +0.46%  overall speedup 1.115x
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Up/Down/PgUp/PgDn scroll  ? help  q back

@@ -1,0 +1,5 @@
+# extract of a ctest run: only the Start and Test lines (test names and durations); the rest of the log is left out
+    Start 1: json_unit_default
+    Start 2: json_unit_all
+1/2 Test #1: json_unit_default ................   Passed    4.72 sec
+2/2 Test #2: json_unit_all ....................   Passed  102.59 sec

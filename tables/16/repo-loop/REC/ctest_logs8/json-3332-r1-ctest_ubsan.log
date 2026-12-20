@@ -1,0 +1,143 @@
+# extract of a ctest run: only the Start and Test lines (test names and durations); the rest of the log is left out
+      Start  1: download_test_data
+      Start 62: cmake_import_configure
+ 1/71 Test  #1: download_test_data ...........................   Passed    0.17 sec
+      Start 64: cmake_import_minver_configure
+ 2/71 Test #62: cmake_import_configure .......................   Passed    0.19 sec
+      Start 66: cmake_add_subdirectory_configure
+ 3/71 Test #64: cmake_import_minver_configure ................   Passed    0.17 sec
+      Start 68: cmake_fetch_content_configure
+ 4/71 Test #66: cmake_add_subdirectory_configure .............   Passed    0.18 sec
+      Start 70: cmake_target_include_directories_configure
+ 5/71 Test #70: cmake_target_include_directories_configure ...   Passed    0.17 sec
+      Start  2: test-algorithms
+ 6/71 Test  #2: test-algorithms ..............................   Passed    0.00 sec
+      Start  3: test-allocator
+ 7/71 Test  #3: test-allocator ...............................   Passed    0.00 sec
+      Start  4: test-alt-string
+ 8/71 Test  #4: test-alt-string ..............................   Passed    0.00 sec
+      Start  5: test-assert_macro
+ 9/71 Test  #5: test-assert_macro ............................   Passed    0.00 sec
+      Start  6: test-bson
+10/71 Test  #6: test-bson ....................................   Passed    0.01 sec
+      Start  7: test-byte_container_with_subtype
+11/71 Test  #7: test-byte_container_with_subtype .............   Passed    0.00 sec
+      Start  8: test-capacity
+12/71 Test  #8: test-capacity ................................   Passed    0.00 sec
+      Start  9: test-cbor
+13/71 Test #68: cmake_fetch_content_configure ................   Passed    0.51 sec
+      Start 10: test-class_const_iterator
+14/71 Test #10: test-class_const_iterator ....................   Passed    0.00 sec
+      Start 11: test-class_iterator
+15/71 Test #11: test-class_iterator ..........................***Failed    0.00 sec
+      Start 12: test-class_lexer
+16/71 Test #12: test-class_lexer .............................   Passed    0.00 sec
+      Start 13: test-class_parser
+17/71 Test #13: test-class_parser ............................   Passed    0.09 sec
+      Start 14: test-comparison
+18/71 Test #14: test-comparison ..............................   Passed    0.00 sec
+      Start 15: test-concepts
+19/71 Test #15: test-concepts ................................   Passed    0.00 sec
+      Start 16: test-constructor1
+20/71 Test #16: test-constructor1 ............................   Passed    0.01 sec
+      Start 17: test-constructor2
+21/71 Test #17: test-constructor2 ............................   Passed    0.00 sec
+      Start 18: test-convenience
+22/71 Test #18: test-convenience .............................   Passed    0.00 sec
+      Start 19: test-conversions_cpp17
+23/71 Test #19: test-conversions_cpp17 .......................   Passed    0.01 sec
+      Start 20: test-conversions
+24/71 Test #20: test-conversions .............................   Passed    0.01 sec
+      Start 21: test-deserialization
+25/71 Test #21: test-deserialization .........................   Passed    0.01 sec
+      Start 22: test-diagnostics
+26/71 Test #22: test-diagnostics .............................   Passed    0.00 sec
+      Start 23: test-disabled_exceptions
+27/71 Test #23: test-disabled_exceptions .....................   Passed    0.00 sec
+      Start 24: test-element_access1
+28/71 Test #24: test-element_access1 .........................   Passed    0.01 sec
+      Start 25: test-element_access2
+29/71 Test #25: test-element_access2 .........................   Passed    0.01 sec
+      Start 26: test-hash
+30/71 Test #26: test-hash ....................................   Passed    0.00 sec
+      Start 27: test-inspection
+31/71 Test #27: test-inspection ..............................   Passed    7.91 sec
+      Start 28: test-items_cpp17
+32/71 Test #28: test-items_cpp17 .............................   Passed    0.00 sec
+      Start 29: test-items
+33/71 Test #29: test-items ...................................   Passed    0.00 sec
+      Start 30: test-iterators1
+34/71 Test #30: test-iterators1 ..............................   Passed    0.01 sec
+      Start 31: test-iterators2
+35/71 Test #31: test-iterators2 ..............................   Passed    0.02 sec
+      Start 32: test-json_patch
+36/71 Test #32: test-json_patch ..............................   Passed    0.01 sec
+      Start 33: test-json_pointer
+37/71 Test #33: test-json_pointer ............................   Passed    0.00 sec
+      Start 34: test-large_json
+38/71 Test #34: test-large_json ..............................   Passed    6.48 sec
+      Start 35: test-merge_patch
+39/71 Test #35: test-merge_patch .............................   Passed    0.00 sec
+      Start 36: test-meta
+40/71 Test #36: test-meta ....................................   Passed    0.00 sec
+      Start 37: test-modifiers
+41/71 Test #37: test-modifiers ...............................   Passed    0.01 sec
+      Start 38: test-msgpack
+42/71 Test  #9: test-cbor ....................................   Passed   59.54 sec
+      Start 39: test-noexcept
+43/71 Test #39: test-noexcept ................................   Passed    0.00 sec
+      Start 40: test-ordered_json
+44/71 Test #40: test-ordered_json ............................   Passed    0.00 sec
+      Start 41: test-ordered_map
+45/71 Test #41: test-ordered_map .............................   Passed    0.01 sec
+      Start 42: test-pointer_access
+46/71 Test #42: test-pointer_access ..........................   Passed    0.00 sec
+      Start 43: test-readme
+47/71 Test #43: test-readme ..................................   Passed    0.00 sec
+      Start 44: test-reference_access
+48/71 Test #44: test-reference_access ........................   Passed    0.00 sec
+      Start 45: test-regression1_cpp17
+49/71 Test #45: test-regression1_cpp17 .......................   Passed    9.85 sec
+      Start 46: test-regression1
+50/71 Test #38: test-msgpack .................................   Passed   58.12 sec
+      Start 47: test-regression2_cpp17
+51/71 Test #47: test-regression2_cpp17 .......................   Passed    0.00 sec
+      Start 48: test-regression2
+52/71 Test #48: test-regression2 .............................   Passed    0.01 sec
+      Start 49: test-serialization
+53/71 Test #49: test-serialization ...........................   Passed    0.00 sec
+      Start 50: test-testsuites
+54/71 Test #50: test-testsuites ..............................   Passed    0.14 sec
+      Start 51: test-to_chars
+55/71 Test #51: test-to_chars ................................   Passed    0.00 sec
+      Start 52: test-ubjson
+56/71 Test #46: test-regression1 .............................   Passed    9.79 sec
+      Start 53: test-udt
+57/71 Test #53: test-udt .....................................   Passed    0.00 sec
+      Start 54: test-udt_macro
+58/71 Test #54: test-udt_macro ...............................   Passed    0.01 sec
+      Start 55: test-unicode1
+59/71 Test #55: test-unicode1 ................................   Passed    7.95 sec
+      Start 56: test-unicode2
+60/71 Test #52: test-ubjson ..................................   Passed   17.31 sec
+      Start 57: test-unicode3
+61/71 Test #56: test-unicode2 ................................   Passed   11.66 sec
+      Start 58: test-unicode4
+62/71 Test #57: test-unicode3 ................................   Passed   41.92 sec
+      Start 59: test-unicode5
+63/71 Test #59: test-unicode5 ................................   Passed   32.77 sec
+      Start 60: test-user_defined_input
+64/71 Test #60: test-user_defined_input ......................   Passed    0.01 sec
+      Start 61: test-wstring
+65/71 Test #61: test-wstring .................................   Passed    0.00 sec
+      Start 63: cmake_import_build
+66/71 Test #63: cmake_import_build ...........................   Passed    1.24 sec
+      Start 65: cmake_import_minver_build
+67/71 Test #65: cmake_import_minver_build ....................   Passed    1.13 sec
+      Start 67: cmake_add_subdirectory_build
+68/71 Test #67: cmake_add_subdirectory_build .................   Passed    2.01 sec
+      Start 69: cmake_fetch_content_build
+69/71 Test #69: cmake_fetch_content_build ....................   Passed    1.05 sec
+      Start 71: cmake_target_include_directories_build
+70/71 Test #71: cmake_target_include_directories_build .......   Passed    2.30 sec
+71/71 Test #58: test-unicode4 ................................   Passed  138.03 sec

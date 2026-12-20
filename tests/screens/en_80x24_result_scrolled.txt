@@ -1,0 +1,25 @@
+=== result_scrolled (80 columns x 24 rows) ===
+ Accelerator box gain simulator
+ Result: omp8comp-loop, 4 agents
+ Options: config15=shared ext_decode_table=(not used) infer_segments=off
+   inference_table=on task_cores=both (8 and 15)
+
+ Time per part (seconds)
+ Row                                   Total  Prefill   Decode    Tasks
+ measured (original system)           1311.8    223.2   3484.4   1322.5
+ simulated 8-core (validation)        1317.8    211.8   3495.0   1397.2
+ simulated 15-core (estimate)         1182.3    222.8   3855.0    469.7
+ sim. 8-core, recorded order          1327.0    202.5   3448.7   1547.0
+ control: 8-core, 15-thread layout    1243.0    212.0   3643.2    893.9
+ Total = time until all problems are done; prefill, decode and tasks are the
+ times of all agents added up (agent-seconds), not wall-clock time.
+
+ Validation error (simulated vs measured total time): +0.46%
+ Validation (recorded order): total +1.16%, prefill -9.29%, decode -1.02%,
+   tasks +16.97%
+ Overall speedup: 1.115x (estimate)
+ Speedup of the tasks only: 2.975x (estimate)
+
+ Split (the factors multiply to the speedup)
+   15-thread layout: overall 1.060x, tasks only 1.563x
+ Up/Down/PgUp/PgDn scroll  m main menu  ? help  q back

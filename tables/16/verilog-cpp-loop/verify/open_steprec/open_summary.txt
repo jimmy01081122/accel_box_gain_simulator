@@ -1,0 +1,12 @@
+open loop (arrivals at the recorded t_sent + request latency 0.0 ms), table window all (mean), context split 'DMP', gap model event: 355 requests, 17205 ubatches, 16376 calls
+per-round comparison, 355 rounds:
+  decode (t_done-t_first)    measured  42740.1 s, simulated  42372.5 s (-0.86%); per round % error: median -0.5, p10 -4.5, p90 +4.4; mean abs 3.2%
+  prefill (t_first-t_sent)   measured   1244.7 s, simulated   1407.3 s (+13.06%); per round % error: median +0.6, p10 -13.3, p90 +93.2; mean abs 29.0%
+  whole round (t_done-t_sent) measured  43984.8 s, simulated  43779.8 s (-0.47%); per round % error: median +0.2, p10 -4.4, p90 +6.4; mean abs 3.6%
+step layer (measured window 3355.8 s, 16912 ubatches; simulated 17205 ubatches):
+  pure decode                                ubatches measured  15343, simulated  15624 (+1.8%); seconds measured   2546.8, simulated   2551.5
+  mixed (decode + others' 1 prompt token)    ubatches measured    872, simulated    887 (+1.7%); seconds measured    203.0, simulated    206.6
+  reading (n>=2 per sequence)                ubatches measured    697, simulated    694 (-0.4%); seconds measured    464.6, simulated    459.6
+  pure decode ubatches by k (number of decoding sequences): k=1 measured 1347 (43 s) simulated 1265 (40 s); k=2 measured 740 (36 s) simulated 1047 (50 s); k=3 measured 627 (42 s) simulated 581 (39 s); k=4 measured 849 (69 s) simulated 827 (67 s); k=5 measured 1090 (109 s) simulated 1631 (164 s); k=6 measured 1867 (215 s) simulated 1400 (161 s); k=7 measured 386 (50 s) simulated 846 (110 s); k=8 measured 1380 (201 s) simulated 1020 (149 s); k=9 measured 97 (15 s) simulated 3 (0 s); k=10 measured 14 (2 s) simulated 23 (4 s); k=11 measured 56 (10 s) simulated 156 (29 s); k=12 measured 285 (58 s) simulated 191 (39 s); k=13 measured 105 (23 s) simulated 148 (33 s); k=14 measured 336 (79 s) simulated 466 (110 s); k=15 measured 1565 (393 s) simulated 1599 (403 s); k=16 measured 4599 (1200 s) simulated 4421 (1153 s)
+  decode tokens in pure decode ubatches: measured 146675, simulated 146481; mean k: measured 9.560, simulated 9.375
+  calls (llama_decode)  measured 16081, simulated 16376; calls with decode and reading together: measured 736, simulated 750; reading only: measured 2, simulated 2

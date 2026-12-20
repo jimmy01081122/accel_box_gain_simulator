@@ -1,0 +1,41 @@
+=== help_page2 (120 columns x 40 rows) ===
+ Accelerator box gain simulator
+ Help and glossary
+   decode-time table of an external device, with that device taking over decode (token-by-token generation). Everything
+   is computed locally; it never goes online.
+
+ Keys: Up/Down move, Enter selects, Left/Right change an option value, a digit selects that item in a menu (on the
+   options screen it only moves there), PgUp/PgDn scroll, q or Esc goes back or quits, m returns to the main menu
+   (result page), Ctrl-C leaves at once, ? shows this page.
+
+ Terms
+ workload: a kind of agent work, for example writing hardware descriptions, fixing bugs in a C++ project, or running
+   OpenMP numerical code.
+ agents: the number of model agents working at the same time (4, 8, 16, 32).
+ prefill: the time the model spends reading the prompt before it answers.
+ decode: the time the model spends generating the answer token by token; this is the part the external device takes
+   over.
+ tasks: the time the tools the model calls (compile, check, run a program) take.
+ total and parts: the total is the time until all problems are done; prefill, decode and tasks add up the time of
+   every agent (agent-seconds), so the three parts can add up to more than the total.
+ measured: the time really measured on the original system.
+ simulated 8-core / 15-core: recomputed from the stored records, with the tasks taking their solo time on 8 or 15
+   cores times the slowdown of running together. An estimate, not a measurement.
+ validation error: how far the simulated 8-core total time is from the measured total time, (simulated - measured) /
+   measured. The closer to 0, the more the simulator can be trusted for this scenario.
+ overall speedup: the simulated 8-core total time divided by the simulated 15-core total time; with an external
+   decode table it also includes that device taking over decode.
+ speedup of the tasks only: the same ratio for the task part alone (agent-seconds).
+ split: for the workloads omp8mem-loop and omp8comp-loop the speedup is split into factors (15-thread layout,
+   inference slowdown removed, cores 8 to 15; without the inference slowdown table there is no second one) that
+   multiply to the speedup; shown only when available.
+ task cores: 8 = validation only, 15 = estimate only, both = both.
+ 15-core layout: how many threads each tool copy uses on 15 cores (shared = 15 in total shared out over the tools
+   that run at once; sleep = 15 per tool, sleeping while they wait).
+ inference slowdown table: adds the measured effect that tools run slower while inference runs beside them (the
+   default is on).
+ external decode table: a file (columns k, ms, optional ctx) with the time per token of the external device. None =
+   the original system's own table.
+
+ Every simulated number is an estimate; the only measured values are in the measured row.
+ Up/Down/PgUp/PgDn scroll  ? help  q back

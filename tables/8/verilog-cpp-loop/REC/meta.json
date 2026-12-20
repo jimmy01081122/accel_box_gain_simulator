@@ -1,0 +1,192 @@
+{
+  "run_id": "T199-a8-r0.75-2",
+  "t_zero": "量測開始（暖機結束，barrier 放行）的 CLOCK_MONOTONIC",
+  "t0_monotonic_ns": 4814654284335799,
+  "t_end_monotonic_ns": 4816129537635570,
+  "measure_s": 1200.0,
+  "finish_problem": true,
+  "hard_limit_s": 3600.0,
+  "t_line_monotonic_ns": 4815854284335799,
+  "t_hard_monotonic_ns": 4818254284335799,
+  "agent_end_s": {
+    "0": 1295.468,
+    "1": 1233.358,
+    "2": 1296.271,
+    "3": 1284.848,
+    "4": 1206.376,
+    "5": 1299.659,
+    "6": 1475.253,
+    "7": 1202.972
+  },
+  "completed_after_line": {
+    "0": [
+      "cbv_Prob031_johnson_counter"
+    ],
+    "1": [
+      "mple_mbpp_72_dif_Square"
+    ],
+    "2": [
+      "mple_mbpp_408_k_smallest_pairs"
+    ],
+    "3": [
+      "ve2_Prob136_m2014_q6"
+    ],
+    "4": [
+      "mple_mbpp_70_get_equal"
+    ],
+    "5": [
+      "mple_HumanEval_76_is_simple_power"
+    ],
+    "6": [
+      "ve2_Prob151_review2015_fsm"
+    ],
+    "7": [
+      "mple_HumanEval_62_derivative"
+    ]
+  },
+  "problems_completed": {
+    "0": 14,
+    "1": 19,
+    "2": 10,
+    "3": 5,
+    "4": 8,
+    "5": 16,
+    "6": 22,
+    "7": 18
+  },
+  "cut_detail": {},
+  "warmup_s": 120.0,
+  "warmup_actual_s": 161.119,
+  "shared_queue": true,
+  "warmup_queue_ran_out": false,
+  "warmup_list": "/home/USER/workspace/round9/t198/set4/manifest.json",
+  "warmup_problems_completed": {
+    "0": [
+      "mple_mbpp_745_divisible_by_digits"
+    ],
+    "1": [
+      "mple_mbpp_397_median_numbers",
+      "ve2_Prob083_mt2015_q4b"
+    ],
+    "2": [
+      "mple_mbpp_564_count_Pairs",
+      "mple_mbpp_594_diff_even_odd",
+      "mple_mbpp_426_filter_oddnumbers"
+    ],
+    "3": [
+      "mple_mbpp_475_sort_counter",
+      "mple_mbpp_62_smallest_num",
+      "mple_HumanEval_48_is_palindrome"
+    ],
+    "4": [
+      "mple_HumanEval_6_parse_nested_parens",
+      "mple_HumanEval_112_reverse_delete"
+    ],
+    "5": [
+      "mple_HumanEval_102_choose_num",
+      "mple_mbpp_68_is_Monotonic",
+      "mple_mbpp_88_freq_count",
+      "mple_mbpp_439_multiple_to_single"
+    ],
+    "6": [
+      "mple_HumanEval_150_x_or_y",
+      "mple_HumanEval_39_prime_fib",
+      "ve2_Prob037_review2015_count1k"
+    ],
+    "7": [
+      "ve2_Prob148_2013_q2afsm"
+    ]
+  },
+  "agents": 8,
+  "endpoint": "http://127.0.0.1:18193",
+  "model": "qwen3.8-flash-next",
+  "max_attempts": 4,
+  "opt_rounds": 1,
+  "max_tokens": 4096,
+  "temperature": 0,
+  "thinking": "off",
+  "verilator_j": 2,
+  "timeouts_s": {
+    "build": 600,
+    "sim": 300,
+    "synth": 30.0
+  },
+  "cores": "8-15",
+  "cut_problem": {},
+  "exhausted_agents": [],
+  "agent_errors": {},
+  "verilator_version": "Verilator 5.053 devel rev v5.052-647-gb1b0142e7 (mod)",
+  "yosys_version": "Yosys 0.66 (git sha1 86f2ddebc, clang++ 11.0.1-2 -fPIC -O3)",
+  "yosys_sv": true,
+  "python": "3.12.3",
+  "keep_build": false,
+  "samples": {
+    "file": "samples.tsv",
+    "period_s": 1.0,
+    "busy_inf_cores": "0-7",
+    "busy_work_cores": "8-15",
+    "gpu": "nvidia-smi utilization.gpu（整數 %，讀取當下）",
+    "busy": "兩組核各自的 (忙 jiffies 加總)/(總 jiffies 加總)，idle 與 iowait 算閒置"
+  },
+  "gpp": {
+    "std": "c++17",
+    "opt": "-O0",
+    "extra": "-w -pipe",
+    "build_timeout_s": 60,
+    "run_timeout_s": 10,
+    "run_mem_mb": 2048,
+    "gpp_version": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "problems_by_lang": {
+      "verilog": 133,
+      "cpp": 379
+    }
+  },
+  "loop_cpu": {
+    "program_start": {
+      "t_monotonic_ns": 4814493132252710,
+      "self_user_s": 0.063916,
+      "self_sys_s": 0.020653,
+      "children_user_s": 0.0,
+      "children_sys_s": 0.0
+    },
+    "warmup_end_measure_start": {
+      "t_monotonic_ns": 4814654284353868,
+      "self_user_s": 1.110603,
+      "self_sys_s": 0.351699,
+      "children_user_s": 80.170918,
+      "children_sys_s": 6.852167
+    },
+    "measure_end": {
+      "t_monotonic_ns": 4816129537727844,
+      "self_user_s": 12.180384,
+      "self_sys_s": 4.040202,
+      "children_user_s": 651.676643,
+      "children_sys_s": 76.355227
+    }
+  },
+  "warmup_rule": {
+    "each_agent_at_least": 1,
+    "min_s": 120.0,
+    "max_s": 600.0,
+    "extra_manifest": "/home/USER/workspace/round9/t198/set4/manifest_b.json",
+    "order": "shared queue: warm-up list then extra list, in order, no repeats"
+  },
+  "warmup_agents_without_a_completed_problem": {},
+  "warmup_extra_completed": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0
+  },
+  "task": "T-198",
+  "manifest": "/home/USER/workspace/round9/t198/set4/manifest.json",
+  "ratio": 0.75,
+  "program_commit": "e84d08308",
+  "llama": "6f9dfadb66 + R9_STEPREC_END patch (code/6f9dfadb66-stepend); R9_STEPREC=steprec.txt R9_STEPREC_END=1",
+  "server_flags": "-ngl 99 --n-cpu-moe 48 --jinja -c 131072 --load-mode none -np 32 -ub 512 -t 7 --moe-cache-mib 8384 -kvu --moe-cache-cpu-share 0.75 --no-cache-idle-slots -lzm on --metrics; taskset 0-7",
+  "mode": "finish-problem, step end times (R9_STEPREC_END); measure_s=1200 hard_limit_s=3600"
+}

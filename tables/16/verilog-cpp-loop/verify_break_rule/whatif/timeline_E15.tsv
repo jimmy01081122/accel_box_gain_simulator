@@ -1,0 +1,1145 @@
+agent	round	seq	problem	kind	tool	t_start	t_end	dur_s
+0	0	0	mple_HumanEval_24_largest_divisor	prefill		0.006870	21.426092	21.419222
+0	0	0	mple_HumanEval_24_largest_divisor	decode		21.426092	41.383304	19.957212
+0	0	0	mple_HumanEval_24_largest_divisor	task	gpp	41.383304	42.063804	0.680500
+0	1	0	mple_mbpp_279_is_num_decagonal	prefill		42.063804	44.941722	2.877918
+0	1	0	mple_mbpp_279_is_num_decagonal	decode		44.941722	68.420497	23.478775
+0	1	0	mple_mbpp_279_is_num_decagonal	task	gpp	68.420497	69.093797	0.673300
+0	2	0	mple_HumanEval_35_max_element	prefill		69.093797	71.189120	2.095323
+0	2	0	mple_HumanEval_35_max_element	decode		71.189120	151.505171	80.316051
+0	2	0	mple_HumanEval_35_max_element	task	gpp	151.505171	152.208371	0.703200
+0	3	0	mple_mbpp_749_sort_numeric_strings	prefill		152.208371	153.886920	1.678549
+0	3	0	mple_mbpp_749_sort_numeric_strings	decode		153.886920	186.909282	33.022362
+0	3	0	mple_mbpp_749_sort_numeric_strings	task	gpp	186.909282	187.656782	0.747500
+0	4	0	mple_HumanEval_49_modp	prefill		187.656782	189.759526	2.102743
+0	4	0	mple_HumanEval_49_modp	decode		189.759526	239.444115	49.684589
+0	4	0	mple_HumanEval_49_modp	task	gpp	239.444115	240.113015	0.668900
+0	5	0	ve2_Prob107_fsm1s	prefill		240.113015	242.344851	2.231836
+0	5	0	ve2_Prob107_fsm1s	decode		242.344851	340.016905	97.672055
+0	5	0	ve2_Prob107_fsm1s	task	verilator	340.016905	343.914251	3.897346
+0	5	1	ve2_Prob107_fsm1s	task	yosys	343.914251	343.968580	0.054328
+0	6	0	ve2_Prob107_fsm1s	prefill		343.968580	348.474853	4.506273
+0	6	0	ve2_Prob107_fsm1s	decode		348.474853	388.724462	40.249609
+0	6	0	ve2_Prob107_fsm1s	task	verilator	388.724462	392.450262	3.725800
+0	7	0	mple_mbpp_86_centered_hexagonal_number	prefill		392.450262	394.031383	1.581121
+0	7	0	mple_mbpp_86_centered_hexagonal_number	decode		394.031383	422.455058	28.423675
+0	7	0	mple_mbpp_86_centered_hexagonal_number	task	gpp	422.455058	423.122858	0.667800
+0	8	0	mple_mbpp_740_tuple_to_dict	prefill		423.122858	425.074099	1.951240
+0	8	0	mple_mbpp_740_tuple_to_dict	decode		425.074099	481.295589	56.221491
+0	8	0	mple_mbpp_740_tuple_to_dict	task	gpp	481.295589	482.153016	0.857427
+0	9	0	mple_mbpp_627_find_First_Missing	prefill		482.153016	484.285604	2.132588
+0	9	0	mple_mbpp_627_find_First_Missing	decode		484.285604	567.314501	83.028897
+0	9	0	mple_mbpp_627_find_First_Missing	task	gpp	567.314501	568.043301	0.728800
+0	10	0	ve2_Prob053_m2014_q4d	prefill		568.043301	570.977905	2.934605
+0	10	0	ve2_Prob053_m2014_q4d	decode		570.977905	602.764707	31.786802
+0	10	0	ve2_Prob053_m2014_q4d	task	verilator	602.764707	606.522907	3.758200
+0	10	1	ve2_Prob053_m2014_q4d	task	yosys	606.522907	606.579607	0.056700
+0	11	0	ve2_Prob053_m2014_q4d	prefill		606.579607	608.679819	2.100212
+0	11	0	ve2_Prob053_m2014_q4d	decode		608.679819	629.557233	20.877414
+0	11	0	ve2_Prob053_m2014_q4d	task	verilator	629.557233	629.609357	0.052124
+0	12	0	mple_mbpp_264_dog_age	prefill		629.609357	631.501545	1.892188
+0	12	0	mple_mbpp_264_dog_age	decode		631.501545	658.299122	26.797577
+0	12	0	mple_mbpp_264_dog_age	task	gpp	658.299122	658.986722	0.687600
+0	13	0	mple_mbpp_123_amicable_numbers_sum	prefill		658.986722	660.663965	1.677243
+0	13	0	mple_mbpp_123_amicable_numbers_sum	decode		660.663965	727.557967	66.894002
+0	13	0	mple_mbpp_123_amicable_numbers_sum	task	gpp	727.557967	728.335689	0.777722
+0	14	0	mple_mbpp_750_add_tuple	prefill		728.335689	729.858204	1.522515
+0	14	0	mple_mbpp_750_add_tuple	decode		729.858204	764.043093	34.184889
+0	14	0	mple_mbpp_750_add_tuple	task	gpp	764.043093	764.864433	0.821341
+0	15	0	mple_mbpp_592_sum_Of_product	prefill		764.864433	766.606471	1.742038
+0	15	0	mple_mbpp_592_sum_Of_product	decode		766.606471	903.313309	136.706838
+0	15	0	mple_mbpp_592_sum_Of_product	task	gpp	903.313309	904.012109	0.698800
+0	16	0	ve2_Prob099_m2014_q6c	prefill		904.012109	906.668314	2.656205
+0	16	0	ve2_Prob099_m2014_q6c	decode		906.668314	1025.601113	118.932799
+0	16	0	ve2_Prob099_m2014_q6c	task	verilator	1025.601113	1029.381013	3.779900
+0	16	1	ve2_Prob099_m2014_q6c	task	yosys	1029.381013	1029.432413	0.051400
+0	17	0	ve2_Prob099_m2014_q6c	prefill		1029.432413	1031.568785	2.136372
+0	17	0	ve2_Prob099_m2014_q6c	decode		1031.568785	1155.799222	124.230437
+0	17	0	ve2_Prob099_m2014_q6c	task	verilator	1155.799222	1159.666701	3.867479
+0	17	1	ve2_Prob099_m2014_q6c	task	yosys	1159.666701	1159.714108	0.047407
+0	18	0	cbv_Prob012_state_machine_overlapping_sequence_detection	prefill		1159.714108	1163.516173	3.802065
+0	18	0	cbv_Prob012_state_machine_overlapping_sequence_detection	decode		1163.516173	1362.599962	199.083789
+0	18	0	cbv_Prob012_state_machine_overlapping_sequence_detection	task	verilator	1362.599962	1366.375462	3.775501
+0	19	0	cbv_Prob012_state_machine_overlapping_sequence_detection	prefill		1366.375462	1369.312394	2.936931
+0	19	0	cbv_Prob012_state_machine_overlapping_sequence_detection	decode		1369.312394	1560.718597	191.406204
+0	19	0	cbv_Prob012_state_machine_overlapping_sequence_detection	task	verilator	1560.718597	1564.502997	3.784400
+0	20	0	cbv_Prob012_state_machine_overlapping_sequence_detection	prefill		1564.502997	1567.432207	2.929209
+0	20	0	cbv_Prob012_state_machine_overlapping_sequence_detection	decode		1567.432207	1767.367986	199.935780
+0	20	0	cbv_Prob012_state_machine_overlapping_sequence_detection	task	verilator	1767.367986	1771.113586	3.745600
+0	21	0	cbv_Prob012_state_machine_overlapping_sequence_detection	prefill		1771.113586	1774.081596	2.968009
+0	21	0	cbv_Prob012_state_machine_overlapping_sequence_detection	decode		1774.081596	2763.739359	989.657763
+1	0	0	ve2_Prob063_review2015_shiftcount	prefill		0.005001	21.426092	21.421091
+1	0	0	ve2_Prob063_review2015_shiftcount	decode		21.426092	57.041812	35.615720
+1	0	0	ve2_Prob063_review2015_shiftcount	task	verilator	57.041812	60.801412	3.759600
+1	0	1	ve2_Prob063_review2015_shiftcount	task	yosys	60.801412	60.881212	0.079800
+1	1	0	ve2_Prob063_review2015_shiftcount	prefill		60.881212	62.733612	1.852400
+1	1	0	ve2_Prob063_review2015_shiftcount	decode		62.733612	102.981856	40.248244
+1	1	0	ve2_Prob063_review2015_shiftcount	task	verilator	102.981856	106.745617	3.763761
+1	1	1	ve2_Prob063_review2015_shiftcount	task	yosys	106.745617	106.820117	0.074500
+1	2	0	mple_mbpp_99_decimal_to_binary	prefill		106.820117	108.478952	1.658835
+1	2	0	mple_mbpp_99_decimal_to_binary	decode		108.478952	156.335692	47.856739
+1	2	0	mple_mbpp_99_decimal_to_binary	task	gpp	156.335692	157.044792	0.709100
+1	3	0	mple_HumanEval_145_order_by_points	prefill		157.044792	159.229431	2.184640
+1	3	0	mple_HumanEval_145_order_by_points	decode		159.229431	279.412316	120.182884
+1	3	0	mple_HumanEval_145_order_by_points	task	gpp	279.412316	280.188716	0.776400
+1	4	0	mple_HumanEval_145_order_by_points	prefill		280.188716	282.594995	2.406279
+1	4	0	mple_HumanEval_145_order_by_points	decode		282.594995	397.810343	115.215348
+1	4	0	mple_HumanEval_145_order_by_points	task	gpp	397.810343	398.611343	0.801000
+1	5	0	mple_HumanEval_145_order_by_points	prefill		398.611343	400.920382	2.309039
+1	5	0	mple_HumanEval_145_order_by_points	decode		400.920382	512.562145	111.641763
+1	5	0	mple_HumanEval_145_order_by_points	task	gpp	512.562145	513.447677	0.885532
+1	6	0	mple_HumanEval_145_order_by_points	prefill		513.447677	516.871692	3.424014
+1	6	0	mple_HumanEval_145_order_by_points	decode		516.871692	621.349925	104.478233
+1	6	0	mple_HumanEval_145_order_by_points	task	gpp	621.349925	622.116525	0.766600
+1	7	0	ve2_Prob151_review2015_fsm	prefill		622.116525	625.813576	3.697052
+1	7	0	ve2_Prob151_review2015_fsm	decode		625.813576	840.566610	214.753033
+1	7	0	ve2_Prob151_review2015_fsm	task	verilator	840.566610	844.278010	3.711400
+1	8	0	ve2_Prob151_review2015_fsm	prefill		844.278010	847.188319	2.910310
+1	8	0	ve2_Prob151_review2015_fsm	decode		847.188319	1059.281461	212.093142
+1	8	0	ve2_Prob151_review2015_fsm	task	verilator	1059.281461	1063.091575	3.810114
+1	9	0	ve2_Prob151_review2015_fsm	prefill		1063.091575	1066.298719	3.207144
+1	9	0	ve2_Prob151_review2015_fsm	decode		1066.298719	1282.284941	215.986222
+1	9	0	ve2_Prob151_review2015_fsm	task	verilator	1282.284941	1286.331834	4.046893
+1	10	0	ve2_Prob151_review2015_fsm	prefill		1286.331834	1293.288294	6.956460
+1	10	0	ve2_Prob151_review2015_fsm	decode		1293.288294	1810.205325	516.917031
+1	10	0	ve2_Prob151_review2015_fsm	task	verilator	1810.205325	1814.051906	3.846580
+1	11	0	mple_HumanEval_1_separate_paren_groups	prefill		1814.051906	1816.165395	2.113490
+1	11	0	mple_HumanEval_1_separate_paren_groups	decode		1816.165395	1868.337219	52.171824
+1	11	0	mple_HumanEval_1_separate_paren_groups	task	gpp	1868.337219	1869.163281	0.826062
+1	12	0	mple_mbpp_421_concatenate_tuple	prefill		1869.163281	1871.105189	1.941908
+1	12	0	mple_mbpp_421_concatenate_tuple	decode		1871.105189	1945.002977	73.897788
+1	12	0	mple_mbpp_421_concatenate_tuple	task	gpp	1945.002977	1945.729077	0.726100
+1	13	0	ve2_Prob156_review2015_fancytimer	prefill		1945.729077	1949.000523	3.271446
+1	13	0	ve2_Prob156_review2015_fancytimer	decode		1949.000523	2618.463442	669.462919
+1	13	0	ve2_Prob156_review2015_fancytimer	task	verilator	2618.463442	2622.300742	3.837300
+1	14	0	ve2_Prob156_review2015_fancytimer	prefill		2622.300742	2624.967088	2.666345
+1	14	0	ve2_Prob156_review2015_fancytimer	decode		2624.967088	2815.024097	190.057009
+1	14	0	ve2_Prob156_review2015_fancytimer	task	verilator	2815.024097	2818.828397	3.804300
+1	15	0	ve2_Prob156_review2015_fancytimer	prefill		2818.828397	2821.297986	2.469589
+1	15	0	ve2_Prob156_review2015_fancytimer	decode		2821.297986	3249.396704	428.098718
+1	15	0	ve2_Prob156_review2015_fancytimer	task	verilator	3249.396704	3253.196704	3.800000
+1	16	0	ve2_Prob156_review2015_fancytimer	prefill		3253.196704	3255.485809	2.289104
+1	16	0	ve2_Prob156_review2015_fancytimer	decode		3255.485809	3300.678822	45.193014
+1	16	0	ve2_Prob156_review2015_fancytimer	task	verilator	3300.678822	3304.506922	3.828100
+2	0	0	mple_mbpp_764_number_ctr	prefill		0.002499	21.426092	21.423593
+2	0	0	mple_mbpp_764_number_ctr	decode		21.426092	40.181279	18.755187
+2	0	0	mple_mbpp_764_number_ctr	task	gpp	40.181279	41.211679	1.030400
+2	1	0	ve2_Prob077_wire_decl	prefill		41.211679	44.605706	3.394027
+2	1	0	ve2_Prob077_wire_decl	decode		44.605706	76.108300	31.502594
+2	1	0	ve2_Prob077_wire_decl	task	verilator	76.108300	79.860373	3.752073
+2	1	1	ve2_Prob077_wire_decl	task	yosys	79.860373	79.912324	0.051951
+2	2	0	ve2_Prob077_wire_decl	prefill		79.912324	82.759469	2.847145
+2	2	0	ve2_Prob077_wire_decl	decode		82.759469	109.705146	26.945678
+2	2	0	ve2_Prob077_wire_decl	task	verilator	109.705146	113.421286	3.716140
+2	2	1	ve2_Prob077_wire_decl	task	yosys	113.421286	113.460389	0.039103
+2	3	0	mple_HumanEval_20_find_closest_elements	prefill		113.460389	115.974419	2.514031
+2	3	0	mple_HumanEval_20_find_closest_elements	decode		115.974419	260.997569	145.023149
+2	3	0	mple_HumanEval_20_find_closest_elements	task	gpp	260.997569	261.734669	0.737100
+2	4	0	mple_mbpp_6_differ_At_One_Bit_Pos	prefill		261.734669	263.395192	1.660523
+2	4	0	mple_mbpp_6_differ_At_One_Bit_Pos	decode		263.395192	304.358650	40.963458
+2	4	0	mple_mbpp_6_differ_At_One_Bit_Pos	task	gpp	304.358650	305.041250	0.682600
+2	5	0	mple_mbpp_622_get_median	prefill		305.041250	306.776347	1.735097
+2	5	0	mple_mbpp_622_get_median	decode		306.776347	402.558369	95.782022
+2	5	0	mple_mbpp_622_get_median	task	gpp	402.558369	403.300669	0.742300
+2	6	0	mple_mbpp_103_eulerian_num	prefill		403.300669	404.925184	1.624515
+2	6	0	mple_mbpp_103_eulerian_num	decode		404.925184	552.855703	147.930520
+2	6	0	mple_mbpp_103_eulerian_num	task	gpp	552.855703	553.588531	0.732827
+2	7	0	ve2_Prob075_counter_2bc	prefill		553.588531	556.732521	3.143990
+2	7	0	ve2_Prob075_counter_2bc	decode		556.732521	626.361983	69.629462
+2	7	0	ve2_Prob075_counter_2bc	task	verilator	626.361983	630.072907	3.710924
+2	7	1	ve2_Prob075_counter_2bc	task	yosys	630.072907	630.132407	0.059500
+2	8	0	ve2_Prob075_counter_2bc	prefill		630.132407	633.067546	2.935139
+2	8	0	ve2_Prob075_counter_2bc	decode		633.067546	686.154609	53.087063
+2	8	0	ve2_Prob075_counter_2bc	task	verilator	686.154609	689.924909	3.770300
+2	8	1	ve2_Prob075_counter_2bc	task	yosys	689.924909	689.980209	0.055300
+2	9	0	mple_HumanEval_80_is_happy	prefill		689.980209	692.312405	2.332196
+2	9	0	mple_HumanEval_80_is_happy	decode		692.312405	732.368007	40.055602
+2	9	0	mple_HumanEval_80_is_happy	task	gpp	732.368007	733.069832	0.701824
+2	10	0	mple_mbpp_408_k_smallest_pairs	prefill		733.069832	736.322728	3.252896
+2	10	0	mple_mbpp_408_k_smallest_pairs	decode		736.322728	876.589143	140.266415
+2	10	0	mple_mbpp_408_k_smallest_pairs	task	gpp	876.589143	877.394843	0.805700
+2	11	0	mple_mbpp_408_k_smallest_pairs	prefill		877.394843	879.759996	2.365152
+2	11	0	mple_mbpp_408_k_smallest_pairs	decode		879.759996	1019.255470	139.495474
+2	11	0	mple_mbpp_408_k_smallest_pairs	task	gpp	1019.255470	1020.109360	0.853890
+2	12	0	mple_mbpp_408_k_smallest_pairs	prefill		1020.109360	1023.963126	3.853766
+2	12	0	mple_mbpp_408_k_smallest_pairs	decode		1023.963126	1170.606015	146.642889
+2	12	0	mple_mbpp_408_k_smallest_pairs	task	gpp	1170.606015	1171.427315	0.821300
+2	13	0	mple_mbpp_408_k_smallest_pairs	prefill		1171.427315	1174.766372	3.339057
+2	13	0	mple_mbpp_408_k_smallest_pairs	decode		1174.766372	1317.758171	142.991799
+2	13	0	mple_mbpp_408_k_smallest_pairs	task	gpp	1317.758171	1318.540171	0.782000
+2	14	0	mple_mbpp_284_check_element	prefill		1318.540171	1320.205480	1.665309
+2	14	0	mple_mbpp_284_check_element	decode		1320.205480	1544.820308	224.614828
+2	14	0	mple_mbpp_284_check_element	task	gpp	1544.820308	1545.579808	0.759500
+2	15	0	mple_mbpp_284_check_element	prefill		1545.579808	1547.855694	2.275886
+2	15	0	mple_mbpp_284_check_element	decode		1547.855694	1784.180966	236.325273
+2	15	0	mple_mbpp_284_check_element	task	gpp	1784.180966	1785.050198	0.869231
+2	16	0	mple_mbpp_284_check_element	prefill		1785.050198	1787.402075	2.351878
+2	16	0	mple_mbpp_284_check_element	decode		1787.402075	2021.057506	233.655431
+2	16	0	mple_mbpp_284_check_element	task	gpp	2021.057506	2021.818906	0.761400
+2	17	0	mple_mbpp_284_check_element	prefill		2021.818906	2024.092892	2.273986
+2	17	0	mple_mbpp_284_check_element	decode		2024.092892	2250.773246	226.680354
+2	17	0	mple_mbpp_284_check_element	task	gpp	2250.773246	2251.539046	0.765800
+2	18	0	mple_mbpp_607_find_literals	prefill		2251.539046	2253.287108	1.748062
+2	18	0	mple_mbpp_607_find_literals	decode		2253.287108	2293.655963	40.368855
+2	18	0	mple_mbpp_607_find_literals	task	gpp	2293.655963	2295.203263	1.547300
+2	19	0	ve2_Prob109_fsm1	prefill		2295.203263	2297.355808	2.152545
+2	19	0	ve2_Prob109_fsm1	decode		2297.355808	2369.807399	72.451591
+2	19	0	ve2_Prob109_fsm1	task	verilator	2369.807399	2373.553899	3.746500
+2	19	1	ve2_Prob109_fsm1	task	yosys	2373.553899	2373.616699	0.062800
+2	20	0	ve2_Prob109_fsm1	prefill		2373.616699	2375.722510	2.105812
+2	20	0	ve2_Prob109_fsm1	decode		2375.722510	2412.271111	36.548601
+2	20	0	ve2_Prob109_fsm1	task	verilator	2412.271111	2415.976911	3.705800
+3	0	0	mple_mbpp_167_next_power_of_2	prefill		0.001070	21.426092	21.425022
+3	0	0	mple_mbpp_167_next_power_of_2	decode		21.426092	52.525319	31.099227
+3	0	0	mple_mbpp_167_next_power_of_2	task	gpp	52.525319	53.220819	0.695500
+3	1	0	mple_mbpp_274_even_binomial_Coeff_Sum	prefill		53.220819	54.777189	1.556370
+3	1	0	mple_mbpp_274_even_binomial_Coeff_Sum	decode		54.777189	104.183881	49.406692
+3	1	0	mple_mbpp_274_even_binomial_Coeff_Sum	task	gpp	104.183881	104.929338	0.745457
+3	2	0	mple_HumanEval_86_anti_shuffle	prefill		104.929338	108.142937	3.213598
+3	2	0	mple_HumanEval_86_anti_shuffle	decode		108.142937	164.884784	56.741847
+3	2	0	mple_HumanEval_86_anti_shuffle	task	gpp	164.884784	165.597978	0.713194
+3	3	0	mple_mbpp_803_is_perfect_square	prefill		165.597978	169.151655	3.553677
+3	3	0	mple_mbpp_803_is_perfect_square	decode		169.151655	212.200830	43.049175
+3	3	0	mple_mbpp_803_is_perfect_square	task	gpp	212.200830	212.902042	0.701212
+3	4	0	mple_mbpp_422_find_Average_Of_Cube	prefill		212.902042	215.954059	3.052017
+3	4	0	mple_mbpp_422_find_Average_Of_Cube	decode		215.954059	269.520530	53.566471
+3	4	0	mple_mbpp_422_find_Average_Of_Cube	task	gpp	269.520530	270.203830	0.683300
+3	5	0	ve2_Prob144_conwaylife	prefill		270.203830	274.016625	3.812795
+3	5	0	ve2_Prob144_conwaylife	decode		274.016625	487.409119	213.392494
+3	5	0	ve2_Prob144_conwaylife	task	verilator	487.409119	491.340342	3.931223
+3	5	1	ve2_Prob144_conwaylife	task	yosys	491.340342	520.128170	28.787829
+3	6	0	ve2_Prob129_ece241_2013_q8	prefill		520.128170	522.319177	2.191007
+3	6	0	ve2_Prob129_ece241_2013_q8	decode		522.319177	671.542053	149.222876
+3	6	0	ve2_Prob129_ece241_2013_q8	task	verilator	671.542053	671.587753	0.045700
+3	7	0	ve2_Prob129_ece241_2013_q8	prefill		671.587753	674.731731	3.143978
+3	7	0	ve2_Prob129_ece241_2013_q8	decode		674.731731	824.619731	149.888000
+3	7	0	ve2_Prob129_ece241_2013_q8	task	verilator	824.619731	828.522566	3.902835
+3	7	1	ve2_Prob129_ece241_2013_q8	task	yosys	828.522566	828.566946	0.044380
+3	8	0	ve2_Prob129_ece241_2013_q8	prefill		828.566946	831.730445	3.163499
+3	8	0	ve2_Prob129_ece241_2013_q8	decode		831.730445	985.898049	154.167604
+3	8	0	ve2_Prob129_ece241_2013_q8	task	verilator	985.898049	989.664149	3.766100
+3	8	1	ve2_Prob129_ece241_2013_q8	task	yosys	989.664149	989.723349	0.059200
+3	9	0	ve2_Prob065_7420	prefill		989.723349	992.047116	2.323767
+3	9	0	ve2_Prob065_7420	decode		992.047116	1037.758174	45.711058
+3	9	0	ve2_Prob065_7420	task	verilator	1037.758174	1041.514591	3.756417
+3	9	1	ve2_Prob065_7420	task	yosys	1041.514591	1041.566391	0.051800
+3	10	0	ve2_Prob065_7420	prefill		1041.566391	1043.634064	2.067673
+3	10	0	ve2_Prob065_7420	decode		1043.634064	1092.966601	49.332537
+3	10	0	ve2_Prob065_7420	task	verilator	1092.966601	1096.681301	3.714700
+3	10	1	ve2_Prob065_7420	task	yosys	1096.681301	1096.722201	0.040900
+3	11	0	ve2_Prob116_m2014_q3	prefill		1096.722201	1099.191320	2.469119
+3	11	0	ve2_Prob116_m2014_q3	decode		1099.191320	1535.965521	436.774201
+3	11	0	ve2_Prob116_m2014_q3	task	verilator	1535.965521	1539.798088	3.832567
+3	12	0	ve2_Prob116_m2014_q3	prefill		1539.798088	1542.759334	2.961246
+3	12	0	ve2_Prob116_m2014_q3	decode		1542.759334	2527.246572	984.487238
+3	12	0	ve2_Prob116_m2014_q3	task	verilator	2527.246572	2531.002999	3.756427
+3	13	0	ve2_Prob116_m2014_q3	prefill		2531.002999	2533.379420	2.376421
+3	13	0	ve2_Prob116_m2014_q3	decode		2533.379420	2873.684401	340.304981
+3	13	0	ve2_Prob116_m2014_q3	task	verilator	2873.684401	2877.572875	3.888474
+3	14	0	ve2_Prob116_m2014_q3	prefill		2877.572875	2879.824742	2.251867
+3	14	0	ve2_Prob116_m2014_q3	decode		2879.824742	3148.109966	268.285224
+3	14	0	ve2_Prob116_m2014_q3	task	verilator	3148.109966	3151.885766	3.775800
+4	0	0	mple_HumanEval_163_generate_integers	prefill		0.004721	21.426092	21.421371
+4	0	0	mple_HumanEval_163_generate_integers	decode		21.426092	115.974419	94.548327
+4	0	0	mple_HumanEval_163_generate_integers	task	gpp	115.974419	116.680119	0.705700
+4	1	0	mple_HumanEval_163_generate_integers	prefill		116.680119	119.105525	2.425405
+4	1	0	mple_HumanEval_163_generate_integers	decode		119.105525	200.859730	81.754205
+4	1	0	mple_HumanEval_163_generate_integers	task	gpp	200.859730	201.574129	0.714399
+4	2	0	mple_HumanEval_163_generate_integers	prefill		201.574129	205.583483	4.009354
+4	2	0	mple_HumanEval_163_generate_integers	decode		205.583483	289.136093	83.552610
+4	2	0	mple_HumanEval_163_generate_integers	task	gpp	289.136093	289.846793	0.710700
+4	3	0	mple_HumanEval_163_generate_integers	prefill		289.846793	291.962442	2.115649
+4	3	0	mple_HumanEval_163_generate_integers	decode		291.962442	376.486363	84.523921
+4	3	0	mple_HumanEval_163_generate_integers	task	gpp	376.486363	377.215963	0.729600
+4	4	0	ve2_Prob026_alwaysblock1	prefill		377.215963	379.063332	1.847369
+4	4	0	ve2_Prob026_alwaysblock1	decode		379.063332	405.745985	26.682653
+4	4	0	ve2_Prob026_alwaysblock1	task	verilator	405.745985	405.790085	0.044100
+4	5	0	ve2_Prob026_alwaysblock1	prefill		405.790085	408.014503	2.224418
+4	5	0	ve2_Prob026_alwaysblock1	decode		408.014503	431.933542	23.919039
+4	5	0	ve2_Prob026_alwaysblock1	task	verilator	431.933542	431.976842	0.043300
+4	6	0	ve2_Prob026_alwaysblock1	prefill		431.976842	434.116643	2.139801
+4	6	0	ve2_Prob026_alwaysblock1	decode		434.116643	457.588418	23.471775
+4	6	0	ve2_Prob026_alwaysblock1	task	verilator	457.588418	461.354428	3.766010
+4	6	1	ve2_Prob026_alwaysblock1	task	yosys	461.354428	461.401328	0.046900
+4	7	0	ve2_Prob026_alwaysblock1	prefill		461.401328	463.569464	2.168136
+4	7	0	ve2_Prob026_alwaysblock1	decode		463.569464	486.260114	22.690650
+4	7	0	ve2_Prob026_alwaysblock1	task	verilator	486.260114	490.121436	3.861323
+4	7	1	ve2_Prob026_alwaysblock1	task	yosys	490.121436	490.167114	0.045677
+4	8	0	ve2_Prob019_m2014_q4f	prefill		490.167114	492.134619	1.967505
+4	8	0	ve2_Prob019_m2014_q4f	decode		492.134619	510.012606	17.877987
+4	8	0	ve2_Prob019_m2014_q4f	task	verilator	510.012606	513.765665	3.753059
+4	8	1	ve2_Prob019_m2014_q4f	task	yosys	513.765665	513.811947	0.046283
+4	9	0	ve2_Prob019_m2014_q4f	prefill		513.811947	517.214280	3.402333
+4	9	0	ve2_Prob019_m2014_q4f	decode		517.214280	531.039436	13.825156
+4	9	0	ve2_Prob019_m2014_q4f	task	verilator	531.039436	534.773936	3.734500
+4	9	1	ve2_Prob019_m2014_q4f	task	yosys	534.773936	534.812436	0.038500
+4	10	0	cbv_Prob025_pulse_synchronization_circuit	prefill		534.812436	537.627051	2.814616
+4	10	0	cbv_Prob025_pulse_synchronization_circuit	decode		537.627051	726.228723	188.601671
+4	10	0	cbv_Prob025_pulse_synchronization_circuit	task	verilator	726.228723	729.983367	3.754644
+4	10	1	cbv_Prob025_pulse_synchronization_circuit	task	yosys	729.983367	730.032067	0.048700
+4	11	0	cbv_Prob025_pulse_synchronization_circuit	prefill		730.032067	732.101435	2.069368
+4	11	0	cbv_Prob025_pulse_synchronization_circuit	decode		732.101435	825.892524	93.791088
+4	11	0	cbv_Prob025_pulse_synchronization_circuit	task	verilator	825.892524	829.770435	3.877911
+4	12	0	ve2_Prob048_m2014_q4c	prefill		829.770435	832.094352	2.323917
+4	12	0	ve2_Prob048_m2014_q4c	decode		832.094352	856.175190	24.080839
+4	12	0	ve2_Prob048_m2014_q4c	task	verilator	856.175190	859.873408	3.698218
+4	12	1	ve2_Prob048_m2014_q4c	task	yosys	859.873408	859.890208	0.016800
+4	13	0	ve2_Prob048_m2014_q4c	prefill		859.890208	861.942041	2.051833
+4	13	0	ve2_Prob048_m2014_q4c	decode		861.942041	885.406287	23.464246
+4	13	0	ve2_Prob048_m2014_q4c	task	verilator	885.406287	889.180587	3.774300
+4	13	1	ve2_Prob048_m2014_q4c	task	yosys	889.180587	889.207887	0.027300
+4	14	0	mple_mbpp_56_checks	prefill		889.207887	890.971968	1.764081
+4	14	0	mple_mbpp_56_checks	decode		890.971968	949.681673	58.709705
+4	14	0	mple_mbpp_56_checks	task	gpp	949.681673	950.374273	0.692600
+4	15	0	mple_HumanEval_100_make_a_pile	prefill		950.374273	952.640602	2.266330
+4	15	0	mple_HumanEval_100_make_a_pile	decode		952.640602	979.900503	27.259901
+4	15	0	mple_HumanEval_100_make_a_pile	task	gpp	979.900503	980.621903	0.721400
+4	16	0	mple_HumanEval_126_is_sorted	prefill		980.621903	983.715272	3.093369
+4	16	0	mple_HumanEval_126_is_sorted	decode		983.715272	1179.400705	195.685433
+4	16	0	mple_HumanEval_126_is_sorted	task	gpp	1179.400705	1180.150305	0.749600
+4	17	0	mple_mbpp_389_find_lucas	prefill		1180.150305	1181.775404	1.625099
+4	17	0	mple_mbpp_389_find_lucas	decode		1181.775404	1233.138968	51.363564
+4	17	0	mple_mbpp_389_find_lucas	task	gpp	1233.138968	1233.810868	0.671900
+4	18	0	mple_HumanEval_54_same_chars	prefill		1233.810868	1236.106627	2.295759
+4	18	0	mple_HumanEval_54_same_chars	decode		1236.106627	1308.407587	72.300960
+4	18	0	mple_HumanEval_54_same_chars	task	gpp	1308.407587	1309.137787	0.730200
+4	19	0	mple_mbpp_569_sort_sublists	prefill		1309.137787	1310.944678	1.806891
+4	19	0	mple_mbpp_569_sort_sublists	decode		1310.944678	1333.828850	22.884172
+4	19	0	mple_mbpp_569_sort_sublists	task	gpp	1333.828850	1334.612350	0.783500
+4	20	0	mple_mbpp_19_test_duplicate	prefill		1334.612350	1336.189751	1.577401
+4	20	0	mple_mbpp_19_test_duplicate	decode		1336.189751	1362.851357	26.661606
+4	20	0	mple_mbpp_19_test_duplicate	task	gpp	1362.851357	1363.650888	0.799531
+4	21	0	mple_mbpp_109_odd_Equivalent	prefill		1363.650888	1366.056652	2.405764
+4	21	0	mple_mbpp_109_odd_Equivalent	decode		1366.056652	1505.595907	139.539254
+4	21	0	mple_mbpp_109_odd_Equivalent	task	gpp	1505.595907	1506.289119	0.693213
+4	22	0	ve2_Prob061_2014_q4a	prefill		1506.289119	1509.317108	3.027989
+4	22	0	ve2_Prob061_2014_q4a	decode		1509.317108	1538.157690	28.840581
+4	22	0	ve2_Prob061_2014_q4a	task	verilator	1538.157690	1541.949488	3.791799
+4	22	1	ve2_Prob061_2014_q4a	task	yosys	1541.949488	1542.005388	0.055900
+4	23	0	ve2_Prob061_2014_q4a	prefill		1542.005388	1544.271901	2.266513
+4	23	0	ve2_Prob061_2014_q4a	decode		1544.271901	1575.335280	31.063379
+4	23	0	ve2_Prob061_2014_q4a	task	verilator	1575.335280	1579.089280	3.754000
+4	23	1	ve2_Prob061_2014_q4a	task	yosys	1579.089280	1579.168580	0.079300
+4	24	0	ve2_Prob112_always_case2	prefill		1579.168580	1581.559999	2.391419
+4	24	0	ve2_Prob112_always_case2	decode		1581.559999	1624.435893	42.875894
+4	24	0	ve2_Prob112_always_case2	task	verilator	1624.435893	1624.501093	0.065200
+4	25	0	ve2_Prob112_always_case2	prefill		1624.501093	1627.563642	3.062548
+4	25	0	ve2_Prob112_always_case2	decode		1627.563642	1667.026371	39.462729
+4	25	0	ve2_Prob112_always_case2	task	verilator	1667.026371	1670.829903	3.803532
+4	26	0	ve2_Prob112_always_case2	prefill		1670.829903	1673.553132	2.723228
+4	26	0	ve2_Prob112_always_case2	decode		1673.553132	1876.760805	203.207673
+4	26	0	ve2_Prob112_always_case2	task	verilator	1876.760805	1880.512004	3.751199
+4	26	1	ve2_Prob112_always_case2	task	yosys	1880.512004	1880.575904	0.063900
+4	27	0	ve2_Prob112_always_case2	prefill		1880.575904	1882.632058	2.056154
+4	27	0	ve2_Prob112_always_case2	decode		1882.632058	2079.194753	196.562696
+4	27	0	ve2_Prob112_always_case2	task	verilator	2079.194753	2082.997153	3.802400
+4	27	1	ve2_Prob112_always_case2	task	yosys	2082.997153	2083.062253	0.065100
+4	28	0	mple_mbpp_245_max_sum	prefill		2083.062253	2084.879434	1.817181
+4	28	0	mple_mbpp_245_max_sum	decode		2084.879434	2211.119820	126.240386
+4	28	0	mple_mbpp_245_max_sum	task	gpp	2211.119820	2211.929693	0.809874
+4	29	0	mple_mbpp_631_replace_spaces	prefill		2211.929693	2213.822643	1.892950
+4	29	0	mple_mbpp_631_replace_spaces	decode		2213.822643	2245.412382	31.589739
+4	29	0	mple_mbpp_631_replace_spaces	task	gpp	2245.412382	2246.086182	0.673800
+4	30	0	mple_mbpp_577_last_Digit_Factorial	prefill		2246.086182	2247.773283	1.687101
+4	30	0	mple_mbpp_577_last_Digit_Factorial	decode		2247.773283	2291.004611	43.231328
+4	30	0	mple_mbpp_577_last_Digit_Factorial	task	gpp	2291.004611	2291.687911	0.683300
+4	31	0	mple_HumanEval_147_get_max_triples	prefill		2291.687911	2293.998824	2.310913
+4	31	0	mple_HumanEval_147_get_max_triples	decode		2293.998824	2543.330647	249.331823
+4	31	0	mple_HumanEval_147_get_max_triples	task	gpp	2543.330647	2544.022947	0.692300
+4	32	0	mple_HumanEval_147_get_max_triples	prefill		2544.022947	2545.606322	1.583375
+4	32	0	mple_HumanEval_147_get_max_triples	decode		2545.606322	2797.607757	252.001435
+4	32	0	mple_HumanEval_147_get_max_triples	task	gpp	2797.607757	2798.305357	0.697600
+5	0	0	mple_HumanEval_7_filter_by_substring	prefill		0.005449	21.426092	21.420643
+5	0	0	mple_HumanEval_7_filter_by_substring	decode		21.426092	94.597487	73.171395
+5	0	0	mple_HumanEval_7_filter_by_substring	task	gpp	94.597487	95.334563	0.737076
+5	1	0	mple_HumanEval_56_correct_bracketing	prefill		95.334563	100.439111	5.104548
+5	1	0	mple_HumanEval_56_correct_bracketing	decode		100.439111	165.414312	64.975201
+5	1	0	mple_HumanEval_56_correct_bracketing	task	gpp	165.414312	166.112306	0.697994
+5	2	0	mple_HumanEval_133_sum_squares	prefill		166.112306	169.487671	3.375365
+5	2	0	mple_HumanEval_133_sum_squares	decode		169.487671	201.420928	31.933257
+5	2	0	mple_HumanEval_133_sum_squares	task	gpp	201.420928	202.101727	0.680799
+5	3	0	ve2_Prob090_circuit1	prefill		202.101727	205.947389	3.845663
+5	3	0	ve2_Prob090_circuit1	decode		205.947389	248.559621	42.612232
+5	3	0	ve2_Prob090_circuit1	task	verilator	248.559621	252.298021	3.738400
+5	3	1	ve2_Prob090_circuit1	task	yosys	252.298021	252.340621	0.042600
+5	4	0	ve2_Prob090_circuit1	prefill		252.340621	254.527293	2.186672
+5	4	0	ve2_Prob090_circuit1	decode		254.527293	342.311095	87.783802
+5	4	0	ve2_Prob090_circuit1	task	verilator	342.311095	346.126355	3.815260
+5	4	1	ve2_Prob090_circuit1	task	yosys	346.126355	346.172455	0.046100
+5	5	0	mple_mbpp_61_count_Substrings	prefill		346.172455	348.838760	2.666305
+5	5	0	mple_mbpp_61_count_Substrings	decode		348.838760	552.855703	204.016944
+5	5	0	mple_mbpp_61_count_Substrings	task	gpp	552.855703	553.610677	0.754974
+5	6	0	mple_mbpp_644_reverse_Array_Upto_K	prefill		553.610677	557.075109	3.464432
+5	6	0	mple_mbpp_644_reverse_Array_Upto_K	decode		557.075109	589.231991	32.156882
+5	6	0	mple_mbpp_644_reverse_Array_Upto_K	task	gpp	589.231991	589.942191	0.710200
+5	7	0	mple_mbpp_737_check_str	prefill		589.942191	591.592893	1.650701
+5	7	0	mple_mbpp_737_check_str	decode		591.592893	614.326110	22.733217
+5	7	0	mple_mbpp_737_check_str	task	gpp	614.326110	615.824310	1.498200
+5	8	0	ve2_Prob071_always_casez	prefill		615.824310	619.096721	3.272411
+5	8	0	ve2_Prob071_always_casez	decode		619.096721	697.763923	78.667202
+5	8	0	ve2_Prob071_always_casez	task	verilator	697.763923	697.809523	0.045600
+5	9	0	ve2_Prob071_always_casez	prefill		697.809523	701.051395	3.241872
+5	9	0	ve2_Prob071_always_casez	decode		701.051395	775.695862	74.644468
+5	9	0	ve2_Prob071_always_casez	task	verilator	775.695862	779.543295	3.847433
+5	9	1	ve2_Prob071_always_casez	task	yosys	779.543295	779.599613	0.056318
+5	10	0	ve2_Prob071_always_casez	prefill		779.599613	781.450210	1.850597
+5	10	0	ve2_Prob071_always_casez	decode		781.450210	863.307633	81.857423
+5	10	0	ve2_Prob071_always_casez	task	verilator	863.307633	867.037233	3.729600
+5	10	1	ve2_Prob071_always_casez	task	yosys	867.037233	867.118633	0.081400
+5	11	0	mple_HumanEval_76_is_simple_power	prefill		867.118633	869.503255	2.384622
+5	11	0	mple_HumanEval_76_is_simple_power	decode		869.503255	1200.261256	330.758001
+5	11	0	mple_HumanEval_76_is_simple_power	task	gpp	1200.261256	1200.937656	0.676400
+5	12	0	mple_HumanEval_55_fib	prefill		1200.937656	1202.761094	1.823438
+5	12	0	mple_HumanEval_55_fib	decode		1202.761094	1240.196169	37.435075
+5	12	0	mple_HumanEval_55_fib	task	gpp	1240.196169	1240.900369	0.704200
+5	13	0	mple_mbpp_751_check_min_heap	prefill		1240.900369	1242.696007	1.795638
+5	13	0	mple_mbpp_751_check_min_heap	decode		1242.696007	1285.118034	42.422027
+5	13	0	mple_mbpp_751_check_min_heap	task	gpp	1285.118034	1285.816790	0.698756
+5	14	0	ve2_Prob016_m2014_q4j	prefill		1285.816790	1290.811626	4.994836
+5	14	0	ve2_Prob016_m2014_q4j	decode		1290.811626	1358.880495	68.068868
+5	14	0	ve2_Prob016_m2014_q4j	task	verilator	1358.880495	1362.629056	3.748561
+5	14	1	ve2_Prob016_m2014_q4j	task	yosys	1362.629056	1362.672225	0.043168
+5	15	0	ve2_Prob016_m2014_q4j	prefill		1362.672225	1365.714064	3.041839
+5	15	0	ve2_Prob016_m2014_q4j	decode		1365.714064	1382.663369	16.949305
+5	15	0	ve2_Prob016_m2014_q4j	task	verilator	1382.663369	1386.415442	3.752073
+5	15	1	ve2_Prob016_m2014_q4j	task	yosys	1386.415442	1386.460427	0.044985
+5	16	0	mple_mbpp_738_geometric_sum	prefill		1386.460427	1388.259599	1.799172
+5	16	0	mple_mbpp_738_geometric_sum	decode		1388.259599	1409.253482	20.993883
+5	16	0	mple_mbpp_738_geometric_sum	task	gpp	1409.253482	1409.943882	0.690400
+5	17	0	mple_mbpp_239_get_total_number_of_sequences	prefill		1409.943882	1413.067320	3.123438
+5	17	0	mple_mbpp_239_get_total_number_of_sequences	decode		1413.067320	1599.672635	186.605314
+5	17	0	mple_mbpp_239_get_total_number_of_sequences	task	gpp	1599.672635	1600.397210	0.724575
+5	18	0	ve2_Prob008_m2014_q4h	prefill		1600.397210	1603.591067	3.193857
+5	18	0	ve2_Prob008_m2014_q4h	decode		1603.591067	1612.315279	8.724213
+5	18	0	ve2_Prob008_m2014_q4h	task	verilator	1612.315279	1616.031679	3.716400
+5	18	1	ve2_Prob008_m2014_q4h	task	yosys	1616.031679	1616.044879	0.013200
+5	19	0	ve2_Prob008_m2014_q4h	prefill		1616.044879	1617.894795	1.849916
+5	19	0	ve2_Prob008_m2014_q4h	decode		1617.894795	1628.656838	10.762043
+5	19	0	ve2_Prob008_m2014_q4h	task	verilator	1628.656838	1632.416238	3.759400
+5	19	1	ve2_Prob008_m2014_q4h	task	yosys	1632.416238	1632.432438	0.016200
+5	20	0	ve2_Prob110_fsm2	prefill		1632.432438	1634.794267	2.361828
+5	20	0	ve2_Prob110_fsm2	decode		1634.794267	1716.384817	81.590550
+5	20	0	ve2_Prob110_fsm2	task	verilator	1716.384817	1720.147817	3.763000
+5	20	1	ve2_Prob110_fsm2	task	yosys	1720.147817	1720.216617	0.068800
+5	21	0	ve2_Prob110_fsm2	prefill		1720.216617	1722.354723	2.138106
+5	21	0	ve2_Prob110_fsm2	decode		1722.354723	1760.093816	37.739093
+5	21	0	ve2_Prob110_fsm2	task	verilator	1760.093816	1763.826658	3.732841
+5	21	1	ve2_Prob110_fsm2	task	yosys	1763.826658	1763.883258	0.056600
+5	22	0	ve2_Prob130_circuit5	prefill		1763.883258	1766.819580	2.936322
+5	22	0	ve2_Prob130_circuit5	decode		1766.819580	1819.982543	53.162963
+5	22	0	ve2_Prob130_circuit5	task	verilator	1819.982543	1820.035343	0.052800
+5	23	0	ve2_Prob130_circuit5	prefill		1820.035343	1824.036372	4.001029
+5	23	0	ve2_Prob130_circuit5	decode		1824.036372	1865.675114	41.638742
+5	23	0	ve2_Prob130_circuit5	task	verilator	1865.675114	1869.424582	3.749468
+5	23	1	ve2_Prob130_circuit5	task	yosys	1869.424582	1869.485882	0.061300
+5	24	0	ve2_Prob130_circuit5	prefill		1869.485882	1872.671262	3.185380
+5	24	0	ve2_Prob130_circuit5	decode		1872.671262	1917.636413	44.965151
+5	24	0	ve2_Prob130_circuit5	task	verilator	1917.636413	1921.412813	3.776400
+5	24	1	ve2_Prob130_circuit5	task	yosys	1921.412813	1921.480813	0.068000
+5	25	0	mple_HumanEval_96_count_up_to	prefill		1921.480813	1924.086888	2.606075
+5	25	0	mple_HumanEval_96_count_up_to	decode		1924.086888	1993.747910	69.661022
+5	25	0	mple_HumanEval_96_count_up_to	task	gpp	1993.747910	1994.567451	0.819542
+5	26	0	mple_HumanEval_123_get_odd_collatz	prefill		1994.567451	1997.369365	2.801913
+5	26	0	mple_HumanEval_123_get_odd_collatz	decode		1997.369365	2045.052162	47.682798
+5	26	0	mple_HumanEval_123_get_odd_collatz	task	gpp	2045.052162	2045.793262	0.741100
+5	27	0	mple_mbpp_168_frequency	prefill		2045.793262	2047.422480	1.629217
+5	27	0	mple_mbpp_168_frequency	decode		2047.422480	2075.757458	28.334978
+5	27	0	mple_mbpp_168_frequency	task	gpp	2075.757458	2076.458558	0.701100
+5	28	0	mple_mbpp_786_right_insertion	prefill		2076.458558	2078.646347	2.187789
+5	28	0	mple_mbpp_786_right_insertion	decode		2078.646347	2100.837062	22.190715
+5	28	0	mple_mbpp_786_right_insertion	task	gpp	2100.837062	2101.541562	0.704500
+5	29	0	ve2_Prob082_lfsr32	prefill		2101.541562	2103.932618	2.391057
+5	29	0	ve2_Prob082_lfsr32	decode		2103.932618	2454.250482	350.317863
+5	29	0	ve2_Prob082_lfsr32	task	verilator	2454.250482	2458.029482	3.779000
+5	29	1	ve2_Prob082_lfsr32	task	yosys	2458.029482	2458.078182	0.048700
+5	30	0	ve2_Prob082_lfsr32	prefill		2458.078182	2459.866741	1.788560
+5	30	0	ve2_Prob082_lfsr32	decode		2459.866741	2507.046694	47.179953
+5	30	0	ve2_Prob082_lfsr32	task	verilator	2507.046694	2510.962589	3.915895
+6	0	0	mple_HumanEval_5_intersperse	prefill		0.000000	16.825118	16.825118
+6	0	0	mple_HumanEval_5_intersperse	decode		16.825118	94.597487	77.772369
+6	0	0	mple_HumanEval_5_intersperse	task	gpp	94.597487	95.316863	0.719376
+6	1	0	ve2_Prob152_lemmings3	prefill		95.316863	100.777600	5.460737
+6	1	0	ve2_Prob152_lemmings3	decode		100.777600	338.954233	238.176633
+6	1	0	ve2_Prob152_lemmings3	task	verilator	338.954233	342.852136	3.897903
+6	2	0	ve2_Prob152_lemmings3	prefill		342.852136	345.982555	3.130419
+6	2	0	ve2_Prob152_lemmings3	decode		345.982555	1716.914345	1370.931790
+6	3	0	ve2_Prob152_lemmings3	prefill		1716.914345	1718.244612	1.330268
+6	3	0	ve2_Prob152_lemmings3	decode		1718.244612	1935.123132	216.878520
+6	3	0	ve2_Prob152_lemmings3	task	verilator	1935.123132	1938.910132	3.787000
+6	4	0	ve2_Prob152_lemmings3	prefill		1938.910132	1942.003015	3.092883
+6	4	0	ve2_Prob152_lemmings3	decode		1942.003015	2504.715525	562.712510
+6	4	0	ve2_Prob152_lemmings3	task	verilator	2504.715525	2508.554616	3.839091
+7	0	0	ve2_Prob128_fsm_ps2	prefill		0.003973	21.426092	21.422119
+7	0	0	ve2_Prob128_fsm_ps2	decode		21.426092	176.424722	154.998629
+7	0	0	ve2_Prob128_fsm_ps2	task	verilator	176.424722	180.254728	3.830006
+7	1	0	ve2_Prob128_fsm_ps2	prefill		180.254728	183.092135	2.837407
+7	1	0	ve2_Prob128_fsm_ps2	decode		183.092135	331.467080	148.374945
+7	1	0	ve2_Prob128_fsm_ps2	task	verilator	331.467080	335.250380	3.783300
+7	1	1	ve2_Prob128_fsm_ps2	task	yosys	335.250380	335.296680	0.046300
+7	2	0	ve2_Prob128_fsm_ps2	prefill		335.296680	337.316246	2.019566
+7	2	0	ve2_Prob128_fsm_ps2	decode		337.316246	1281.770590	944.454344
+7	2	0	ve2_Prob128_fsm_ps2	task	verilator	1281.770590	1285.780384	4.009794
+7	2	1	ve2_Prob128_fsm_ps2	task	yosys	1285.780384	1285.826493	0.046109
+7	3	0	ve2_Prob087_gates	prefill		1285.826493	1290.811626	4.985134
+7	3	0	ve2_Prob087_gates	decode		1290.811626	1341.096479	50.284853
+7	3	0	ve2_Prob087_gates	task	verilator	1341.096479	1344.985272	3.888793
+7	3	1	ve2_Prob087_gates	task	yosys	1344.985272	1345.023250	0.037978
+7	4	0	ve2_Prob087_gates	prefill		1345.023250	1347.232260	2.209010
+7	4	0	ve2_Prob087_gates	decode		1347.232260	1405.525088	58.292828
+7	4	0	ve2_Prob087_gates	task	verilator	1405.525088	1409.225488	3.700400
+7	4	1	ve2_Prob087_gates	task	yosys	1409.225488	1409.276499	0.051011
+7	5	0	mple_HumanEval_64_vowels_count	prefill		1409.276499	1412.703413	3.426915
+7	5	0	mple_HumanEval_64_vowels_count	decode		1412.703413	1457.440972	44.737559
+7	5	0	mple_HumanEval_64_vowels_count	task	gpp	1457.440972	1458.130272	0.689300
+7	6	0	mple_mbpp_8_square_nums	prefill		1458.130272	1459.801874	1.671601
+7	6	0	mple_mbpp_8_square_nums	decode		1459.801874	1486.342818	26.540945
+7	6	0	mple_mbpp_8_square_nums	task	gpp	1486.342818	1487.061518	0.718700
+7	7	0	mple_mbpp_808_check_K	prefill		1487.061518	1488.719058	1.657540
+7	7	0	mple_mbpp_808_check_K	decode		1488.719058	1511.227490	22.508432
+7	7	0	mple_mbpp_808_check_K	task	gpp	1511.227490	1511.936890	0.709400
+7	8	0	mple_mbpp_437_remove_odd	prefill		1511.936890	1513.598247	1.661357
+7	8	0	mple_mbpp_437_remove_odd	decode		1513.598247	1548.404100	34.805853
+7	8	0	mple_mbpp_437_remove_odd	task	gpp	1548.404100	1549.115800	0.711700
+7	9	0	mple_mbpp_437_remove_odd	prefill		1549.115800	1551.070315	1.954515
+7	9	0	mple_mbpp_437_remove_odd	decode		1551.070315	1583.988264	32.917948
+7	9	0	mple_mbpp_437_remove_odd	task	gpp	1583.988264	1584.764524	0.776260
+7	10	0	mple_HumanEval_31_is_prime	prefill		1584.764524	1586.726189	1.961666
+7	10	0	mple_HumanEval_31_is_prime	decode		1586.726189	1667.289327	80.563137
+7	10	0	mple_HumanEval_31_is_prime	task	gpp	1667.289327	1668.086272	0.796945
+7	11	0	mple_HumanEval_88_sort_array	prefill		1668.086272	1670.841874	2.755602
+7	11	0	mple_HumanEval_88_sort_array	decode		1670.841874	1722.630735	51.788860
+7	11	0	mple_HumanEval_88_sort_array	task	gpp	1722.630735	1723.367335	0.736600
+7	12	0	mple_HumanEval_25_factorize	prefill		1723.367335	1725.612942	2.245607
+7	12	0	mple_HumanEval_25_factorize	decode		1725.612942	1820.656157	95.043215
+7	12	0	mple_HumanEval_25_factorize	task	gpp	1820.656157	1821.365257	0.709100
+7	13	0	mple_mbpp_793_last	prefill		1821.365257	1824.400278	3.035021
+7	13	0	mple_mbpp_793_last	decode		1824.400278	1882.632058	58.231779
+7	13	0	mple_mbpp_793_last	task	gpp	1882.632058	1883.324758	0.692700
+7	14	0	mple_mbpp_441_surfacearea_cube	prefill		1883.324758	1885.004460	1.679702
+7	14	0	mple_mbpp_441_surfacearea_cube	decode		1885.004460	1896.977118	11.972658
+7	14	0	mple_mbpp_441_surfacearea_cube	task	gpp	1896.977118	1897.663218	0.686100
+7	15	0	ve2_Prob079_fsm3onehot	prefill		1897.663218	1900.152208	2.488989
+7	15	0	ve2_Prob079_fsm3onehot	decode		1900.152208	2054.280735	154.128528
+7	15	0	ve2_Prob079_fsm3onehot	task	verilator	2054.280735	2058.052235	3.771500
+7	15	1	ve2_Prob079_fsm3onehot	task	yosys	2058.052235	2058.098735	0.046500
+7	16	0	ve2_Prob079_fsm3onehot	prefill		2058.098735	2060.248407	2.149672
+7	16	0	ve2_Prob079_fsm3onehot	decode		2060.248407	2173.542983	113.294576
+7	16	0	ve2_Prob079_fsm3onehot	task	verilator	2173.542983	2177.327989	3.785006
+7	16	1	ve2_Prob079_fsm3onehot	task	yosys	2177.327989	2177.367784	0.039795
+7	17	0	ve2_Prob153_gshare	prefill		2177.367784	2181.933690	4.565906
+7	17	0	ve2_Prob153_gshare	decode		2181.933690	2406.002794	224.069104
+7	17	0	ve2_Prob153_gshare	task	verilator	2406.002794	2409.782994	3.780200
+7	18	0	ve2_Prob153_gshare	prefill		2409.782994	2412.603777	2.820783
+7	18	0	ve2_Prob153_gshare	decode		2412.603777	2667.034013	254.430236
+7	18	0	ve2_Prob153_gshare	task	verilator	2667.034013	2670.817913	3.783900
+7	19	0	ve2_Prob153_gshare	prefill		2670.817913	2673.272719	2.454806
+7	19	0	ve2_Prob153_gshare	decode		2673.272719	2870.988771	197.716053
+7	19	0	ve2_Prob153_gshare	task	verilator	2870.988771	2874.858046	3.869274
+7	20	0	ve2_Prob153_gshare	prefill		2874.858046	2877.213038	2.354992
+7	20	0	ve2_Prob153_gshare	decode		2877.213038	3052.429443	175.216405
+7	20	0	ve2_Prob153_gshare	task	verilator	3052.429443	3056.207443	3.778000
+8	0	0	mple_HumanEval_41_car_race_collision	prefill		0.003386	21.426092	21.422706
+8	0	0	mple_HumanEval_41_car_race_collision	decode		21.426092	73.393376	51.967284
+8	0	0	mple_HumanEval_41_car_race_collision	task	gpp	73.393376	74.070976	0.677600
+8	1	0	mple_HumanEval_47_median	prefill		74.070976	76.108300	2.037324
+8	1	0	mple_HumanEval_47_median	decode		76.108300	120.331719	44.223419
+8	1	0	mple_HumanEval_47_median	task	gpp	120.331719	121.080125	0.748406
+8	2	0	mple_mbpp_798__sum	prefill		121.080125	124.905514	3.825389
+8	2	0	mple_mbpp_798__sum	decode		124.905514	145.073910	20.168396
+8	2	0	mple_mbpp_798__sum	task	gpp	145.073910	145.862649	0.788739
+8	3	0	mple_HumanEval_93_encode	prefill		145.862649	148.089654	2.227005
+8	3	0	mple_HumanEval_93_encode	decode		148.089654	317.675766	169.586112
+8	3	0	mple_HumanEval_93_encode	task	gpp	317.675766	318.355966	0.680200
+8	4	0	mple_mbpp_772_remove_length	prefill		318.355966	320.052006	1.696040
+8	4	0	mple_mbpp_772_remove_length	decode		320.052006	380.973714	60.921708
+8	4	0	mple_mbpp_772_remove_length	task	gpp	380.973714	381.695284	0.721570
+8	5	0	cbv_Prob031_johnson_counter	prefill		381.695284	385.088198	3.392914
+8	5	0	cbv_Prob031_johnson_counter	decode		385.088198	434.922183	49.833985
+8	5	0	cbv_Prob031_johnson_counter	task	verilator	434.922183	438.769771	3.847588
+8	6	0	cbv_Prob031_johnson_counter	prefill		438.769771	442.515321	3.745550
+8	6	0	cbv_Prob031_johnson_counter	decode		442.515321	1245.968365	803.453044
+8	6	0	cbv_Prob031_johnson_counter	task	verilator	1245.968365	1249.776617	3.808252
+8	6	1	cbv_Prob031_johnson_counter	task	yosys	1249.776617	1249.818817	0.042200
+8	7	0	cbv_Prob031_johnson_counter	prefill		1249.818817	1252.395762	2.576945
+8	7	0	cbv_Prob031_johnson_counter	decode		1252.395762	1282.033546	29.637784
+8	7	0	cbv_Prob031_johnson_counter	task	verilator	1282.033546	1286.092800	4.059255
+8	7	1	cbv_Prob031_johnson_counter	task	yosys	1286.092800	1286.140987	0.048186
+8	8	0	mple_mbpp_119_search	prefill		1286.140987	1290.811626	4.670640
+8	8	0	mple_mbpp_119_search	decode		1290.811626	1419.345762	128.534136
+8	8	0	mple_mbpp_119_search	task	gpp	1419.345762	1420.052862	0.707100
+8	9	0	mple_mbpp_801_test_three_equal	prefill		1420.052862	1421.722002	1.669140
+8	9	0	mple_mbpp_801_test_three_equal	decode		1421.722002	1453.090313	31.368311
+8	9	0	mple_mbpp_801_test_three_equal	task	gpp	1453.090313	1453.778013	0.687700
+8	10	0	mple_HumanEval_113_odd_count	prefill		1453.778013	1456.347776	2.569762
+8	10	0	mple_HumanEval_113_odd_count	decode		1456.347776	1518.777370	62.429594
+8	10	0	mple_HumanEval_113_odd_count	task	gpp	1518.777370	1519.508770	0.731400
+8	11	0	mple_HumanEval_113_odd_count	prefill		1519.508770	1521.882497	2.373727
+8	11	0	mple_HumanEval_113_odd_count	decode		1521.882497	1591.942614	70.060117
+8	11	0	mple_HumanEval_113_odd_count	task	gpp	1591.942614	1592.679614	0.737000
+8	12	0	mple_HumanEval_113_odd_count	prefill		1592.679614	1595.047741	2.368127
+8	12	0	mple_HumanEval_113_odd_count	decode		1595.047741	1659.286911	64.239170
+8	12	0	mple_HumanEval_113_odd_count	task	gpp	1659.286911	1660.009911	0.723000
+8	13	0	mple_HumanEval_113_odd_count	prefill		1660.009911	1662.392038	2.382127
+8	13	0	mple_HumanEval_113_odd_count	decode		1662.392038	1729.974880	67.582841
+8	13	0	mple_HumanEval_113_odd_count	task	gpp	1729.974880	1730.718180	0.743300
+8	14	0	mple_mbpp_589_perfect_squares	prefill		1730.718180	1732.337752	1.619572
+8	14	0	mple_mbpp_589_perfect_squares	decode		1732.337752	1778.171138	45.833386
+8	14	0	mple_mbpp_589_perfect_squares	task	gpp	1778.171138	1778.890838	0.719700
+8	15	0	mple_HumanEval_53_add	prefill		1778.890838	1780.636214	1.745376
+8	15	0	mple_HumanEval_53_add	decode		1780.636214	1806.194610	25.558396
+8	15	0	mple_HumanEval_53_add	task	gpp	1806.194610	1806.890310	0.695700
+8	16	0	mple_mbpp_309_maximum	prefill		1806.890310	1808.567338	1.677028
+8	16	0	mple_mbpp_309_maximum	decode		1808.567338	1829.579401	21.012063
+8	16	0	mple_mbpp_309_maximum	task	gpp	1829.579401	1830.273401	0.694000
+8	17	0	cbv_Prob014_sequence_generator	prefill		1830.273401	1832.834023	2.560622
+8	17	0	cbv_Prob014_sequence_generator	decode		1832.834023	1977.605622	144.771599
+8	17	0	cbv_Prob014_sequence_generator	task	verilator	1977.605622	1981.352026	3.746404
+8	18	0	cbv_Prob014_sequence_generator	prefill		1981.352026	1984.243197	2.891171
+8	18	0	cbv_Prob014_sequence_generator	decode		1984.243197	2209.257431	225.014234
+8	18	0	cbv_Prob014_sequence_generator	task	verilator	2209.257431	2213.019857	3.762426
+8	18	1	cbv_Prob014_sequence_generator	task	yosys	2213.019857	2213.043857	0.024000
+8	19	0	cbv_Prob014_sequence_generator	prefill		2213.043857	2215.388644	2.344787
+8	19	0	cbv_Prob014_sequence_generator	decode		2215.388644	2421.281426	205.892782
+8	19	0	cbv_Prob014_sequence_generator	task	verilator	2421.281426	2424.988326	3.706900
+8	19	1	cbv_Prob014_sequence_generator	task	yosys	2424.988326	2425.010926	0.022600
+9	0	0	mple_HumanEval_98_count_upper	prefill		0.006642	21.426092	21.419450
+9	0	0	mple_HumanEval_98_count_upper	decode		21.426092	54.461074	33.034981
+9	0	0	mple_HumanEval_98_count_upper	task	gpp	54.461074	55.129274	0.668200
+9	1	0	mple_mbpp_164_are_equivalent	prefill		55.129274	56.793680	1.664407
+9	1	0	mple_mbpp_164_are_equivalent	decode		56.793680	113.318455	56.524775
+9	1	0	mple_mbpp_164_are_equivalent	task	gpp	113.318455	114.029416	0.710961
+9	2	0	mple_mbpp_164_are_equivalent	prefill		114.029416	117.520671	3.491256
+9	2	0	mple_mbpp_164_are_equivalent	decode		117.520671	170.020816	52.500144
+9	2	0	mple_mbpp_164_are_equivalent	task	gpp	170.020816	170.699101	0.678286
+9	3	0	mple_mbpp_164_are_equivalent	prefill		170.699101	173.346300	2.647199
+9	3	0	mple_mbpp_164_are_equivalent	decode		173.346300	231.340297	57.993997
+9	3	0	mple_mbpp_164_are_equivalent	task	gpp	231.340297	232.018697	0.678400
+9	4	0	mple_mbpp_164_are_equivalent	prefill		232.018697	234.036752	2.018055
+9	4	0	mple_mbpp_164_are_equivalent	decode		234.036752	293.749339	59.712587
+9	4	0	mple_mbpp_164_are_equivalent	task	gpp	293.749339	294.410539	0.661200
+9	5	0	ve2_Prob121_2014_q3bfsm	prefill		294.410539	297.002607	2.592068
+9	5	0	ve2_Prob121_2014_q3bfsm	decode		297.002607	474.468883	177.466276
+9	5	0	ve2_Prob121_2014_q3bfsm	task	verilator	474.468883	474.512683	0.043800
+9	6	0	ve2_Prob121_2014_q3bfsm	prefill		474.512683	477.642139	3.129455
+9	6	0	ve2_Prob121_2014_q3bfsm	decode		477.642139	664.208717	186.566579
+9	6	0	ve2_Prob121_2014_q3bfsm	task	verilator	664.208717	667.956317	3.747600
+9	6	1	ve2_Prob121_2014_q3bfsm	task	yosys	667.956317	668.009717	0.053400
+9	7	0	ve2_Prob121_2014_q3bfsm	prefill		668.009717	670.176461	2.166744
+9	7	0	ve2_Prob121_2014_q3bfsm	decode		670.176461	814.623458	144.446996
+9	7	0	ve2_Prob121_2014_q3bfsm	task	verilator	814.623458	818.453279	3.829822
+9	7	1	ve2_Prob121_2014_q3bfsm	task	yosys	818.453279	818.510579	0.057300
+9	8	0	mple_mbpp_283_validate	prefill		818.510579	820.852783	2.342204
+9	8	0	mple_mbpp_283_validate	decode		820.852783	895.606300	74.753517
+9	8	0	mple_mbpp_283_validate	task	gpp	895.606300	896.335300	0.729000
+9	9	0	mple_mbpp_162_sum_series	prefill		896.335300	898.134186	1.798886
+9	9	0	mple_mbpp_162_sum_series	decode		898.134186	920.564079	22.429893
+9	9	0	mple_mbpp_162_sum_series	task	gpp	920.564079	921.243379	0.679300
+9	10	0	ve2_Prob085_shift4	prefill		921.243379	923.690832	2.447453
+9	10	0	ve2_Prob085_shift4	decode		923.690832	975.494004	51.803172
+9	10	0	ve2_Prob085_shift4	task	verilator	975.494004	979.240804	3.746800
+9	10	1	ve2_Prob085_shift4	task	yosys	979.240804	979.319904	0.079100
+9	11	0	ve2_Prob085_shift4	prefill		979.319904	983.351365	4.031461
+9	11	0	ve2_Prob085_shift4	decode		983.351365	1034.296352	50.944987
+9	11	0	ve2_Prob085_shift4	task	verilator	1034.296352	1038.095969	3.799617
+9	11	1	ve2_Prob085_shift4	task	yosys	1038.095969	1038.150384	0.054415
+9	12	0	mple_mbpp_581_surface_Area	prefill		1038.150384	1039.843959	1.693576
+9	12	0	mple_mbpp_581_surface_Area	decode		1039.843959	1089.910558	50.066599
+9	12	0	mple_mbpp_581_surface_Area	task	gpp	1089.910558	1090.582758	0.672200
+9	13	0	mple_HumanEval_28_concatenate	prefill		1090.582758	1092.690589	2.107831
+9	13	0	mple_HumanEval_28_concatenate	decode		1092.690589	1138.153708	45.463119
+9	13	0	mple_HumanEval_28_concatenate	task	gpp	1138.153708	1138.849508	0.695800
+9	14	0	mple_HumanEval_15_string_sequence	prefill		1138.849508	1140.723665	1.874157
+9	14	0	mple_HumanEval_15_string_sequence	decode		1140.723665	1189.406083	48.682417
+9	14	0	mple_HumanEval_15_string_sequence	task	gpp	1189.406083	1190.114383	0.708300
+9	15	0	ve2_Prob102_circuit3	prefill		1190.114383	1192.902972	2.788590
+9	15	0	ve2_Prob102_circuit3	decode		1192.902972	1341.892579	148.989607
+9	15	0	ve2_Prob102_circuit3	task	verilator	1341.892579	1345.774972	3.882393
+9	15	1	ve2_Prob102_circuit3	task	yosys	1345.774972	1345.827772	0.052800
+9	16	0	ve2_Prob102_circuit3	prefill		1345.827772	1348.798261	2.970488
+9	16	0	ve2_Prob102_circuit3	decode		1348.798261	1748.685073	399.886812
+9	16	0	ve2_Prob102_circuit3	task	verilator	1748.685073	1752.441473	3.756400
+9	16	1	ve2_Prob102_circuit3	task	yosys	1752.441473	1752.496673	0.055200
+9	17	0	mple_mbpp_453_sumofFactors	prefill		1752.496673	1754.252725	1.756052
+9	17	0	mple_mbpp_453_sumofFactors	decode		1754.252725	1890.455978	136.203253
+9	17	0	mple_mbpp_453_sumofFactors	task	gpp	1890.455978	1891.142278	0.686300
+9	18	0	mple_HumanEval_12_longest	prefill		1891.142278	1893.432366	2.290088
+9	18	0	mple_HumanEval_12_longest	decode		1893.432366	1928.984176	35.551810
+9	18	0	mple_HumanEval_12_longest	task	gpp	1928.984176	1929.710018	0.725842
+9	19	0	mple_mbpp_129_magic_square_test	prefill		1929.710018	1931.846821	2.136803
+9	19	0	mple_mbpp_129_magic_square_test	decode		1931.846821	2074.961358	143.114537
+9	19	0	mple_mbpp_129_magic_square_test	task	gpp	2074.961358	2075.689058	0.727700
+9	20	0	mple_mbpp_632_move_zero	prefill		2075.689058	2078.282440	2.593382
+9	20	0	mple_mbpp_632_move_zero	decode		2078.282440	2125.927162	47.644722
+9	20	0	mple_mbpp_632_move_zero	task	gpp	2125.927162	2126.635662	0.708500
+9	21	0	mple_mbpp_84_sequence	prefill		2126.635662	2128.299890	1.664228
+9	21	0	mple_mbpp_84_sequence	decode		2128.299890	2194.086714	65.786824
+9	21	0	mple_mbpp_84_sequence	task	gpp	2194.086714	2194.791114	0.704400
+9	22	0	ve2_Prob051_gates4	prefill		2194.791114	2196.953945	2.162831
+9	22	0	ve2_Prob051_gates4	decode		2196.953945	2220.840162	23.886217
+9	22	0	ve2_Prob051_gates4	task	verilator	2220.840162	2224.581649	3.741487
+9	22	1	ve2_Prob051_gates4	task	yosys	2224.581649	2224.631479	0.049830
+9	23	0	ve2_Prob051_gates4	prefill		2224.631479	2227.611574	2.980095
+9	23	0	ve2_Prob051_gates4	decode		2227.611574	2263.096947	35.485373
+9	23	0	ve2_Prob051_gates4	task	verilator	2263.096947	2266.801147	3.704200
+9	23	1	ve2_Prob051_gates4	task	yosys	2266.801147	2266.853147	0.052000
+9	24	0	mple_mbpp_92_is_undulating	prefill		2266.853147	2268.664599	1.811452
+9	24	0	mple_mbpp_92_is_undulating	decode		2268.664599	2356.673524	88.008925
+9	24	0	mple_mbpp_92_is_undulating	task	gpp	2356.673524	2357.363924	0.690400
+9	25	0	mple_mbpp_578_interleave_lists	prefill		2357.363924	2359.180374	1.816450
+9	25	0	mple_mbpp_578_interleave_lists	decode		2359.180374	2404.673550	45.493175
+9	25	0	mple_mbpp_578_interleave_lists	task	gpp	2404.673550	2405.398750	0.725200
+10	0	0	mple_HumanEval_79_decimal_to_binary	prefill		0.006001	21.426092	21.420091
+10	0	0	mple_HumanEval_79_decimal_to_binary	decode		21.426092	120.569231	99.143138
+10	0	0	mple_HumanEval_79_decimal_to_binary	task	gpp	120.569231	121.284368	0.715137
+10	1	0	mple_mbpp_299_max_aggregate	prefill		121.284368	124.905514	3.621146
+10	1	0	mple_mbpp_299_max_aggregate	decode		124.905514	211.671302	86.765788
+10	1	0	mple_mbpp_299_max_aggregate	task	gpp	211.671302	212.461814	0.790512
+10	2	0	mple_HumanEval_101_words_string	prefill		212.461814	215.590152	3.128338
+10	2	0	mple_HumanEval_101_words_string	decode		215.590152	325.005886	109.415733
+10	2	0	mple_HumanEval_101_words_string	task	gpp	325.005886	325.819244	0.813359
+10	3	0	mple_HumanEval_69_search	prefill		325.819244	331.467080	5.647835
+10	3	0	mple_HumanEval_69_search	decode		331.467080	381.236670	49.769590
+10	3	0	mple_HumanEval_69_search	task	gpp	381.236670	381.985540	0.748870
+10	4	0	mple_mbpp_132_tup_string	prefill		381.985540	385.452105	3.466565
+10	4	0	mple_mbpp_132_tup_string	decode		385.452105	427.801666	42.349561
+10	4	0	mple_mbpp_132_tup_string	task	gpp	427.801666	428.501266	0.699600
+10	5	0	mple_mbpp_132_tup_string	prefill		428.501266	430.840345	2.339079
+10	5	0	mple_mbpp_132_tup_string	decode		430.840345	458.651091	27.810746
+10	5	0	mple_mbpp_132_tup_string	task	gpp	458.651091	459.466585	0.815495
+10	6	0	mple_mbpp_64_subject_marks	prefill		459.466585	461.325359	1.858773
+10	6	0	mple_mbpp_64_subject_marks	decode		461.325359	505.459960	44.134601
+10	6	0	mple_mbpp_64_subject_marks	task	gpp	505.459960	506.229860	0.769900
+10	7	0	ve2_Prob081_7458	prefill		506.229860	508.675791	2.445931
+10	7	0	ve2_Prob081_7458	decode		508.675791	563.319534	54.643743
+10	7	0	ve2_Prob081_7458	task	verilator	563.319534	567.061234	3.741700
+10	7	1	ve2_Prob081_7458	task	yosys	567.061234	567.114234	0.053000
+10	8	0	ve2_Prob081_7458	prefill		567.114234	570.613998	3.499764
+10	8	0	ve2_Prob081_7458	decode		570.613998	633.067546	62.453547
+10	8	0	ve2_Prob081_7458	task	verilator	633.067546	636.836546	3.769000
+10	8	1	ve2_Prob081_7458	task	yosys	636.836546	636.880946	0.044400
+10	9	0	mple_HumanEval_105_by_length	prefill		636.880946	639.614068	2.733122
+10	9	0	mple_HumanEval_105_by_length	decode		639.614068	716.779962	77.165894
+10	9	0	mple_HumanEval_105_by_length	task	gpp	716.779962	717.546262	0.766300
+10	10	0	mple_mbpp_79_word_len	prefill		717.546262	719.142834	1.596572
+10	10	0	mple_mbpp_79_word_len	decode		719.142834	740.684666	21.541832
+10	10	0	mple_mbpp_79_word_len	task	gpp	740.684666	741.369166	0.684500
+10	11	0	mple_mbpp_77_is_Diff	prefill		741.369166	743.021252	1.652086
+10	11	0	mple_mbpp_77_is_Diff	decode		743.021252	835.094314	92.073062
+10	11	0	mple_mbpp_77_is_Diff	task	gpp	835.094314	835.778614	0.684300
+10	12	0	mple_HumanEval_62_derivative	prefill		835.778614	838.111438	2.332824
+10	12	0	mple_HumanEval_62_derivative	decode		838.111438	923.690832	85.579395
+10	12	0	mple_HumanEval_62_derivative	task	gpp	923.690832	924.417479	0.726647
+10	13	0	mple_mbpp_777_find_sum	prefill		924.417479	927.075048	2.657569
+10	13	0	mple_mbpp_777_find_sum	decode		927.075048	967.186116	40.111068
+10	13	0	mple_mbpp_777_find_sum	task	gpp	967.186116	967.926216	0.740100
+10	14	0	mple_mbpp_777_find_sum	prefill		967.926216	970.042486	2.116271
+10	14	0	mple_mbpp_777_find_sum	decode		970.042486	1012.176547	42.134061
+10	14	0	mple_mbpp_777_find_sum	task	gpp	1012.176547	1012.941147	0.764600
+10	15	0	mple_mbpp_777_find_sum	prefill		1012.941147	1015.239418	2.298272
+10	15	0	mple_mbpp_777_find_sum	decode		1015.239418	1058.519367	43.279949
+10	15	0	mple_mbpp_777_find_sum	task	gpp	1058.519367	1059.367196	0.847829
+10	16	0	mple_mbpp_777_find_sum	prefill		1059.367196	1061.862424	2.495228
+10	16	0	mple_mbpp_777_find_sum	decode		1061.862424	1212.026143	150.163719
+10	16	0	mple_mbpp_777_find_sum	task	gpp	1212.026143	1212.747443	0.721300
+10	17	0	cbv_Prob026_simple_stopwatch	prefill		1212.747443	1215.098551	2.351108
+10	17	0	cbv_Prob026_simple_stopwatch	decode		1215.098551	1301.191368	86.092816
+10	17	0	cbv_Prob026_simple_stopwatch	task	verilator	1301.191368	1304.934768	3.743400
+10	17	1	cbv_Prob026_simple_stopwatch	task	yosys	1304.934768	1305.030768	0.096000
+10	18	0	cbv_Prob026_simple_stopwatch	prefill		1305.030768	1307.261895	2.231128
+10	18	0	cbv_Prob026_simple_stopwatch	decode		1307.261895	1385.592046	78.330151
+10	18	0	cbv_Prob026_simple_stopwatch	task	verilator	1385.592046	1389.307220	3.715173
+10	18	1	cbv_Prob026_simple_stopwatch	task	yosys	1389.307220	1389.388720	0.081500
+10	19	0	ve2_Prob096_review2015_fsmseq	prefill		1389.388720	1391.629323	2.240603
+10	19	0	ve2_Prob096_review2015_fsmseq	decode		1391.629323	1532.237126	140.607804
+10	19	0	ve2_Prob096_review2015_fsmseq	task	verilator	1532.237126	1536.018795	3.781669
+10	19	1	ve2_Prob096_review2015_fsmseq	task	yosys	1536.018795	1536.056254	0.037459
+10	20	0	ve2_Prob096_review2015_fsmseq	prefill		1536.056254	1538.157690	2.101436
+10	20	0	ve2_Prob096_review2015_fsmseq	decode		1538.157690	1679.549440	141.391750
+10	20	0	ve2_Prob096_review2015_fsmseq	task	verilator	1679.549440	1683.293640	3.744200
+10	20	1	ve2_Prob096_review2015_fsmseq	task	yosys	1683.293640	1683.341540	0.047900
+10	21	0	mple_HumanEval_159_eat	prefill		1683.341540	1686.104407	2.762868
+10	21	0	mple_HumanEval_159_eat	decode		1686.104407	1708.527447	22.423040
+10	21	0	mple_HumanEval_159_eat	task	gpp	1708.527447	1709.217647	0.690200
+10	22	0	mple_mbpp_409_min_product_tuple	prefill		1709.217647	1710.933299	1.715652
+10	22	0	mple_mbpp_409_min_product_tuple	decode		1710.933299	1761.625634	50.692336
+10	22	0	mple_mbpp_409_min_product_tuple	task	gpp	1761.625634	1762.416509	0.790875
+10	23	0	mple_mbpp_809_check_smaller	prefill		1762.416509	1766.453200	4.036691
+10	23	0	mple_mbpp_809_check_smaller	decode		1766.453200	1811.267997	44.814798
+10	23	0	mple_mbpp_809_check_smaller	task	gpp	1811.267997	1812.041447	0.773450
+10	24	0	mple_mbpp_464_check_value	prefill		1812.041447	1813.514932	1.473485
+10	24	0	mple_mbpp_464_check_value	decode		1813.514932	1844.823023	31.308091
+10	24	0	mple_mbpp_464_check_value	task	gpp	1844.823023	1845.554423	0.731400
+10	25	0	mple_mbpp_280_sequential_search	prefill		1845.554423	1847.421027	1.866605
+10	25	0	mple_mbpp_280_sequential_search	decode		1847.421027	1877.556905	30.135877
+10	25	0	mple_mbpp_280_sequential_search	task	gpp	1877.556905	1878.378358	0.821453
+10	26	0	mple_mbpp_102_snake_to_camel	prefill		1878.378358	1880.122254	1.743896
+10	26	0	mple_mbpp_102_snake_to_camel	decode		1880.122254	1928.721220	48.598966
+10	26	0	mple_mbpp_102_snake_to_camel	task	gpp	1928.721220	1929.434063	0.712842
+10	27	0	mple_mbpp_102_snake_to_camel	prefill		1929.434063	1931.846821	2.412759
+10	27	0	mple_mbpp_102_snake_to_camel	decode		1931.846821	1977.868578	46.021757
+10	27	0	mple_mbpp_102_snake_to_camel	task	gpp	1977.868578	1978.663612	0.795034
+10	28	0	mple_mbpp_435_last_Digit	prefill		1978.663612	1980.441812	1.778200
+10	28	0	mple_mbpp_435_last_Digit	decode		1980.441812	2001.944964	21.503152
+10	28	0	mple_mbpp_435_last_Digit	task	gpp	2001.944964	2002.658764	0.713800
+10	29	0	mple_mbpp_763_find_min_diff	prefill		2002.658764	2004.437790	1.779026
+10	29	0	mple_mbpp_763_find_min_diff	decode		2004.437790	2050.694837	46.257047
+10	29	0	mple_mbpp_763_find_min_diff	task	gpp	2050.694837	2051.412737	0.717900
+10	30	0	ve2_Prob073_dff16e	prefill		2051.412737	2053.732329	2.319592
+10	30	0	ve2_Prob073_dff16e	decode		2053.732329	2108.022161	54.289832
+10	30	0	ve2_Prob073_dff16e	task	verilator	2108.022161	2111.795961	3.773800
+10	30	1	ve2_Prob073_dff16e	task	yosys	2111.795961	2111.811061	0.015100
+10	31	0	ve2_Prob073_dff16e	prefill		2111.811061	2113.938162	2.127102
+10	31	0	ve2_Prob073_dff16e	decode		2113.938162	2164.377607	50.439445
+10	31	0	ve2_Prob073_dff16e	task	verilator	2164.377607	2168.122435	3.744827
+10	31	1	ve2_Prob073_dff16e	task	yosys	2168.122435	2168.194235	0.071800
+10	32	0	ve2_Prob054_edgedetect	prefill		2168.194235	2170.270626	2.076391
+10	32	0	ve2_Prob054_edgedetect	decode		2170.270626	2199.409117	29.138491
+10	32	0	ve2_Prob054_edgedetect	task	verilator	2199.409117	2203.193717	3.784600
+10	33	0	ve2_Prob054_edgedetect	prefill		2203.193717	2205.985074	2.791357
+10	33	0	ve2_Prob054_edgedetect	decode		2205.985074	2932.544897	726.559824
+10	33	0	ve2_Prob054_edgedetect	task	verilator	2932.544897	2936.292097	3.747200
+10	33	1	ve2_Prob054_edgedetect	task	yosys	2936.292097	2936.348497	0.056400
+10	34	0	ve2_Prob054_edgedetect	prefill		2936.348497	2937.831012	1.482515
+10	34	0	ve2_Prob054_edgedetect	decode		2937.831012	3268.244959	330.413946
+10	34	0	ve2_Prob054_edgedetect	task	verilator	3268.244959	3272.018759	3.773800
+11	0	0	ve2_Prob145_circuit8	prefill		0.006358	21.806398	21.800040
+11	0	0	ve2_Prob145_circuit8	decode		21.806398	220.588392	198.781994
+11	0	0	ve2_Prob145_circuit8	task	verilator	220.588392	224.361792	3.773400
+11	1	0	ve2_Prob145_circuit8	prefill		224.361792	227.250754	2.888963
+11	1	0	ve2_Prob145_circuit8	decode		227.250754	498.536305	271.285551
+11	1	0	ve2_Prob145_circuit8	task	verilator	498.536305	502.261581	3.725276
+11	2	0	ve2_Prob145_circuit8	prefill		502.261581	505.189434	2.927853
+11	2	0	ve2_Prob145_circuit8	decode		505.189434	762.713848	257.524415
+11	2	0	ve2_Prob145_circuit8	task	verilator	762.713848	766.463946	3.750097
+11	3	0	ve2_Prob145_circuit8	prefill		766.463946	769.427159	2.963213
+11	3	0	ve2_Prob145_circuit8	decode		769.427159	1016.060220	246.633061
+11	3	0	ve2_Prob145_circuit8	task	verilator	1016.060220	1019.801191	3.740971
+11	4	0	mple_HumanEval_77_iscube	prefill		1019.801191	1023.596746	3.795555
+11	4	0	mple_HumanEval_77_iscube	decode		1023.596746	1080.407124	56.810378
+11	4	0	mple_HumanEval_77_iscube	task	gpp	1080.407124	1081.083124	0.676000
+11	5	0	mple_HumanEval_97_multiply	prefill		1081.083124	1083.265861	2.182737
+11	5	0	mple_HumanEval_97_multiply	decode		1083.265861	1106.277208	23.011347
+11	5	0	mple_HumanEval_97_multiply	task	gpp	1106.277208	1106.963408	0.686200
+11	6	0	ve2_Prob147_circuit10	prefill		1106.963408	1113.054006	6.090598
+11	6	0	ve2_Prob147_circuit10	decode		1113.054006	2153.492172	1040.438166
+11	6	0	ve2_Prob147_circuit10	task	verilator	2153.492172	2157.244372	3.752200
+11	7	0	ve2_Prob147_circuit10	prefill		2157.244372	2160.288065	3.043693
+11	7	0	ve2_Prob147_circuit10	decode		2160.288065	2803.315198	643.027134
+11	7	0	ve2_Prob147_circuit10	task	verilator	2803.315198	2807.076798	3.761600
+11	8	0	ve2_Prob147_circuit10	prefill		2807.076798	2809.437224	2.360425
+11	8	0	ve2_Prob147_circuit10	decode		2809.437224	3171.515861	362.078637
+11	8	0	ve2_Prob147_circuit10	task	verilator	3171.515861	3175.298461	3.782600
+11	9	0	ve2_Prob147_circuit10	prefill		3175.298461	3177.535391	2.236931
+11	9	0	ve2_Prob147_circuit10	decode		3177.535391	3344.320812	166.785421
+11	9	0	ve2_Prob147_circuit10	task	verilator	3344.320812	3348.042812	3.722000
+12	0	0	mple_mbpp_743_rotate_right	prefill		0.005304	21.426092	21.420788
+12	0	0	mple_mbpp_743_rotate_right	decode		21.426092	75.792185	54.366092
+12	0	0	mple_mbpp_743_rotate_right	task	gpp	75.792185	76.549868	0.757684
+12	1	0	mple_HumanEval_17_parse_music	prefill		76.549868	78.796337	2.246469
+12	1	0	mple_HumanEval_17_parse_music	decode		78.796337	191.669907	112.873570
+12	1	0	mple_HumanEval_17_parse_music	task	gpp	191.669907	192.377907	0.708000
+12	2	0	mple_mbpp_118_string_to_list	prefill		192.377907	194.046823	1.668916
+12	2	0	mple_mbpp_118_string_to_list	decode		194.046823	233.691417	39.644594
+12	2	0	mple_mbpp_118_string_to_list	task	gpp	233.691417	234.405617	0.714200
+12	3	0	mple_mbpp_95_Find_Min_Length	prefill		234.405617	236.171757	1.766140
+12	3	0	mple_mbpp_95_Find_Min_Length	decode		236.171757	276.744192	40.572435
+12	3	0	mple_mbpp_95_Find_Min_Length	task	gpp	276.744192	277.474092	0.729900
+12	4	0	mple_HumanEval_131_digits	prefill		277.474092	279.412316	1.938223
+12	4	0	mple_HumanEval_131_digits	decode		279.412316	324.058703	44.646388
+12	4	0	mple_HumanEval_131_digits	task	gpp	324.058703	324.840604	0.781901
+12	5	0	ve2_Prob136_m2014_q6	prefill		324.840604	331.467080	6.626476
+12	5	0	ve2_Prob136_m2014_q6	decode		331.467080	499.043050	167.575970
+12	5	0	ve2_Prob136_m2014_q6	task	verilator	499.043050	499.093926	0.050876
+12	6	0	ve2_Prob136_m2014_q6	prefill		499.093926	502.162389	3.068464
+12	6	0	ve2_Prob136_m2014_q6	decode		502.162389	678.276483	176.114094
+12	6	0	ve2_Prob136_m2014_q6	task	verilator	678.276483	682.039583	3.763100
+12	6	1	ve2_Prob136_m2014_q6	task	yosys	682.039583	682.089383	0.049800
+12	7	0	ve2_Prob136_m2014_q6	prefill		682.089383	684.244227	2.154844
+12	7	0	ve2_Prob136_m2014_q6	decode		684.244227	787.472223	103.227996
+12	7	0	ve2_Prob136_m2014_q6	task	verilator	787.472223	791.238923	3.766700
+12	7	1	ve2_Prob136_m2014_q6	task	yosys	791.238923	791.286723	0.047800
+12	8	0	mple_mbpp_271_even_Power_Sum	prefill		791.286723	793.100630	1.813908
+12	8	0	mple_mbpp_271_even_Power_Sum	decode		793.100630	815.952702	22.852072
+12	8	0	mple_mbpp_271_even_Power_Sum	task	gpp	815.952702	816.735595	0.782893
+12	9	0	mple_HumanEval_78_hex_key	prefill		816.735595	820.488876	3.753282
+12	9	0	mple_HumanEval_78_hex_key	decode		820.488876	856.438146	35.949270
+12	9	0	mple_HumanEval_78_hex_key	task	gpp	856.438146	857.207436	0.769290
+12	10	0	mple_mbpp_72_dif_Square	prefill		857.207436	858.685081	1.477645
+12	10	0	mple_mbpp_72_dif_Square	decode		858.685081	1113.874807	255.189726
+12	10	0	mple_mbpp_72_dif_Square	task	gpp	1113.874807	1114.548007	0.673200
+12	11	0	mple_mbpp_96_divisor	prefill		1114.548007	1116.245564	1.697557
+12	11	0	mple_mbpp_96_divisor	decode		1116.245564	1150.090782	33.845217
+12	11	0	mple_mbpp_96_divisor	task	gpp	1150.090782	1150.777482	0.686700
+12	12	0	mple_HumanEval_111_histogram	prefill		1150.777482	1153.344050	2.566568
+12	12	0	mple_HumanEval_111_histogram	decode		1153.344050	1248.097326	94.753276
+12	12	0	mple_HumanEval_111_histogram	task	gpp	1248.097326	1248.962398	0.865072
+12	13	0	mple_mbpp_640_remove_parenthesis	prefill		1248.962398	1250.829761	1.867364
+12	13	0	mple_mbpp_640_remove_parenthesis	decode		1250.829761	1305.596993	54.767231
+12	13	0	mple_mbpp_640_remove_parenthesis	task	gpp	1305.596993	1306.294993	0.698000
+12	14	0	mple_mbpp_640_remove_parenthesis	prefill		1306.294993	1308.750448	2.455456
+12	14	0	mple_mbpp_640_remove_parenthesis	decode		1308.750448	1359.143450	50.393002
+12	14	0	mple_mbpp_640_remove_parenthesis	task	gpp	1359.143450	1359.947029	0.803578
+12	15	0	mple_mbpp_640_remove_parenthesis	prefill		1359.947029	1362.062863	2.115835
+12	15	0	mple_mbpp_640_remove_parenthesis	decode		1362.062863	1416.339678	54.276814
+12	15	0	mple_mbpp_640_remove_parenthesis	task	gpp	1416.339678	1417.068178	0.728500
+12	16	0	mple_mbpp_640_remove_parenthesis	prefill		1417.068178	1419.069751	2.001573
+12	16	0	mple_mbpp_640_remove_parenthesis	decode		1419.069751	1469.339318	50.269567
+12	16	0	mple_mbpp_640_remove_parenthesis	task	gpp	1469.339318	1470.048618	0.709300
+12	17	0	mple_mbpp_736_left_insertion	prefill		1470.048618	1471.902263	1.853645
+12	17	0	mple_mbpp_736_left_insertion	decode		1471.902263	1505.066379	33.164116
+12	17	0	mple_mbpp_736_left_insertion	task	gpp	1505.066379	1505.791791	0.725413
+12	18	0	mple_mbpp_610_remove_kth_element	prefill		1505.791791	1508.953202	3.161410
+12	18	0	mple_mbpp_610_remove_kth_element	decode		1508.953202	1552.980697	44.027496
+12	18	0	mple_mbpp_610_remove_kth_element	task	gpp	1552.980697	1553.701697	0.721000
+12	19	0	mple_mbpp_610_remove_kth_element	prefill		1553.701697	1556.084265	2.382567
+12	19	0	mple_mbpp_610_remove_kth_element	decode		1556.084265	1599.409679	43.325414
+12	19	0	mple_mbpp_610_remove_kth_element	task	gpp	1599.409679	1600.119954	0.710275
+12	20	0	mple_mbpp_610_remove_kth_element	prefill		1600.119954	1603.591067	3.471113
+12	20	0	mple_mbpp_610_remove_kth_element	decode		1603.591067	1643.242130	39.651064
+12	20	0	mple_mbpp_610_remove_kth_element	task	gpp	1643.242130	1643.956030	0.713900
+12	21	0	mple_mbpp_610_remove_kth_element	prefill		1643.956030	1646.480726	2.524696
+12	21	0	mple_mbpp_610_remove_kth_element	decode		1646.480726	1688.831975	42.351248
+12	21	0	mple_mbpp_610_remove_kth_element	task	gpp	1688.831975	1689.533975	0.702000
+12	22	0	ve2_Prob091_2012_q2b	prefill		1689.533975	1692.180126	2.646152
+12	22	0	ve2_Prob091_2012_q2b	decode		1692.180126	1798.586315	106.406188
+12	22	0	ve2_Prob091_2012_q2b	task	verilator	1798.586315	1802.374515	3.788200
+12	23	0	ve2_Prob091_2012_q2b	prefill		1802.374515	1805.373808	2.999294
+12	23	0	ve2_Prob091_2012_q2b	decode		1805.373808	1913.230788	107.856979
+12	23	0	ve2_Prob091_2012_q2b	task	verilator	1913.230788	1916.987088	3.756300
+12	24	0	ve2_Prob091_2012_q2b	prefill		1916.987088	1919.988053	3.000965
+12	24	0	ve2_Prob091_2012_q2b	decode		1919.988053	2026.548064	106.560011
+12	24	0	ve2_Prob091_2012_q2b	task	verilator	2026.548064	2030.290464	3.742400
+12	25	0	ve2_Prob091_2012_q2b	prefill		2030.290464	2033.335558	3.045094
+12	25	0	ve2_Prob091_2012_q2b	decode		2033.335558	2134.840988	101.505431
+12	25	0	ve2_Prob091_2012_q2b	task	verilator	2134.840988	2138.589088	3.748100
+12	26	0	mple_mbpp_641_is_nonagonal	prefill		2138.589088	2140.413592	1.824503
+12	26	0	mple_mbpp_641_is_nonagonal	decode		2140.413592	2165.173707	24.760116
+12	26	0	mple_mbpp_641_is_nonagonal	task	gpp	2165.173707	2165.936927	0.763219
+12	27	0	mple_mbpp_138_is_Sum_Of_Powers_Of_Two	prefill		2165.936927	2167.468021	1.531095
+12	27	0	mple_mbpp_138_is_Sum_Of_Powers_Of_Two	decode		2167.468021	2224.301984	56.833963
+12	27	0	mple_mbpp_138_is_Sum_Of_Powers_Of_Two	task	gpp	2224.301984	2225.023881	0.721897
+12	28	0	mple_mbpp_138_is_Sum_Of_Powers_Of_Two	prefill		2225.023881	2227.975481	2.951600
+12	28	0	mple_mbpp_138_is_Sum_Of_Powers_Of_Two	decode		2227.975481	2328.957252	100.981771
+12	28	0	mple_mbpp_138_is_Sum_Of_Powers_Of_Two	task	gpp	2328.957252	2329.657352	0.700100
+12	29	0	mple_mbpp_138_is_Sum_Of_Powers_Of_Two	prefill		2329.657352	2331.609561	1.952208
+12	29	0	mple_mbpp_138_is_Sum_Of_Powers_Of_Two	decode		2331.609561	2378.722473	47.112912
+12	29	0	mple_mbpp_138_is_Sum_Of_Powers_Of_Two	task	gpp	2378.722473	2379.403573	0.681100
+12	30	0	mple_mbpp_138_is_Sum_Of_Powers_Of_Two	prefill		2379.403573	2381.359275	1.955702
+12	30	0	mple_mbpp_138_is_Sum_Of_Powers_Of_Two	decode		2381.359275	2529.961107	148.601833
+12	30	0	mple_mbpp_138_is_Sum_Of_Powers_Of_Two	task	gpp	2529.961107	2530.730960	0.769852
+13	0	0	mple_mbpp_753_min_k	prefill		0.004418	21.426092	21.421674
+13	0	0	mple_mbpp_753_min_k	decode		21.426092	83.496632	62.070539
+13	0	0	mple_mbpp_753_min_k	task	gpp	83.496632	84.263932	0.767300
+13	1	0	mple_HumanEval_58_common	prefill		84.263932	86.769374	2.505443
+13	1	0	mple_HumanEval_58_common	decode		86.769374	198.871334	112.101960
+13	1	0	mple_HumanEval_58_common	task	gpp	198.871334	199.634234	0.762900
+13	2	0	mple_mbpp_760_unique_Element	prefill		199.634234	201.175846	1.541612
+13	2	0	mple_mbpp_760_unique_Element	decode		201.175846	245.889603	44.713757
+13	2	0	mple_mbpp_760_unique_Element	task	gpp	245.889603	246.604403	0.714800
+13	3	0	mple_mbpp_618_div_list	prefill		246.604403	248.283610	1.679207
+13	3	0	mple_mbpp_618_div_list	decode		248.283610	291.617107	43.333497
+13	3	0	mple_mbpp_618_div_list	task	gpp	291.617107	292.338107	0.721000
+13	4	0	mple_mbpp_415_max_Product	prefill		292.338107	294.092201	1.754093
+13	4	0	mple_mbpp_415_max_Product	decode		294.092201	373.060550	78.968350
+13	4	0	mple_mbpp_415_max_Product	task	gpp	373.060550	373.812450	0.751900
+13	5	0	mple_mbpp_415_max_Product	prefill		373.812450	375.937956	2.125506
+13	5	0	mple_mbpp_415_max_Product	decode		375.937956	452.869950	76.931993
+13	5	0	mple_mbpp_415_max_Product	task	gpp	452.869950	453.603050	0.733100
+13	6	0	mple_mbpp_415_max_Product	prefill		453.603050	455.950432	2.347382
+13	6	0	mple_mbpp_415_max_Product	decode		455.950432	535.034402	79.083971
+13	6	0	mple_mbpp_415_max_Product	task	gpp	535.034402	535.752402	0.718000
+13	7	0	mple_mbpp_415_max_Product	prefill		535.752402	539.504728	3.752326
+13	7	0	mple_mbpp_415_max_Product	decode		539.504728	608.955830	69.451102
+13	7	0	mple_mbpp_415_max_Product	task	gpp	608.955830	609.683230	0.727400
+13	8	0	mple_mbpp_58_opposite_Signs	prefill		609.683230	611.326148	1.642917
+13	8	0	mple_mbpp_58_opposite_Signs	decode		611.326148	642.575477	31.249329
+13	8	0	mple_mbpp_58_opposite_Signs	task	gpp	642.575477	643.247077	0.671600
+13	9	0	ve2_Prob074_ece241_2014_q4	prefill		643.247077	646.310122	3.063045
+13	9	0	ve2_Prob074_ece241_2014_q4	decode		646.310122	702.416986	56.106864
+13	9	0	ve2_Prob074_ece241_2014_q4	task	verilator	702.416986	706.139886	3.722900
+13	9	1	ve2_Prob074_ece241_2014_q4	task	yosys	706.139886	706.193186	0.053300
+13	10	0	ve2_Prob074_ece241_2014_q4	prefill		706.193186	708.332098	2.138912
+13	10	0	ve2_Prob074_ece241_2014_q4	decode		708.332098	741.480766	33.148668
+13	10	0	ve2_Prob074_ece241_2014_q4	task	verilator	741.480766	745.192282	3.711517
+13	10	1	ve2_Prob074_ece241_2014_q4	task	yosys	745.192282	745.235624	0.043342
+13	11	0	mple_mbpp_391_convert_list_dictionary	prefill		745.235624	747.306337	2.070713
+13	11	0	mple_mbpp_391_convert_list_dictionary	decode		747.306337	1000.222585	252.916248
+13	11	0	mple_mbpp_391_convert_list_dictionary	task	gpp	1000.222585	1001.151285	0.928700
+13	12	0	mple_mbpp_391_convert_list_dictionary	prefill		1001.151285	1004.273473	3.122189
+13	12	0	mple_mbpp_391_convert_list_dictionary	decode		1004.273473	1076.108558	71.835085
+13	12	0	mple_mbpp_391_convert_list_dictionary	task	gpp	1076.108558	1077.018358	0.909800
+13	13	0	mple_mbpp_556_find_Odd_Pair	prefill		1077.018358	1078.769137	1.750779
+13	13	0	mple_mbpp_556_find_Odd_Pair	decode		1078.769137	1128.234564	49.465426
+13	13	0	mple_mbpp_556_find_Odd_Pair	task	gpp	1128.234564	1128.917364	0.682800
+13	14	0	mple_HumanEval_84_solve	prefill		1128.917364	1131.067820	2.150456
+13	14	0	mple_HumanEval_84_solve	decode		1131.067820	1220.277674	89.209854
+13	14	0	mple_HumanEval_84_solve	task	gpp	1220.277674	1220.967674	0.690000
+13	15	0	ve2_Prob133_2014_q3fsm	prefill		1220.967674	1223.498210	2.530536
+13	15	0	ve2_Prob133_2014_q3fsm	decode		1223.498210	1582.925591	359.427381
+13	15	0	ve2_Prob133_2014_q3fsm	task	verilator	1582.925591	1586.684514	3.758922
+13	16	0	ve2_Prob133_2014_q3fsm	prefill		1586.684514	1589.487442	2.802928
+13	16	0	ve2_Prob133_2014_q3fsm	decode		1589.487442	1784.180966	194.693524
+13	16	0	ve2_Prob133_2014_q3fsm	task	verilator	1784.180966	1787.957081	3.776114
+13	17	0	ve2_Prob133_2014_q3fsm	prefill		1787.957081	1790.955636	2.998555
+13	17	0	ve2_Prob133_2014_q3fsm	decode		1790.955636	2175.671944	384.716308
+13	17	0	ve2_Prob133_2014_q3fsm	task	verilator	2175.671944	2179.508550	3.836606
+13	18	0	ve2_Prob133_2014_q3fsm	prefill		2179.508550	2184.276875	4.768325
+13	18	0	ve2_Prob133_2014_q3fsm	decode		2184.276875	2508.143794	323.866919
+13	18	0	ve2_Prob133_2014_q3fsm	task	verilator	2508.143794	2512.052788	3.908993
+14	0	0	mple_mbpp_290_max_length	prefill		0.003659	21.806398	21.802739
+14	0	0	mple_mbpp_290_max_length	decode		21.806398	79.041420	57.235022
+14	0	0	mple_mbpp_290_max_length	task	gpp	79.041420	79.863897	0.822477
+14	1	0	mple_mbpp_281_all_unique	prefill		79.863897	82.423453	2.559556
+14	1	0	mple_mbpp_281_all_unique	decode		82.423453	124.905514	42.482062
+14	1	0	mple_mbpp_281_all_unique	task	gpp	124.905514	125.628214	0.722700
+14	2	0	mple_mbpp_555_difference	prefill		125.628214	127.261537	1.633323
+14	2	0	mple_mbpp_555_difference	decode		127.261537	169.487671	42.226134
+14	2	0	mple_mbpp_555_difference	task	gpp	169.487671	170.165857	0.678186
+14	3	0	mple_mbpp_266_lateralsurface_cube	prefill		170.165857	171.891340	1.725483
+14	3	0	mple_mbpp_266_lateralsurface_cube	decode		171.891340	193.703962	21.812621
+14	3	0	mple_mbpp_266_lateralsurface_cube	task	gpp	193.703962	194.389062	0.685100
+14	4	0	ve2_Prob066_edgecapture	prefill		194.389062	196.688557	2.299496
+14	4	0	ve2_Prob066_edgecapture	decode		196.688557	254.527293	57.838736
+14	4	0	ve2_Prob066_edgecapture	task	verilator	254.527293	258.237393	3.710100
+14	5	0	ve2_Prob066_edgecapture	prefill		258.237393	260.997569	2.760176
+14	5	0	ve2_Prob066_edgecapture	decode		260.997569	321.145203	60.147634
+14	5	0	ve2_Prob066_edgecapture	task	verilator	321.145203	324.912668	3.767465
+14	6	0	ve2_Prob066_edgecapture	prefill		324.912668	331.467080	6.554412
+14	6	0	ve2_Prob066_edgecapture	decode		331.467080	479.512098	148.045018
+14	6	0	ve2_Prob066_edgecapture	task	verilator	479.512098	483.319892	3.807794
+14	7	0	ve2_Prob066_edgecapture	prefill		483.319892	486.605449	3.285557
+14	7	0	ve2_Prob066_edgecapture	decode		486.605449	553.103482	66.498034
+14	7	0	ve2_Prob066_edgecapture	task	verilator	553.103482	556.856323	3.752841
+14	8	0	mple_HumanEval_107_even_odd_palindrome	prefill		556.856323	559.502387	2.646064
+14	8	0	mple_HumanEval_107_even_odd_palindrome	decode		559.502387	620.553825	61.051438
+14	8	0	mple_HumanEval_107_even_odd_palindrome	task	gpp	620.553825	621.258725	0.704900
+14	9	0	mple_mbpp_247_lps	prefill		621.258725	623.318371	2.059646
+14	9	0	mple_mbpp_247_lps	decode		623.318371	732.101435	108.783065
+14	9	0	mple_mbpp_247_lps	task	gpp	732.101435	732.836360	0.734924
+14	10	0	ve2_Prob055_conditional	prefill		732.836360	735.958821	3.122462
+14	10	0	ve2_Prob055_conditional	decode		735.958821	777.291679	41.332858
+14	10	0	ve2_Prob055_conditional	task	verilator	777.291679	781.118112	3.826433
+14	10	1	ve2_Prob055_conditional	task	yosys	781.118112	781.249812	0.131700
+14	11	0	ve2_Prob055_conditional	prefill		781.249812	783.382680	2.132868
+14	11	0	ve2_Prob055_conditional	decode		783.382680	822.490770	39.108090
+14	11	0	ve2_Prob055_conditional	task	verilator	822.490770	826.316751	3.825981
+14	11	1	ve2_Prob055_conditional	task	yosys	826.316751	826.426286	0.109535
+14	12	0	mple_HumanEval_85_add	prefill		826.426286	828.387805	1.961519
+14	12	0	mple_HumanEval_85_add	decode		828.387805	882.215168	53.827363
+14	12	0	mple_HumanEval_85_add	task	gpp	882.215168	882.916268	0.701100
+14	13	0	mple_mbpp_70_get_equal	prefill		882.916268	884.585485	1.669217
+14	13	0	mple_mbpp_70_get_equal	decode		884.585485	923.347971	38.762486
+14	13	0	mple_mbpp_70_get_equal	task	gpp	923.347971	924.106418	0.758447
+14	14	0	mple_mbpp_451_remove_whitespaces	prefill		924.106418	926.711141	2.604723
+14	14	0	mple_mbpp_451_remove_whitespaces	decode		926.711141	956.457750	29.746609
+14	14	0	mple_mbpp_451_remove_whitespaces	task	gpp	956.457750	957.164050	0.706300
+14	15	0	cbv_Prob010_integer_multiple_data_bit_width_conversion_8to16	prefill		957.164050	959.827832	2.663782
+14	15	0	cbv_Prob010_integer_multiple_data_bit_width_conversion_8to16	decode		959.827832	1057.190123	97.362290
+14	15	0	cbv_Prob010_integer_multiple_data_bit_width_conversion_8to16	task	verilator	1057.190123	1060.993647	3.803524
+14	15	1	cbv_Prob010_integer_multiple_data_bit_width_conversion_8to16	task	yosys	1060.993647	1061.040968	0.047321
+14	16	0	cbv_Prob010_integer_multiple_data_bit_width_conversion_8to16	prefill		1061.040968	1063.394041	2.353073
+14	16	0	cbv_Prob010_integer_multiple_data_bit_width_conversion_8to16	decode		1063.394041	1155.799222	92.405181
+14	16	0	cbv_Prob010_integer_multiple_data_bit_width_conversion_8to16	task	verilator	1155.799222	1159.770001	3.970779
+14	16	1	cbv_Prob010_integer_multiple_data_bit_width_conversion_8to16	task	yosys	1159.770001	1159.815701	0.045700
+14	17	0	mple_HumanEval_59_largest_prime_factor	prefill		1159.815701	1163.516173	3.700472
+14	17	0	mple_HumanEval_59_largest_prime_factor	decode		1163.516173	1226.225778	62.709605
+14	17	0	mple_HumanEval_59_largest_prime_factor	task	gpp	1226.225778	1226.893878	0.668100
+14	18	0	mple_HumanEval_152_compare	prefill		1226.893878	1229.594215	2.700338
+14	18	0	mple_HumanEval_152_compare	decode		1229.594215	1259.481651	29.887435
+14	18	0	mple_HumanEval_152_compare	task	gpp	1259.481651	1260.194451	0.712800
+14	19	0	cbv_Prob008_non-integer_data_width_conversion_24to128	prefill		1260.194451	1264.333689	4.139238
+14	19	0	cbv_Prob008_non-integer_data_width_conversion_24to128	decode		1264.333689	1992.418665	728.084976
+14	19	0	cbv_Prob008_non-integer_data_width_conversion_24to128	task	verilator	1992.418665	1996.195436	3.776771
+14	20	0	cbv_Prob008_non-integer_data_width_conversion_24to128	prefill		1996.195436	1999.762187	3.566751
+14	20	0	cbv_Prob008_non-integer_data_width_conversion_24to128	decode		1999.762187	2577.721904	577.959718
+14	20	0	cbv_Prob008_non-integer_data_width_conversion_24to128	task	verilator	2577.721904	2581.477404	3.755500
+14	21	0	cbv_Prob008_non-integer_data_width_conversion_24to128	prefill		2581.477404	2583.935413	2.458009
+14	21	0	cbv_Prob008_non-integer_data_width_conversion_24to128	decode		2583.935413	2897.537219	313.601806
+14	21	0	cbv_Prob008_non-integer_data_width_conversion_24to128	task	verilator	2897.537219	2901.324319	3.787100
+14	22	0	cbv_Prob008_non-integer_data_width_conversion_24to128	prefill		2901.324319	2903.657844	2.333525
+14	22	0	cbv_Prob008_non-integer_data_width_conversion_24to128	decode		2903.657844	3223.258767	319.600923
+14	22	0	cbv_Prob008_non-integer_data_width_conversion_24to128	task	verilator	3223.258767	3227.016367	3.757600
+15	0	0	mple_mbpp_238_number_of_substrings	prefill		0.006561	21.806398	21.799837
+15	0	0	mple_mbpp_238_number_of_substrings	decode		21.806398	35.013578	13.207181
+15	0	0	mple_mbpp_238_number_of_substrings	task	gpp	35.013578	36.091778	1.078200
+15	1	0	mple_mbpp_624_is_upper	prefill		36.091778	37.732508	1.640729
+15	1	0	mple_mbpp_624_is_upper	decode		37.732508	63.959806	26.227298
+15	1	0	mple_mbpp_624_is_upper	task	gpp	63.959806	64.653106	0.693300
+15	2	0	mple_HumanEval_14_all_prefixes	prefill		64.653106	66.460757	1.807651
+15	2	0	mple_HumanEval_14_all_prefixes	decode		66.460757	120.801501	54.340744
+15	2	0	mple_HumanEval_14_all_prefixes	task	gpp	120.801501	121.536676	0.735175
+15	3	0	ve2_Prob021_mux256to1v	prefill		121.536676	125.221357	3.684681
+15	3	0	ve2_Prob021_mux256to1v	decode		125.221357	142.425115	17.203758
+15	3	0	ve2_Prob021_mux256to1v	task	verilator	142.425115	146.184824	3.759709
+15	3	1	ve2_Prob021_mux256to1v	task	yosys	146.184824	146.974824	0.790000
+15	4	0	ve2_Prob021_mux256to1v	prefill		146.974824	149.545431	2.570606
+15	4	0	ve2_Prob021_mux256to1v	decode		149.545431	173.838948	24.293517
+15	4	0	ve2_Prob021_mux256to1v	task	verilator	173.838948	177.624954	3.786006
+15	4	1	ve2_Prob021_mux256to1v	task	yosys	177.624954	178.329146	0.704191
+15	5	0	mple_HumanEval_65_circular_shift	prefill		178.329146	180.405412	2.076266
+15	5	0	mple_HumanEval_65_circular_shift	decode		180.405412	266.122759	85.717347
+15	5	0	mple_HumanEval_65_circular_shift	task	gpp	266.122759	266.817059	0.694300
+15	6	0	mple_HumanEval_16_count_distinct_characters	prefill		266.817059	268.699728	1.882669
+15	6	0	mple_HumanEval_16_count_distinct_characters	decode		268.699728	297.002607	28.302879
+15	6	0	mple_HumanEval_16_count_distinct_characters	task	gpp	297.002607	297.706307	0.703700
+15	7	0	ve2_Prob038_count15	prefill		297.706307	300.813898	3.107591
+15	7	0	ve2_Prob038_count15	decode		300.813898	323.807308	22.993410
+15	7	0	ve2_Prob038_count15	task	verilator	323.807308	327.586151	3.778843
+15	7	1	ve2_Prob038_count15	task	yosys	327.586151	327.647451	0.061300
+15	8	0	ve2_Prob038_count15	prefill		327.647451	332.940365	5.292914
+15	8	0	ve2_Prob038_count15	decode		332.940365	358.920994	25.980629
+15	8	0	ve2_Prob038_count15	task	verilator	358.920994	362.651494	3.730500
+15	8	1	ve2_Prob038_count15	task	yosys	362.651494	362.705894	0.054400
+15	9	0	mple_mbpp_746_sector_area	prefill		362.705894	364.612687	1.906793
+15	9	0	mple_mbpp_746_sector_area	decode		364.612687	394.579789	29.967103
+15	9	0	mple_mbpp_746_sector_area	task	gpp	394.579789	395.272789	0.693000
+15	10	0	ve2_Prob060_m2014_q4k	prefill		395.272789	397.261937	1.989147
+15	10	0	ve2_Prob060_m2014_q4k	decode		397.261937	434.392655	37.130718
+15	10	0	ve2_Prob060_m2014_q4k	task	verilator	434.392655	438.233643	3.840988
+15	10	1	ve2_Prob060_m2014_q4k	task	yosys	438.233643	438.251464	0.017821
+15	11	0	ve2_Prob060_m2014_q4k	prefill		438.251464	440.184634	1.933170
+15	11	0	ve2_Prob060_m2014_q4k	decode		440.184634	477.296804	37.112170
+15	11	0	ve2_Prob060_m2014_q4k	task	verilator	477.296804	481.050960	3.754156
+15	11	1	ve2_Prob060_m2014_q4k	task	yosys	481.050960	481.067829	0.016869
+15	12	0	mple_mbpp_296_get_Inv_Count	prefill		481.067829	483.792612	2.724783
+15	12	0	mple_mbpp_296_get_Inv_Count	decode		483.792612	615.921927	132.129315
+15	12	0	mple_mbpp_296_get_Inv_Count	task	gpp	615.921927	616.647627	0.725700
+15	13	0	mple_mbpp_756_text_match_zero_one	prefill		616.647627	619.460628	2.813001
+15	13	0	mple_mbpp_756_text_match_zero_one	decode		619.460628	640.979660	21.519032
+15	13	0	mple_mbpp_756_text_match_zero_one	task	gpp	640.979660	642.497160	1.517500
+15	14	0	mple_mbpp_802_count_rotation	prefill		642.497160	645.946215	3.449055
+15	14	0	mple_mbpp_802_count_rotation	decode		645.946215	745.157783	99.211568
+15	14	0	mple_mbpp_802_count_rotation	task	gpp	745.157783	745.856895	0.699111
+15	15	0	mple_mbpp_802_count_rotation	prefill		745.856895	748.818083	2.961189
+15	15	0	mple_mbpp_802_count_rotation	decode		748.818083	847.188319	98.370236
+15	15	0	mple_mbpp_802_count_rotation	task	gpp	847.188319	847.898319	0.710000
+15	16	0	mple_mbpp_802_count_rotation	prefill		847.898319	849.906487	2.008168
+15	16	0	mple_mbpp_802_count_rotation	decode		849.906487	946.418715	96.512227
+15	16	0	mple_mbpp_802_count_rotation	task	gpp	946.418715	947.126215	0.707500
+15	17	0	mple_mbpp_802_count_rotation	prefill		947.126215	949.133266	2.007051
+15	17	0	mple_mbpp_802_count_rotation	decode		949.133266	1050.719952	101.586686
+15	17	0	mple_mbpp_802_count_rotation	task	gpp	1050.719952	1051.425852	0.705900
+15	18	0	mple_HumanEval_73_smallest_change	prefill		1051.425852	1053.917765	2.491913
+15	18	0	mple_HumanEval_73_smallest_change	decode		1053.917765	1087.900194	33.982429
+15	18	0	mple_HumanEval_73_smallest_change	task	gpp	1087.900194	1088.611394	0.711200
+15	19	0	mple_mbpp_455_check_monthnumb_number	prefill		1088.611394	1090.253420	1.642026
+15	19	0	mple_mbpp_455_check_monthnumb_number	decode		1090.253420	1148.081949	57.828529
+15	19	0	mple_mbpp_455_check_monthnumb_number	task	gpp	1148.081949	1148.769749	0.687800
+15	20	0	mple_mbpp_600_is_Even	prefill		1148.769749	1150.433643	1.663894
+15	20	0	mple_mbpp_600_is_Even	decode		1150.433643	1170.606015	20.172372
+15	20	0	mple_mbpp_600_is_Even	task	gpp	1170.606015	1171.303315	0.697300
+15	21	0	mple_mbpp_222_check_type	prefill		1171.303315	1174.399992	3.096677
+15	21	0	mple_mbpp_222_check_type	decode		1174.399992	1439.158903	264.758911
+15	21	0	mple_mbpp_222_check_type	task	gpp	1439.158903	1439.916103	0.757200
+15	22	0	mple_mbpp_222_check_type	prefill		1439.916103	1441.918499	2.002396
+15	22	0	mple_mbpp_222_check_type	decode		1441.918499	1758.887057	316.968559
+15	22	0	mple_mbpp_222_check_type	task	gpp	1758.887057	1759.649157	0.762100
+15	23	0	mple_mbpp_222_check_type	prefill		1759.649157	1761.625634	1.976477
+15	23	0	mple_mbpp_222_check_type	decode		1761.625634	2085.155446	323.529811
+15	23	0	mple_mbpp_222_check_type	task	gpp	2085.155446	2085.799246	0.643800
+15	24	0	mple_mbpp_222_check_type	prefill		2085.799246	2088.030877	2.231631
+15	24	0	mple_mbpp_222_check_type	decode		2088.030877	2386.538398	298.507521
+15	24	0	mple_mbpp_222_check_type	task	gpp	2386.538398	2387.326998	0.788600
+15	25	0	mple_mbpp_261_division_elements	prefill		2387.326998	2389.143414	1.816417
+15	25	0	mple_mbpp_261_division_elements	decode		2389.143414	2436.137199	46.993785
+15	25	0	mple_mbpp_261_division_elements	task	gpp	2436.137199	2436.857599	0.720400

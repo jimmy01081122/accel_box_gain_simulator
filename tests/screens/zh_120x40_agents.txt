@@ -1,0 +1,41 @@
+=== agents (120 columns x 40 rows) ===
+ 加速器效益模擬器
+ 選擇 agent 數（workload：omp8comp-loop）
+ C++/OpenMP 數值運算，只取算力型的題：流體格點（lattice-Boltzmann，lbm）、closest_pi、pixel_hist、spmv、gemv。
+
+  1. 4 個 agent
+  2. 8 個 agent
+  3. 16 個 agent
+  4. 32 個 agent
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 上下 移動  Enter 選取  數字 跳  ? 說明  q 返回

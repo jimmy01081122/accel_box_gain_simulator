@@ -1,0 +1,129 @@
+tool	cores	copies	mult	source	basis
+omp_write	8	1	1.000000	one	
+omp_write	8	2	1.091282	measured	
+omp_write	8	3	1.231290	measured	
+omp_write	8	4	1.376359	measured	
+omp_write	8	5	1.747131	interp	4,6
+omp_write	8	6	2.117903	measured	
+omp_write	8	7	2.448711	interp	6,8
+omp_write	8	8	2.779520	measured	
+omp_write	8	9	3.173640	interp	8,12
+omp_write	8	10	3.567759	interp	8,12
+omp_write	8	11	3.961878	interp	8,12
+omp_write	8	12	4.355998	measured	
+omp_write	8	13	4.630485	interp	12,16
+omp_write	8	14	4.904973	interp	12,16
+omp_write	8	15	5.179460	interp	12,16
+omp_write	8	16	5.453948	measured	
+omp_write	8	17	5.910626	interp	16,24
+omp_write	8	18	6.367305	interp	16,24
+omp_write	8	19	6.823983	interp	16,24
+omp_write	8	20	7.280661	interp	16,24
+omp_write	8	21	7.737340	interp	16,24
+omp_write	8	22	8.194018	interp	16,24
+omp_write	8	23	8.650697	interp	16,24
+omp_write	8	24	9.107375	measured	
+omp_write	8	25	9.459853	interp	24,32
+omp_write	8	26	9.812331	interp	24,32
+omp_write	8	27	10.164809	interp	24,32
+omp_write	8	28	10.517287	interp	24,32
+omp_write	8	29	10.869765	interp	24,32
+omp_write	8	30	11.222243	interp	24,32
+omp_write	8	31	11.574721	interp	24,32
+omp_write	8	32	11.927199	measured	
+omp_write	15	1	1.000000	one	
+omp_write	15	2	1.091282	from8	8 cores k=2
+omp_write	15	3	1.231290	from8	8 cores k=3
+omp_write	15	4	1.377229	measured	
+omp_write	15	5	1.595565	interp	4,6
+omp_write	15	6	1.813901	measured	
+omp_write	15	7	1.957589	interp	6,8
+omp_write	15	8	2.101277	measured	
+omp_write	15	9	2.434846	interp	8,12
+omp_write	15	10	2.768416	interp	8,12
+omp_write	15	11	3.101985	interp	8,12
+omp_write	15	12	3.435554	measured	
+omp_write	15	13	3.640543	interp	12,16
+omp_write	15	14	3.845532	interp	12,16
+omp_write	15	15	4.050521	interp	12,16
+omp_write	15	16	4.255510	measured	
+omp_write	15	17	4.543590	interp	16,24
+omp_write	15	18	4.831671	interp	16,24
+omp_write	15	19	5.119751	interp	16,24
+omp_write	15	20	5.407832	interp	16,24
+omp_write	15	21	5.695912	interp	16,24
+omp_write	15	22	5.983992	interp	16,24
+omp_write	15	23	6.272073	interp	16,24
+omp_write	15	24	6.560153	measured	
+omp_write	15	25	6.898598	interp	24,32
+omp_write	15	26	7.237043	interp	24,32
+omp_write	15	27	7.575488	interp	24,32
+omp_write	15	28	7.913932	interp	24,32
+omp_write	15	29	8.252377	interp	24,32
+omp_write	15	30	8.590822	interp	24,32
+omp_write	15	31	8.929267	interp	24,32
+omp_write	15	32	9.267712	measured	
+omp_read	8	1	1.000000	one	
+omp_read	8	2	1.062235	measured	
+omp_read	8	3	1.199679	measured	
+omp_read	8	4	1.349613	measured	
+omp_read	8	5	1.819033	interp	4,6
+omp_read	8	6	2.288452	measured	
+omp_read	8	7	2.582841	interp	6,8
+omp_read	8	8	2.877230	measured	
+omp_read	8	9	3.289659	interp	8,12
+omp_read	8	10	3.702088	interp	8,12
+omp_read	8	11	4.114518	interp	8,12
+omp_read	8	12	4.526947	measured	
+omp_read	8	13	4.855852	interp	12,16
+omp_read	8	14	5.184757	interp	12,16
+omp_read	8	15	5.513663	interp	12,16
+omp_read	8	16	5.842568	measured	
+omp_read	8	17	6.226132	interp	16,24
+omp_read	8	18	6.609695	interp	16,24
+omp_read	8	19	6.993259	interp	16,24
+omp_read	8	20	7.376823	interp	16,24
+omp_read	8	21	7.760387	interp	16,24
+omp_read	8	22	8.143950	interp	16,24
+omp_read	8	23	8.527514	interp	16,24
+omp_read	8	24	8.911078	measured	
+omp_read	8	25	9.380879	interp	24,32
+omp_read	8	26	9.850680	interp	24,32
+omp_read	8	27	10.320480	interp	24,32
+omp_read	8	28	10.790281	interp	24,32
+omp_read	8	29	11.260082	interp	24,32
+omp_read	8	30	11.729883	interp	24,32
+omp_read	8	31	12.199683	interp	24,32
+omp_read	8	32	12.669484	measured	
+omp_read	15	1	1.000000	one	
+omp_read	15	2	1.062235	from8	8 cores k=2
+omp_read	15	3	1.199679	from8	8 cores k=3
+omp_read	15	4	1.350234	measured	
+omp_read	15	5	1.591213	interp	4,6
+omp_read	15	6	1.832192	measured	
+omp_read	15	7	1.956921	interp	6,8
+omp_read	15	8	2.081649	measured	
+omp_read	15	9	2.432845	interp	8,12
+omp_read	15	10	2.784041	interp	8,12
+omp_read	15	11	3.135237	interp	8,12
+omp_read	15	12	3.486433	measured	
+omp_read	15	13	3.725712	interp	12,16
+omp_read	15	14	3.964991	interp	12,16
+omp_read	15	15	4.204270	interp	12,16
+omp_read	15	16	4.443549	measured	
+omp_read	15	17	4.739256	interp	16,24
+omp_read	15	18	5.034964	interp	16,24
+omp_read	15	19	5.330671	interp	16,24
+omp_read	15	20	5.626378	interp	16,24
+omp_read	15	21	5.922086	interp	16,24
+omp_read	15	22	6.217793	interp	16,24
+omp_read	15	23	6.513501	interp	16,24
+omp_read	15	24	6.809208	measured	
+omp_read	15	25	7.178678	interp	24,32
+omp_read	15	26	7.548149	interp	24,32
+omp_read	15	27	7.917619	interp	24,32
+omp_read	15	28	8.287090	interp	24,32
+omp_read	15	29	8.656560	interp	24,32
+omp_read	15	30	9.026030	interp	24,32
+omp_read	15	31	9.395501	interp	24,32
+omp_read	15	32	9.764971	measured	

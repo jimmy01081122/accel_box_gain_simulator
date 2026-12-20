@@ -1,0 +1,640 @@
+agent	round	seq	problem	kind	tool	t_start	t_end	dur_s
+0	0	0	omp_negate_odds_s	prefill		0.004315	19.204297	19.199982
+0	0	0	omp_negate_odds_s	decode		19.204297	34.344878	15.140581
+0	0	0	omp_negate_odds_s	task	omp_negate_odds	34.344878	65.734518	31.389640
+0	1	0	omp_negate_odds_s	prefill		65.734518	67.519886	1.785368
+0	1	0	omp_negate_odds_s	decode		67.519886	98.311938	30.792052
+0	1	0	omp_negate_odds_s	task	omp_negate_odds	98.311938	118.230009	19.918070
+0	2	0	omp_axpy_m	prefill		118.230009	122.489218	4.259209
+0	2	0	omp_axpy_m	decode		122.489218	145.263164	22.773946
+0	2	0	omp_axpy_m	task	omp_axpy	145.263164	155.072413	9.809249
+0	3	0	omp_axpy_m	prefill		155.072413	156.870788	1.798374
+0	3	0	omp_axpy_m	decode		156.870788	182.057075	25.186287
+0	3	0	omp_axpy_m	task	omp_axpy	182.057075	201.491242	19.434168
+0	4	0	omp_negate_odds_s~2	prefill		201.491242	201.936789	0.445547
+0	4	0	omp_negate_odds_s~2	decode		201.936789	223.167337	21.230548
+0	4	0	omp_negate_odds_s~2	task	omp_negate_odds	223.167337	246.153432	22.986095
+0	5	0	omp_negate_odds_s~2	prefill		246.153432	250.622093	4.468661
+0	5	0	omp_negate_odds_s~2	decode		250.622093	275.053972	24.431879
+0	5	0	omp_negate_odds_s~2	task	omp_negate_odds	275.053972	288.462773	13.408802
+0	6	0	omp_inverse_offset_h~3	prefill		288.462773	290.317709	1.854936
+0	6	0	omp_inverse_offset_h~3	decode		290.317709	310.524328	20.206619
+0	6	0	omp_inverse_offset_h~3	task	omp_inverse_offset	310.524328	330.962660	20.438332
+0	7	0	omp_inverse_offset_h~3	prefill		330.962660	333.161092	2.198433
+0	7	0	omp_inverse_offset_h~3	decode		333.161092	360.192000	27.030908
+0	7	0	omp_inverse_offset_h~3	task	omp_inverse_offset	360.192000	364.664596	4.472596
+0	8	0	omp_min_pairs_s~3	prefill		364.664596	365.200666	0.536070
+0	8	0	omp_min_pairs_s~3	decode		365.200666	381.286238	16.085572
+0	8	0	omp_min_pairs_s~3	task	omp_min_pairs	381.286238	393.398294	12.112056
+0	9	0	omp_min_pairs_s~3	prefill		393.398294	395.085926	1.687631
+0	9	0	omp_min_pairs_s~3	decode		395.085926	415.130909	20.044983
+0	9	0	omp_min_pairs_s~3	task	omp_min_pairs	415.130909	431.736142	16.605233
+0	10	0	omp_jacobi2d_m~3	prefill		431.736142	432.328592	0.592450
+0	10	0	omp_jacobi2d_m~3	decode		432.328592	479.379121	47.050530
+0	10	0	omp_jacobi2d_m~3	task	omp_jacobi2d	479.379121	501.291744	21.912622
+0	11	0	omp_jacobi2d_m~3	prefill		501.291744	504.018465	2.726722
+0	11	0	omp_jacobi2d_m~3	decode		504.018465	576.837271	72.818806
+0	11	0	omp_jacobi2d_m~3	task	omp_jacobi2d	576.837271	614.847108	38.009837
+0	12	0	omp_relu_m~4	prefill		614.847108	615.736935	0.889826
+0	12	0	omp_relu_m~4	decode		615.736935	629.031959	13.295025
+0	12	0	omp_relu_m~4	task	omp_relu	629.031959	634.148924	5.116965
+0	13	0	omp_relu_m~4	prefill		634.148924	636.196524	2.047600
+0	13	0	omp_relu_m~4	decode		636.196524	654.661773	18.465249
+0	13	0	omp_relu_m~4	task	omp_relu	654.661773	662.276510	7.614738
+0	14	0	omp_prefix_s~5	prefill		662.276510	662.616373	0.339862
+0	14	0	omp_prefix_s~5	decode		662.616373	771.512455	108.896082
+0	14	0	omp_prefix_s~5	task	omp_prefix	771.512455	776.020856	4.508400
+0	15	0	omp_prefix_s~5	prefill		776.020856	777.795652	1.774797
+0	15	0	omp_prefix_s~5	decode		777.795652	821.401784	43.606132
+0	15	0	omp_prefix_s~5	task	omp_prefix	821.401784	825.970580	4.568796
+1	0	0	omp_negate_odds_h	prefill		0.003712	19.204297	19.200585
+1	0	0	omp_negate_odds_h	decode		19.204297	34.344878	15.140581
+1	0	0	omp_negate_odds_h	task	omp_negate_odds	34.344878	67.517915	33.173037
+1	1	0	omp_negate_odds_h	prefill		67.517915	71.734456	4.216540
+1	1	0	omp_negate_odds_h	decode		71.734456	98.824935	27.090480
+1	1	0	omp_negate_odds_h	task	omp_negate_odds	98.824935	120.185218	21.360282
+1	2	0	omp_relu_s	prefill		120.185218	122.808820	2.623602
+1	2	0	omp_relu_s	decode		122.808820	142.138889	19.330070
+1	2	0	omp_relu_s	task	omp_relu	142.138889	147.943933	5.805044
+1	3	0	omp_relu_s	prefill		147.943933	151.602288	3.658355
+1	3	0	omp_relu_s	decode		151.602288	170.385455	18.783167
+1	3	0	omp_relu_s	task	omp_relu	170.385455	185.975740	15.590285
+1	4	0	omp_prefix_h~2	prefill		185.975740	188.146003	2.170263
+1	4	0	omp_prefix_h~2	decode		188.146003	296.491714	108.345711
+1	4	0	omp_prefix_h~2	task	omp_prefix	296.491714	303.346086	6.854372
+1	5	0	omp_prefix_h~2	prefill		303.346086	305.570466	2.224380
+1	5	0	omp_prefix_h~2	decode		305.570466	418.492918	112.922452
+1	5	0	omp_prefix_h~2	task	omp_prefix	418.492918	430.615218	12.122300
+1	6	0	omp_jacobi1d_h~3	prefill		430.615218	431.063439	0.448221
+1	6	0	omp_jacobi1d_h~3	decode		431.063439	468.174235	37.110797
+1	6	0	omp_jacobi1d_h~3	task	omp_jacobi1d	468.174235	483.016578	14.842342
+1	7	0	omp_jacobi1d_h~3	prefill		483.016578	484.767933	1.751356
+1	7	0	omp_jacobi1d_h~3	decode		484.767933	520.436870	35.668937
+1	7	0	omp_jacobi1d_h~3	task	omp_jacobi1d	520.436870	537.130774	16.693904
+1	8	0	omp_prefix_h~4	prefill		537.130774	538.968588	1.837814
+1	8	0	omp_prefix_h~4	decode		538.968588	590.184278	51.215690
+1	8	0	omp_prefix_h~4	task	omp_prefix	590.184278	590.796894	0.612616
+1	9	0	omp_prefix_h~4	prefill		590.796894	591.812718	1.015824
+1	9	0	omp_prefix_h~4	decode		591.812718	670.531203	78.718484
+1	9	0	omp_prefix_h~4	task	omp_prefix	670.531203	680.238918	9.707715
+1	10	0	omp_prefix_h~4	prefill		680.238918	684.171392	3.932474
+1	10	0	omp_prefix_h~4	decode		684.171392	785.566007	101.394615
+1	10	0	omp_prefix_h~4	task	omp_prefix	785.566007	794.705669	9.139662
+2	0	0	omp_min_pairs_h	prefill		0.001338	19.204297	19.202959
+2	0	0	omp_min_pairs_h	decode		19.204297	33.753173	14.548877
+2	0	0	omp_min_pairs_h	task	omp_min_pairs	33.753173	70.557363	36.804190
+2	1	0	omp_min_pairs_h	prefill		70.557363	77.616629	7.059266
+2	1	0	omp_min_pairs_h	decode		77.616629	99.129914	21.513285
+2	1	0	omp_min_pairs_h	task	omp_min_pairs	99.129914	126.245684	27.115769
+2	2	0	omp_min_pairs_h~2	prefill		126.245684	127.730765	1.485081
+2	2	0	omp_min_pairs_h~2	decode		127.730765	152.545808	24.815043
+2	2	0	omp_min_pairs_h~2	task	omp_min_pairs	152.545808	157.326388	4.780580
+2	3	0	omp_min_pairs_h~2	prefill		157.326388	159.777442	2.451054
+2	3	0	omp_min_pairs_h~2	decode		159.777442	182.940801	23.163359
+2	3	0	omp_min_pairs_h~2	task	omp_min_pairs	182.940801	202.267968	19.327167
+2	4	0	omp_prefix_m~2	prefill		202.267968	202.664533	0.396565
+2	4	0	omp_prefix_m~2	decode		202.664533	318.450036	115.785503
+2	4	0	omp_prefix_m~2	task	omp_prefix	318.450036	336.088695	17.638659
+2	5	0	omp_prefix_m~2	prefill		336.088695	338.405859	2.317164
+2	5	0	omp_prefix_m~2	decode		338.405859	454.945134	116.539275
+2	5	0	omp_prefix_m~2	task	omp_prefix	454.945134	463.160089	8.214956
+2	6	0	omp_prefix_s~4	prefill		463.160089	463.619504	0.459415
+2	6	0	omp_prefix_s~4	decode		463.619504	570.759311	107.139807
+2	6	0	omp_prefix_s~4	task	omp_prefix	570.759311	606.057077	35.297766
+2	7	0	omp_prefix_s~4	prefill		606.057077	609.001480	2.944403
+2	7	0	omp_prefix_s~4	decode		609.001480	751.262706	142.261226
+2	7	0	omp_prefix_s~4	task	omp_prefix	751.262706	760.483882	9.221176
+3	0	0	omp_prefix_h	prefill		0.002939	19.204297	19.201358
+3	0	0	omp_prefix_h	decode		19.204297	89.657092	70.452795
+3	0	0	omp_prefix_h	task	omp_prefix	89.657092	100.894620	11.237529
+3	1	0	omp_prefix_h	prefill		100.894620	105.677507	4.782887
+3	1	0	omp_prefix_h	decode		105.677507	224.094731	118.417223
+3	1	0	omp_prefix_h	task	omp_prefix	224.094731	246.085971	21.991240
+3	2	0	omp_relu_h~2	prefill		246.085971	249.406558	3.320587
+3	2	0	omp_relu_h~2	decode		249.406558	270.294869	20.888311
+3	2	0	omp_relu_h~2	task	omp_relu	270.294869	279.143607	8.848738
+3	3	0	omp_relu_h~2	prefill		279.143607	280.971016	1.827409
+3	3	0	omp_relu_h~2	decode		280.971016	305.837808	24.866792
+3	3	0	omp_relu_h~2	task	omp_relu	305.837808	312.762920	6.925112
+3	4	0	omp_inverse_offset_s~3	prefill		312.762920	314.595626	1.832706
+3	4	0	omp_inverse_offset_s~3	decode		314.595626	327.984950	13.389324
+3	4	0	omp_inverse_offset_s~3	task	omp_inverse_offset	327.984950	340.127090	12.142140
+3	5	0	omp_inverse_offset_s~3	prefill		340.127090	345.472220	5.345130
+3	5	0	omp_inverse_offset_s~3	decode		345.472220	364.559021	19.086801
+3	5	0	omp_inverse_offset_s~3	task	omp_inverse_offset	364.559021	383.750258	19.191237
+3	6	0	omp_negate_odds_h~3	prefill		383.750258	384.229407	0.479149
+3	6	0	omp_negate_odds_h~3	decode		384.229407	406.894738	22.665331
+3	6	0	omp_negate_odds_h~3	task	omp_negate_odds	406.894738	423.566447	16.671709
+3	7	0	omp_negate_odds_h~3	prefill		423.566447	425.459493	1.893046
+3	7	0	omp_negate_odds_h~3	decode		425.459493	450.238967	24.779474
+3	7	0	omp_negate_odds_h~3	task	omp_negate_odds	450.238967	459.483785	9.244818
+3	8	0	omp_relu_s~3	prefill		459.483785	461.857942	2.374157
+3	8	0	omp_relu_s~3	decode		461.857942	477.138065	15.280123
+3	8	0	omp_relu_s~3	task	omp_relu	477.138065	493.345817	16.207752
+3	9	0	omp_relu_s~3	prefill		493.345817	497.015643	3.669826
+3	9	0	omp_relu_s~3	decode		497.015643	517.177572	20.161930
+3	9	0	omp_relu_s~3	task	omp_relu	517.177572	544.742821	27.565248
+3	10	0	omp_jacobi2d_h~4	prefill		544.742821	545.177801	0.434981
+3	10	0	omp_jacobi2d_h~4	decode		545.177801	581.272949	36.095147
+3	10	0	omp_jacobi2d_h~4	task	omp_jacobi2d	581.272949	614.368534	33.095585
+3	11	0	omp_jacobi2d_h~4	prefill		614.368534	617.141562	2.773028
+3	11	0	omp_jacobi2d_h~4	decode		617.141562	719.461569	102.320007
+3	11	0	omp_jacobi2d_h~4	task	omp_jacobi2d	719.461569	728.203047	8.741478
+4	0	0	omp_jacobi2d_h	prefill		0.003186	19.204297	19.201111
+4	0	0	omp_jacobi2d_h	decode		19.204297	43.520345	24.316049
+4	0	0	omp_jacobi2d_h	task	omp_jacobi2d	43.520345	70.241623	26.721278
+4	1	0	omp_jacobi2d_h	prefill		70.241623	75.468077	5.226453
+4	1	0	omp_jacobi2d_h	decode		75.468077	185.671232	110.203156
+4	1	0	omp_jacobi2d_h	task	omp_jacobi2d	185.671232	201.296808	15.625576
+4	2	0	omp_inverse_offset_m~2	prefill		201.296808	201.936789	0.639981
+4	2	0	omp_inverse_offset_m~2	decode		201.936789	218.094618	16.157829
+4	2	0	omp_inverse_offset_m~2	task	omp_inverse_offset	218.094618	228.228036	10.133418
+4	3	0	omp_inverse_offset_m~2	prefill		228.228036	230.033892	1.805856
+4	3	0	omp_inverse_offset_m~2	decode		230.033892	240.848308	10.814416
+4	3	0	omp_inverse_offset_m~2	task	omp_inverse_offset	240.848308	254.552413	13.704105
+4	4	0	omp_jacobi2d_m~2	prefill		254.552413	256.370576	1.818163
+4	4	0	omp_jacobi2d_m~2	decode		256.370576	307.950456	51.579880
+4	4	0	omp_jacobi2d_m~2	task	omp_jacobi2d	307.950456	326.318441	18.367985
+4	5	0	omp_jacobi2d_m~2	prefill		326.318441	329.377772	3.059331
+4	5	0	omp_jacobi2d_m~2	decode		329.377772	431.214738	101.836966
+4	5	0	omp_jacobi2d_m~2	task	omp_jacobi2d	431.214738	439.978771	8.764032
+4	6	0	omp_relu_m~3	prefill		439.978771	440.460146	0.481375
+4	6	0	omp_relu_m~3	decode		440.460146	458.011907	17.551761
+4	6	0	omp_relu_m~3	task	omp_relu	458.011907	463.309924	5.298018
+4	7	0	omp_relu_m~3	prefill		463.309924	465.166911	1.856987
+4	7	0	omp_relu_m~3	decode		465.166911	478.709724	13.542813
+4	7	0	omp_relu_m~3	task	omp_relu	478.709724	499.264922	20.555198
+4	8	0	omp_min_pairs_m~4	prefill		499.264922	500.406318	1.141396
+4	8	0	omp_min_pairs_m~4	decode		500.406318	522.309711	21.903392
+4	8	0	omp_min_pairs_m~4	task	omp_min_pairs	522.309711	550.840340	28.530629
+4	9	0	omp_min_pairs_m~4	prefill		550.840340	554.848711	4.008370
+4	9	0	omp_min_pairs_m~4	decode		554.848711	571.038162	16.189451
+4	9	0	omp_min_pairs_m~4	task	omp_min_pairs	571.038162	611.607894	40.569732
+4	10	0	omp_relu_h~4	prefill		611.607894	615.187945	3.580051
+4	10	0	omp_relu_h~4	decode		615.187945	629.506208	14.318263
+4	10	0	omp_relu_h~4	task	omp_relu	629.506208	634.891312	5.385105
+4	11	0	omp_relu_h~4	prefill		634.891312	637.571948	2.680636
+4	11	0	omp_relu_h~4	decode		637.571948	655.067629	17.495681
+4	11	0	omp_relu_h~4	task	omp_relu	655.067629	662.711827	7.644197
+4	12	0	omp_min_pairs_h~5	prefill		662.711827	663.089365	0.377539
+4	12	0	omp_min_pairs_h~5	decode		663.089365	693.974170	30.884805
+4	12	0	omp_min_pairs_h~5	task	omp_min_pairs	693.974170	697.584308	3.610138
+4	13	0	omp_min_pairs_h~5	prefill		697.584308	699.331935	1.747627
+4	13	0	omp_min_pairs_h~5	decode		699.331935	717.180640	17.848705
+4	13	0	omp_min_pairs_h~5	task	omp_min_pairs	717.180640	729.030756	11.850116
+5	0	0	omp_min_pairs_m	prefill		0.002511	19.486130	19.483619
+5	0	0	omp_min_pairs_m	decode		19.486130	33.915989	14.429859
+5	0	0	omp_min_pairs_m	task	omp_min_pairs	33.915989	70.153003	36.237014
+5	1	0	omp_min_pairs_m	prefill		70.153003	75.468077	5.315074
+5	1	0	omp_min_pairs_m	decode		75.468077	98.986717	23.518641
+5	1	0	omp_min_pairs_m	task	omp_min_pairs	98.986717	123.801867	24.815150
+5	2	0	omp_inverse_offset_h~2	prefill		123.801867	124.360139	0.558272
+5	2	0	omp_inverse_offset_h~2	decode		124.360139	142.841061	18.480922
+5	2	0	omp_inverse_offset_h~2	task	omp_inverse_offset	142.841061	152.465254	9.624193
+5	3	0	omp_inverse_offset_h~2	prefill		152.465254	154.405287	1.940033
+5	3	0	omp_inverse_offset_h~2	decode		154.405287	171.069107	16.663820
+5	3	0	omp_inverse_offset_h~2	task	omp_inverse_offset	171.069107	187.619726	16.550619
+5	4	0	omp_jacobi2d_h~2	prefill		187.619726	188.146003	0.526277
+5	4	0	omp_jacobi2d_h~2	decode		188.146003	228.307396	40.161393
+5	4	0	omp_jacobi2d_h~2	task	omp_jacobi2d	228.307396	250.436237	22.128841
+5	5	0	omp_jacobi2d_h~2	prefill		250.436237	254.824927	4.388689
+5	5	0	omp_jacobi2d_h~2	decode		254.824927	366.851794	112.026868
+5	5	0	omp_jacobi2d_h~2	task	omp_jacobi2d	366.851794	385.565894	18.714099
+5	6	0	omp_inverse_offset_m~3	prefill		385.565894	386.096355	0.530461
+5	6	0	omp_inverse_offset_m~3	decode		386.096355	401.970346	15.873991
+5	6	0	omp_inverse_offset_m~3	task	omp_inverse_offset	401.970346	411.551027	9.580681
+5	7	0	omp_inverse_offset_m~3	prefill		411.551027	413.252479	1.701452
+5	7	0	omp_inverse_offset_m~3	decode		413.252479	431.686946	18.434467
+5	7	0	omp_inverse_offset_m~3	task	omp_inverse_offset	431.686946	439.754704	8.067757
+5	8	0	omp_jacobi2d_s~3	prefill		439.754704	440.221210	0.466507
+5	8	0	omp_jacobi2d_s~3	decode		440.221210	486.051332	45.830121
+5	8	0	omp_jacobi2d_s~3	task	omp_jacobi2d	486.051332	501.783370	15.732039
+5	9	0	omp_jacobi2d_s~3	prefill		501.783370	504.018465	2.235095
+5	9	0	omp_jacobi2d_s~3	decode		504.018465	576.144747	72.126282
+5	9	0	omp_jacobi2d_s~3	task	omp_jacobi2d	576.144747	614.799361	38.654614
+5	10	0	omp_jacobi2d_s~4	prefill		614.799361	615.736935	0.937574
+5	10	0	omp_jacobi2d_s~4	decode		615.736935	663.350517	47.613582
+5	10	0	omp_jacobi2d_s~4	task	omp_jacobi2d	663.350517	677.017858	13.667342
+5	11	0	omp_jacobi2d_s~4	prefill		677.017858	679.369918	2.352060
+5	11	0	omp_jacobi2d_s~4	decode		679.369918	778.447347	99.077429
+5	11	0	omp_jacobi2d_s~4	task	omp_jacobi2d	778.447347	788.367422	9.920075
+6	0	0	omp_prefix_s	prefill		0.000869	19.204297	19.203428
+6	0	0	omp_prefix_s	decode		19.204297	110.078463	90.874167
+6	0	0	omp_prefix_s	task	omp_prefix	110.078463	126.021287	15.942824
+6	1	0	omp_prefix_s	prefill		126.021287	129.315195	3.293907
+6	1	0	omp_prefix_s	decode		129.315195	260.227634	130.912440
+6	1	0	omp_prefix_s	task	omp_prefix	260.227634	263.993825	3.766191
+6	2	0	omp_jacobi2d_s~2	prefill		263.993825	264.445484	0.451659
+6	2	0	omp_jacobi2d_s~2	decode		264.445484	317.473198	53.027714
+6	2	0	omp_jacobi2d_s~2	task	omp_jacobi2d	317.473198	339.177892	21.704695
+6	3	0	omp_jacobi2d_s~2	prefill		339.177892	345.233753	6.055861
+6	3	0	omp_jacobi2d_s~2	decode		345.233753	442.725936	97.492183
+6	3	0	omp_jacobi2d_s~2	task	omp_jacobi2d	442.725936	447.831217	5.105281
+6	4	0	omp_axpy_m~3	prefill		447.831217	449.784131	1.952914
+6	4	0	omp_axpy_m~3	decode		449.784131	472.028459	22.244328
+6	4	0	omp_axpy_m~3	task	omp_axpy	472.028459	495.822867	23.794408
+6	5	0	omp_axpy_m~3	prefill		495.822867	499.898170	4.075303
+6	5	0	omp_axpy_m~3	decode		499.898170	521.754578	21.856408
+6	5	0	omp_axpy_m~3	task	omp_axpy	521.754578	549.287296	27.532718
+6	6	0	omp_inverse_offset_m~4	prefill		549.287296	550.133444	0.846147
+6	6	0	omp_inverse_offset_m~4	decode		550.133444	563.768283	13.634839
+6	6	0	omp_inverse_offset_m~4	task	omp_inverse_offset	563.768283	573.088400	9.320117
+6	7	0	omp_inverse_offset_m~4	prefill		573.088400	574.710195	1.621795
+6	7	0	omp_inverse_offset_m~4	decode		574.710195	581.272949	6.562754
+6	7	0	omp_inverse_offset_m~4	task	omp_inverse_offset	581.272949	613.825228	32.552280
+6	8	0	omp_jacobi1d_h~4	prefill		613.825228	615.187945	1.362717
+6	8	0	omp_jacobi1d_h~4	decode		615.187945	647.103740	31.915795
+6	8	0	omp_jacobi1d_h~4	task	omp_jacobi1d	647.103740	657.746513	10.642774
+6	9	0	omp_jacobi1d_h~4	prefill		657.746513	660.801443	3.054930
+6	9	0	omp_jacobi1d_h~4	decode		660.801443	704.054339	43.252896
+6	9	0	omp_jacobi1d_h~4	task	omp_jacobi1d	704.054339	724.225645	20.171307
+6	10	0	omp_min_pairs_s~5	prefill		724.225645	726.525532	2.299886
+6	10	0	omp_min_pairs_s~5	decode		726.525532	749.307799	22.782268
+6	10	0	omp_min_pairs_s~5	task	omp_min_pairs	749.307799	760.526067	11.218267
+6	11	0	omp_min_pairs_s~5	prefill		760.526067	762.389845	1.863778
+6	11	0	omp_min_pairs_s~5	decode		762.389845	780.393301	18.003456
+6	11	0	omp_min_pairs_s~5	task	omp_min_pairs	780.393301	792.704145	12.310844
+7	0	0	omp_inverse_offset_h	prefill		0.000000	13.700203	13.700203
+7	0	0	omp_inverse_offset_h	decode		13.700203	28.840743	15.140539
+7	0	0	omp_inverse_offset_h	task	omp_inverse_offset	28.840743	61.338222	32.497480
+7	1	0	omp_inverse_offset_h	prefill		61.338222	63.421402	2.083180
+7	1	0	omp_inverse_offset_h	decode		63.421402	88.651668	25.230266
+7	1	0	omp_inverse_offset_h	task	omp_inverse_offset	88.651668	100.030973	11.379305
+7	2	0	omp_jacobi2d_m	prefill		100.030973	104.215226	4.184253
+7	2	0	omp_jacobi2d_m	decode		104.215226	160.573163	56.357937
+7	2	0	omp_jacobi2d_m	task	omp_jacobi2d	160.573163	176.078388	15.505224
+7	3	0	omp_jacobi2d_m	prefill		176.078388	178.541850	2.463463
+7	3	0	omp_jacobi2d_m	decode		178.541850	271.806362	93.264512
+7	3	0	omp_jacobi2d_m	task	omp_jacobi2d	271.806362	288.291671	16.485309
+7	4	0	omp_relu_s~2	prefill		288.291671	290.865790	2.574119
+7	4	0	omp_relu_s~2	decode		290.865790	312.245433	21.379643
+7	4	0	omp_relu_s~2	task	omp_relu	312.245433	324.791937	12.546504
+7	5	0	omp_relu_s~2	prefill		324.791937	329.135606	4.343669
+7	5	0	omp_relu_s~2	decode		329.135606	355.244885	26.109280
+7	5	0	omp_relu_s~2	task	omp_relu	355.244885	359.484009	4.239123
+7	6	0	omp_jacobi2d_h~3	prefill		359.484009	359.930849	0.446840
+7	6	0	omp_jacobi2d_h~3	decode		359.930849	404.240681	44.309832
+7	6	0	omp_jacobi2d_h~3	task	omp_jacobi2d	404.240681	416.082626	11.841944
+7	7	0	omp_jacobi2d_h~3	prefill		416.082626	417.979725	1.897099
+7	7	0	omp_jacobi2d_h~3	decode		417.979725	519.250127	101.270402
+7	7	0	omp_jacobi2d_h~3	task	omp_jacobi2d	519.250127	545.582869	26.332742
+7	8	0	omp_negate_odds_h~4	prefill		545.582869	545.982609	0.399741
+7	8	0	omp_negate_odds_h~4	decode		545.982609	569.279849	23.297240
+7	8	0	omp_negate_odds_h~4	task	omp_negate_odds	569.279849	607.111014	37.831165
+7	9	0	omp_negate_odds_h~4	prefill		607.111014	610.604591	3.493577
+7	9	0	omp_negate_odds_h~4	decode		610.604591	632.838922	22.234331
+7	9	0	omp_negate_odds_h~4	task	omp_negate_odds	632.838922	640.538119	7.699197
+7	10	0	omp_axpy_s~4	prefill		640.538119	640.929588	0.391469
+7	10	0	omp_axpy_s~4	decode		640.929588	666.267249	25.337662
+7	10	0	omp_axpy_s~4	task	omp_axpy	666.267249	679.722601	13.455351
+7	11	0	omp_axpy_s~4	prefill		679.722601	683.827186	4.104586
+7	11	0	omp_axpy_s~4	decode		683.827186	706.177348	22.350162
+7	11	0	omp_axpy_s~4	task	omp_axpy	706.177348	725.575265	19.397916
+8	0	0	omp_axpy_h	prefill		0.002726	19.204297	19.201571
+8	0	0	omp_axpy_h	decode		19.204297	33.196508	13.992211
+8	0	0	omp_axpy_h	task	omp_axpy	33.196508	66.265334	33.068826
+8	1	0	omp_axpy_h	prefill		66.265334	70.263358	3.998025
+8	1	0	omp_axpy_h	decode		70.263358	97.384544	27.121186
+8	1	0	omp_axpy_h	task	omp_axpy	97.384544	119.482368	22.097824
+8	2	0	omp_axpy_s	prefill		119.482368	122.808820	3.326452
+8	2	0	omp_axpy_s	decode		122.808820	145.735372	22.926553
+8	2	0	omp_axpy_s	task	omp_axpy	145.735372	155.411530	9.676157
+8	3	0	omp_axpy_s	prefill		155.411530	158.373833	2.962303
+8	3	0	omp_axpy_s	decode		158.373833	178.541850	20.168018
+8	3	0	omp_axpy_s	task	omp_axpy	178.541850	196.657543	18.115693
+8	4	0	omp_min_pairs_s~2	prefill		196.657543	196.933737	0.276194
+8	4	0	omp_min_pairs_s~2	decode		196.933737	218.568867	21.635130
+8	4	0	omp_min_pairs_s~2	task	omp_min_pairs	218.568867	237.488356	18.919489
+8	5	0	omp_min_pairs_s~2	prefill		237.488356	239.115124	1.626768
+8	5	0	omp_min_pairs_s~2	decode		239.115124	265.107563	25.992439
+8	5	0	omp_min_pairs_s~2	task	omp_min_pairs	265.107563	269.202124	4.094561
+8	6	0	omp_relu_m~2	prefill		269.202124	269.559469	0.357345
+8	6	0	omp_relu_m~2	decode		269.559469	286.472594	16.913125
+8	6	0	omp_relu_m~2	task	omp_relu	286.472594	290.319496	3.846902
+8	7	0	omp_relu_m~2	prefill		290.319496	292.330163	2.010667
+8	7	0	omp_relu_m~2	decode		292.330163	311.874132	19.543969
+8	7	0	omp_relu_m~2	task	omp_relu	311.874132	331.195963	19.321831
+8	8	0	omp_min_pairs_m~3	prefill		331.195963	331.542237	0.346274
+8	8	0	omp_min_pairs_m~3	decode		331.542237	364.177105	32.634868
+8	8	0	omp_min_pairs_m~3	task	omp_min_pairs	364.177105	388.065590	23.888485
+8	9	0	omp_min_pairs_m~3	prefill		388.065590	390.111557	2.045966
+8	9	0	omp_min_pairs_m~3	decode		390.111557	411.833792	21.722235
+8	9	0	omp_min_pairs_m~3	task	omp_min_pairs	411.833792	429.604686	17.770894
+8	10	0	omp_jacobi1d_m~3	prefill		429.604686	430.099253	0.494567
+8	10	0	omp_jacobi1d_m~3	decode		430.099253	467.699987	37.600734
+8	10	0	omp_jacobi1d_m~3	task	omp_jacobi1d	467.699987	480.498449	12.798462
+8	11	0	omp_jacobi1d_m~3	prefill		480.498449	482.144736	1.646286
+8	11	0	omp_jacobi1d_m~3	decode		482.144736	519.064190	36.919455
+8	11	0	omp_jacobi1d_m~3	task	omp_jacobi1d	519.064190	544.848469	25.784279
+8	12	0	omp_min_pairs_s~4	prefill		544.848469	545.177801	0.329332
+8	12	0	omp_min_pairs_s~4	decode		545.177801	567.392424	22.214622
+8	12	0	omp_min_pairs_s~4	task	omp_min_pairs	567.392424	611.085053	43.692629
+8	13	0	omp_min_pairs_s~4	prefill		611.085053	615.736935	4.651882
+8	13	0	omp_min_pairs_s~4	decode		615.736935	633.547000	17.810065
+8	13	0	omp_min_pairs_s~4	task	omp_min_pairs	633.547000	641.754743	8.207743
+8	14	0	omp_relu_s~4	prefill		641.754743	643.879972	2.125229
+8	14	0	omp_relu_s~4	decode		643.879972	663.502228	19.622257
+8	14	0	omp_relu_s~4	task	omp_relu	663.502228	672.460363	8.958135
+8	15	0	omp_relu_s~4	prefill		672.460363	677.254775	4.794412
+8	15	0	omp_relu_s~4	decode		677.254775	700.528585	23.273810
+8	15	0	omp_relu_s~4	task	omp_relu	700.528585	712.874253	12.345668
+8	16	0	omp_min_pairs_m~5	prefill		712.874253	713.425010	0.550757
+8	16	0	omp_min_pairs_m~5	decode		713.425010	737.611066	24.186057
+8	16	0	omp_min_pairs_m~5	task	omp_min_pairs	737.611066	741.920373	4.309307
+8	17	0	omp_min_pairs_m~5	prefill		741.920373	744.060699	2.140326
+8	17	0	omp_min_pairs_m~5	decode		744.060699	763.073693	19.012994
+8	17	0	omp_min_pairs_m~5	task	omp_min_pairs	763.073693	767.293878	4.220185
+9	0	0	omp_relu_h	prefill		0.004745	19.486130	19.481385
+9	0	0	omp_relu_h	decode		19.486130	30.255775	10.769646
+9	0	0	omp_relu_h	task	omp_relu	30.255775	47.927995	17.672220
+9	1	0	omp_relu_h	prefill		47.927995	49.415122	1.487127
+9	1	0	omp_relu_h	decode		49.415122	55.690506	6.275384
+9	1	0	omp_relu_h	task	omp_relu	55.690506	73.737638	18.047133
+9	2	0	omp_jacobi1d_m	prefill		73.737638	78.788353	5.050715
+9	2	0	omp_jacobi1d_m	decode		78.788353	114.740514	35.952161
+9	2	0	omp_jacobi1d_m	task	omp_jacobi1d	114.740514	127.054376	12.313862
+9	3	0	omp_jacobi1d_m	prefill		127.054376	129.315195	2.260818
+9	3	0	omp_jacobi1d_m	decode		129.315195	168.901968	39.586773
+9	3	0	omp_jacobi1d_m	task	omp_jacobi1d	168.901968	184.101054	15.199087
+9	4	0	omp_axpy_h~2	prefill		184.101054	184.646075	0.545021
+9	4	0	omp_axpy_h~2	decode		184.646075	203.119369	18.473294
+9	4	0	omp_axpy_h~2	task	omp_axpy	203.119369	210.149798	7.030429
+9	5	0	omp_axpy_h~2	prefill		210.149798	212.888690	2.738892
+9	5	0	omp_axpy_h~2	decode		212.888690	227.167547	14.278857
+9	5	0	omp_axpy_h~2	task	omp_axpy	227.167547	251.038563	23.871016
+9	6	0	omp_jacobi1d_m~2	prefill		251.038563	254.824927	3.786364
+9	6	0	omp_jacobi1d_m~2	decode		254.824927	292.481463	37.656536
+9	6	0	omp_jacobi1d_m~2	task	omp_jacobi1d	292.481463	302.049502	9.568040
+9	7	0	omp_jacobi1d_m~2	prefill		302.049502	305.570466	3.520963
+9	7	0	omp_jacobi1d_m~2	decode		305.570466	348.749019	43.178553
+9	7	0	omp_jacobi1d_m~2	task	omp_jacobi1d	348.749019	353.233565	4.484546
+9	8	0	omp_prefix_h~3	prefill		353.233565	354.983734	1.750169
+9	8	0	omp_prefix_h~3	decode		354.983734	473.820361	118.836627
+9	8	0	omp_prefix_h~3	task	omp_prefix	473.820361	474.226683	0.406321
+9	9	0	omp_prefix_h~3	prefill		474.226683	475.966413	1.739730
+9	9	0	omp_prefix_h~3	decode		475.966413	575.109018	99.142606
+9	9	0	omp_prefix_h~3	task	omp_prefix	575.109018	609.711375	34.602357
+9	10	0	omp_prefix_h~3	prefill		609.711375	613.786181	4.074806
+9	10	0	omp_prefix_h~3	decode		613.786181	744.060699	130.274518
+9	10	0	omp_prefix_h~3	task	omp_prefix	744.060699	749.954305	5.893606
+10	0	0	omp_jacobi1d_s	prefill		0.004642	19.204297	19.199655
+10	0	0	omp_jacobi1d_s	decode		19.204297	39.168354	19.964057
+10	0	0	omp_jacobi1d_s	task	omp_jacobi1d	39.168354	68.594632	29.426278
+10	1	0	omp_jacobi1d_s	prefill		68.594632	73.698712	5.104079
+10	1	0	omp_jacobi1d_s	decode		73.698712	136.283482	62.584770
+10	1	0	omp_jacobi1d_s	task	omp_jacobi1d	136.283482	141.694208	5.410726
+10	2	0	omp_inverse_offset_s~2	prefill		141.694208	142.138889	0.444682
+10	2	0	omp_inverse_offset_s~2	decode		142.138889	162.780153	20.641264
+10	2	0	omp_inverse_offset_s~2	task	omp_inverse_offset	162.780153	178.249104	15.468951
+10	3	0	omp_inverse_offset_s~2	prefill		178.249104	182.057075	3.807970
+10	3	0	omp_inverse_offset_s~2	decode		182.057075	196.167647	14.110572
+10	3	0	omp_inverse_offset_s~2	task	omp_inverse_offset	196.167647	207.070719	10.903072
+10	4	0	omp_jacobi1d_s~2	prefill		207.070719	209.258638	2.187919
+10	4	0	omp_jacobi1d_s~2	decode		209.258638	236.226718	26.968080
+10	4	0	omp_jacobi1d_s~2	task	omp_jacobi1d	236.226718	254.219674	17.992956
+10	5	0	omp_jacobi1d_s~2	prefill		254.219674	256.619227	2.399553
+10	5	0	omp_jacobi1d_s~2	decode		256.619227	292.073158	35.453932
+10	5	0	omp_jacobi1d_s~2	task	omp_jacobi1d	292.073158	301.942982	9.869824
+10	6	0	omp_min_pairs_h~3	prefill		301.942982	304.021084	2.078102
+10	6	0	omp_min_pairs_h~3	decode		304.021084	323.450004	19.428919
+10	6	0	omp_min_pairs_h~3	task	omp_min_pairs	323.450004	339.585301	16.135297
+10	7	0	omp_min_pairs_h~3	prefill		339.585301	345.233753	5.648452
+10	7	0	omp_min_pairs_h~3	decode		345.233753	369.129452	23.895699
+10	7	0	omp_min_pairs_h~3	task	omp_min_pairs	369.129452	392.194980	23.065528
+10	8	0	omp_jacobi1d_s~3	prefill		392.194980	393.286797	1.091817
+10	8	0	omp_jacobi1d_s~3	decode		393.286797	427.682832	34.396035
+10	8	0	omp_jacobi1d_s~3	task	omp_jacobi1d	427.682832	437.029937	9.347104
+10	9	0	omp_jacobi1d_s~3	prefill		437.029937	438.662048	1.632111
+10	9	0	omp_jacobi1d_s~3	decode		438.662048	473.449060	34.787013
+10	9	0	omp_jacobi1d_s~3	task	omp_jacobi1d	473.449060	497.040441	23.591381
+10	10	0	omp_inverse_offset_s~4	prefill		497.040441	500.406318	3.365877
+10	10	0	omp_inverse_offset_s~4	decode		500.406318	517.177572	16.771254
+10	10	0	omp_inverse_offset_s~4	task	omp_inverse_offset	517.177572	546.267841	29.090268
+10	11	0	omp_inverse_offset_s~4	prefill		546.267841	550.133444	3.865603
+10	11	0	omp_inverse_offset_s~4	decode		550.133444	565.880931	15.747487
+10	11	0	omp_inverse_offset_s~4	task	omp_inverse_offset	565.880931	594.300078	28.419147
+10	12	0	omp_prefix_m~4	prefill		594.300078	594.569711	0.269633
+10	12	0	omp_prefix_m~4	decode		594.569711	688.434940	93.865229
+10	12	0	omp_prefix_m~4	task	omp_prefix	688.434940	692.226562	3.791622
+10	13	0	omp_prefix_m~4	prefill		692.226562	693.974170	1.747609
+10	13	0	omp_prefix_m~4	decode		693.974170	786.555088	92.580917
+10	13	0	omp_prefix_m~4	task	omp_prefix	786.555088	794.796557	8.241470
+11	0	0	omp_negate_odds_m	prefill		0.003904	19.486130	19.482226
+11	0	0	omp_negate_odds_m	decode		19.486130	34.456501	14.970371
+11	0	0	omp_negate_odds_m	task	omp_negate_odds	34.456501	61.323976	26.867475
+11	1	0	omp_negate_odds_m	prefill		61.323976	63.421402	2.097426
+11	1	0	omp_negate_odds_m	decode		63.421402	95.760994	32.339592
+11	1	0	omp_negate_odds_m	task	omp_negate_odds	95.760994	112.601234	16.840240
+11	2	0	omp_relu_m	prefill		112.601234	114.740514	2.139280
+11	2	0	omp_relu_m	decode		114.740514	134.468452	19.727938
+11	2	0	omp_relu_m	task	omp_relu	134.468452	139.752722	5.284270
+11	3	0	omp_relu_m	prefill		139.752722	141.665897	1.913175
+11	3	0	omp_relu_m	decode		141.665897	163.016491	21.350595
+11	3	0	omp_relu_m	task	omp_relu	163.016491	177.546503	14.530012
+11	4	0	omp_min_pairs_m~2	prefill		177.546503	178.541850	0.995347
+11	4	0	omp_min_pairs_m~2	decode		178.541850	201.030676	22.488826
+11	4	0	omp_min_pairs_m~2	task	omp_min_pairs	201.030676	209.744657	8.713981
+11	5	0	omp_min_pairs_m~2	prefill		209.744657	212.650564	2.905907
+11	5	0	omp_min_pairs_m~2	decode		212.650564	228.680442	16.029878
+11	5	0	omp_min_pairs_m~2	task	omp_min_pairs	228.680442	253.588640	24.908198
+11	6	0	omp_jacobi1d_h~2	prefill		253.588640	254.824927	1.236286
+11	6	0	omp_jacobi1d_h~2	decode		254.824927	290.317709	35.492783
+11	6	0	omp_jacobi1d_h~2	task	omp_jacobi1d	290.317709	298.266802	7.949092
+11	7	0	omp_jacobi1d_h~2	prefill		298.266802	300.285660	2.018859
+11	7	0	omp_jacobi1d_h~2	decode		300.285660	345.472220	45.186559
+11	7	0	omp_jacobi1d_h~2	task	omp_jacobi1d	345.472220	350.035867	4.563647
+11	8	0	omp_axpy_h~3	prefill		350.035867	350.454228	0.418361
+11	8	0	omp_axpy_h~3	decode		350.454228	371.860959	21.406730
+11	8	0	omp_axpy_h~3	task	omp_axpy	371.860959	391.569887	19.708928
+11	9	0	omp_axpy_h~3	prefill		391.569887	393.286797	1.716910
+11	9	0	omp_axpy_h~3	decode		393.286797	411.833792	18.546995
+11	9	0	omp_axpy_h~3	task	omp_axpy	411.833792	428.233046	16.399254
+11	10	0	omp_relu_h~3	prefill		428.233046	429.666377	1.433330
+11	10	0	omp_relu_h~3	decode		429.666377	446.679232	17.012856
+11	10	0	omp_relu_h~3	task	omp_relu	446.679232	451.918268	5.239036
+11	11	0	omp_relu_h~3	prefill		451.918268	454.034951	2.116683
+11	11	0	omp_relu_h~3	decode		454.034951	470.141034	16.106083
+11	11	0	omp_relu_h~3	task	omp_relu	470.141034	492.142845	22.001811
+11	12	0	omp_min_pairs_h~4	prefill		492.142845	492.546900	0.404055
+11	12	0	omp_min_pairs_h~4	decode		492.546900	520.275088	27.728188
+11	12	0	omp_min_pairs_h~4	task	omp_min_pairs	520.275088	550.680620	30.405532
+11	13	0	omp_min_pairs_h~4	prefill		550.680620	553.677955	2.997335
+11	13	0	omp_min_pairs_h~4	decode		553.677955	570.902508	17.224553
+11	13	0	omp_min_pairs_h~4	task	omp_min_pairs	570.902508	614.321969	43.419461
+11	14	0	omp_jacobi2d_m~4	prefill		614.321969	615.736935	1.414966
+11	14	0	omp_jacobi2d_m~4	decode		615.736935	663.350517	47.613582
+11	14	0	omp_jacobi2d_m~4	task	omp_jacobi2d	663.350517	674.515384	11.164868
+11	15	0	omp_jacobi2d_m~4	prefill		674.515384	677.754250	3.238866
+11	15	0	omp_jacobi2d_m~4	decode		677.754250	845.520697	167.766447
+11	15	0	omp_jacobi2d_m~4	task	omp_jacobi2d	845.520697	849.561928	4.041230
+12	0	0	omp_inverse_offset_m	prefill		0.004154	19.486130	19.481976
+12	0	0	omp_inverse_offset_m	decode		19.486130	29.226511	9.740381
+12	0	0	omp_inverse_offset_m	task	omp_inverse_offset	29.226511	59.486974	30.260463
+12	1	0	omp_inverse_offset_m	prefill		59.486974	61.008067	1.521093
+12	1	0	omp_inverse_offset_m	decode		61.008067	84.900620	23.892553
+12	1	0	omp_inverse_offset_m	task	omp_inverse_offset	84.900620	89.945332	5.044712
+12	2	0	omp_jacobi1d_h	prefill		89.945332	92.458779	2.513447
+12	2	0	omp_jacobi1d_h	decode		92.458779	132.121747	39.662967
+12	2	0	omp_jacobi1d_h	task	omp_jacobi1d	132.121747	138.042894	5.921147
+12	3	0	omp_jacobi1d_h	prefill		138.042894	139.786930	1.744037
+12	3	0	omp_jacobi1d_h	decode		139.786930	182.427803	42.640873
+12	3	0	omp_jacobi1d_h	task	omp_jacobi1d	182.427803	201.033967	18.606164
+12	4	0	omp_negate_odds_m~2	prefill		201.033967	201.442735	0.408768
+12	4	0	omp_negate_odds_m~2	decode		201.442735	222.963960	21.521225
+12	4	0	omp_negate_odds_m~2	task	omp_negate_odds	222.963960	242.014352	19.050392
+12	5	0	omp_negate_odds_m~2	prefill		242.014352	243.719459	1.705107
+12	5	0	omp_negate_odds_m~2	decode		243.719459	269.820620	26.101161
+12	5	0	omp_negate_odds_m~2	task	omp_negate_odds	269.820620	282.007905	12.187285
+12	6	0	omp_axpy_m~2	prefill		282.007905	284.240728	2.232823
+12	6	0	omp_axpy_m~2	decode		284.240728	311.468275	27.227547
+12	6	0	omp_axpy_m~2	task	omp_axpy	311.468275	332.526781	21.058506
+12	7	0	omp_axpy_m~2	prefill		332.526781	334.596866	2.070085
+12	7	0	omp_axpy_m~2	decode		334.596866	364.322682	29.725816
+12	7	0	omp_axpy_m~2	task	omp_axpy	364.322682	383.903198	19.580515
+12	8	0	omp_negate_odds_m~3	prefill		383.903198	384.229407	0.326209
+12	8	0	omp_negate_odds_m~3	decode		384.229407	406.082662	21.853255
+12	8	0	omp_negate_odds_m~3	task	omp_negate_odds	406.082662	419.485714	13.403052
+12	9	0	omp_negate_odds_m~3	prefill		419.485714	421.434735	1.949021
+12	9	0	omp_negate_odds_m~3	decode		421.434735	445.774813	24.340078
+12	9	0	omp_negate_odds_m~3	task	omp_negate_odds	445.774813	453.303076	7.528264
+12	10	0	omp_axpy_s~3	prefill		453.303076	454.034951	0.731874
+12	10	0	omp_axpy_s~3	decode		454.034951	474.695307	20.660356
+12	10	0	omp_axpy_s~3	task	omp_axpy	474.695307	499.008731	24.313424
+12	11	0	omp_axpy_s~3	prefill		499.008731	502.170869	3.162138
+12	11	0	omp_axpy_s~3	decode		502.170869	522.040621	19.869752
+12	11	0	omp_axpy_s~3	task	omp_axpy	522.040621	549.897495	27.856874
+12	12	0	omp_negate_odds_s~4	prefill		549.897495	550.566320	0.668825
+12	12	0	omp_negate_odds_s~4	decode		550.566320	570.434518	19.868198
+12	12	0	omp_negate_odds_s~4	task	omp_negate_odds	570.434518	606.207118	35.772600
+12	13	0	omp_negate_odds_s~4	prefill		606.207118	610.178781	3.971662
+12	13	0	omp_negate_odds_s~4	decode		610.178781	638.785627	28.606846
+12	13	0	omp_negate_odds_s~4	task	omp_negate_odds	638.785627	645.765108	6.979481
+12	14	0	omp_inverse_offset_h~5	prefill		645.765108	646.193598	0.428490
+12	14	0	omp_inverse_offset_h~5	decode		646.193598	665.861393	19.667795
+12	14	0	omp_inverse_offset_h~5	task	omp_inverse_offset	665.861393	679.382979	13.521587
+12	15	0	omp_inverse_offset_h~5	prefill		679.382979	682.471808	3.088829
+12	15	0	omp_inverse_offset_h~5	decode		682.471808	703.242116	20.770307
+12	15	0	omp_inverse_offset_h~5	task	omp_inverse_offset	703.242116	722.804995	19.562879
+12	16	0	omp_axpy_h~5	prefill		722.804995	726.019855	3.214860
+12	16	0	omp_axpy_h~5	decode		726.019855	748.112184	22.092329
+12	16	0	omp_axpy_h~5	task	omp_axpy	748.112184	758.803268	10.691084
+12	17	0	omp_axpy_h~5	prefill		758.803268	760.585749	1.782481
+12	17	0	omp_axpy_h~5	decode		760.585749	779.590467	19.004718
+12	17	0	omp_axpy_h~5	task	omp_axpy	779.590467	790.378664	10.788196
+13	0	0	omp_inverse_offset_s	prefill		0.001650	19.204297	19.202647
+13	0	0	omp_inverse_offset_s	decode		19.204297	29.080934	9.876637
+13	0	0	omp_inverse_offset_s	task	omp_inverse_offset	29.080934	61.696374	32.615441
+13	1	0	omp_inverse_offset_s	prefill		61.696374	64.731650	3.035275
+13	1	0	omp_inverse_offset_s	decode		64.731650	88.949014	24.217364
+13	1	0	omp_inverse_offset_s	task	omp_inverse_offset	88.949014	100.727109	11.778095
+13	2	0	omp_jacobi2d_s	prefill		100.727109	105.412638	4.685528
+13	2	0	omp_jacobi2d_s	decode		105.412638	160.813354	55.400717
+13	2	0	omp_jacobi2d_s	task	omp_jacobi2d	160.813354	175.855011	15.041657
+13	3	0	omp_jacobi2d_s	prefill		175.855011	178.541850	2.686839
+13	3	0	omp_jacobi2d_s	decode		178.541850	271.806362	93.264512
+13	3	0	omp_jacobi2d_s	task	omp_jacobi2d	271.806362	287.859810	16.053448
+13	4	0	omp_axpy_s~2	prefill		287.859810	288.395018	0.535207
+13	4	0	omp_axpy_s~2	decode		288.395018	316.448237	28.053219
+13	4	0	omp_axpy_s~2	task	omp_axpy	316.448237	337.465371	21.017135
+13	5	0	omp_axpy_s~2	prefill		337.465371	340.133402	2.668031
+13	5	0	omp_axpy_s~2	decode		340.133402	367.460600	27.327198
+13	5	0	omp_axpy_s~2	task	omp_axpy	367.460600	389.595599	22.134999
+13	6	0	omp_negate_odds_s~3	prefill		389.595599	390.111557	0.515958
+13	6	0	omp_negate_odds_s~3	decode		390.111557	411.359572	21.248016
+13	6	0	omp_negate_odds_s~3	task	omp_negate_odds	411.359572	427.606680	16.247107
+13	7	0	omp_negate_odds_s~3	prefill		427.606680	429.666377	2.059697
+13	7	0	omp_negate_odds_s~3	decode		429.666377	452.126393	22.460016
+13	7	0	omp_negate_odds_s~3	task	omp_negate_odds	452.126393	461.537323	9.410930
+13	8	0	omp_inverse_offset_h~4	prefill		461.537323	462.212110	0.674787
+13	8	0	omp_inverse_offset_h~4	decode		462.212110	476.650261	14.438151
+13	8	0	omp_inverse_offset_h~4	task	omp_inverse_offset	476.650261	499.647931	22.997670
+13	9	0	omp_inverse_offset_h~4	prefill		499.647931	502.170869	2.522939
+13	9	0	omp_inverse_offset_h~4	decode		502.170869	517.643589	15.472720
+13	9	0	omp_inverse_offset_h~4	task	omp_inverse_offset	517.643589	547.319441	29.675851
+13	10	0	omp_negate_odds_m~4	prefill		547.319441	549.672351	2.352910
+13	10	0	omp_negate_odds_m~4	decode		549.672351	570.091604	20.419253
+13	10	0	omp_negate_odds_m~4	task	omp_negate_odds	570.091604	599.358125	29.266521
+13	11	0	omp_negate_odds_m~4	prefill		599.358125	600.822296	1.464171
+13	11	0	omp_negate_odds_m~4	decode		600.822296	619.140067	18.317772
+13	11	0	omp_negate_odds_m~4	task	omp_negate_odds	619.140067	623.509557	4.369490
+13	12	0	omp_axpy_m~4	prefill		623.509557	623.826031	0.316474
+13	12	0	omp_axpy_m~4	decode		623.826031	641.687961	17.861930
+13	12	0	omp_axpy_m~4	task	omp_axpy	641.687961	649.733510	8.045549
+13	13	0	omp_axpy_m~4	prefill		649.733510	651.831297	2.097787
+13	13	0	omp_axpy_m~4	decode		651.831297	681.111839	29.280542
+13	13	0	omp_axpy_m~4	task	omp_axpy	681.111839	685.116331	4.004491
+13	14	0	omp_inverse_offset_s~5	prefill		685.116331	686.837363	1.721032
+13	14	0	omp_inverse_offset_s~5	decode		686.837363	702.641233	15.803870
+13	14	0	omp_inverse_offset_s~5	task	omp_inverse_offset	702.641233	721.335973	18.694740
+13	15	0	omp_inverse_offset_s~5	prefill		721.335973	726.525532	5.189558
+13	15	0	omp_inverse_offset_s~5	decode		726.525532	745.887239	19.361707
+13	15	0	omp_inverse_offset_s~5	task	omp_inverse_offset	745.887239	756.746528	10.859289
+14	0	0	omp_min_pairs_s	prefill		0.003503	19.204297	19.200794
+14	0	0	omp_min_pairs_s	decode		19.204297	33.753173	14.548877
+14	0	0	omp_min_pairs_s	task	omp_min_pairs	33.753173	71.679113	37.925939
+14	1	0	omp_min_pairs_s	prefill		71.679113	77.616629	5.937516
+14	1	0	omp_min_pairs_s	decode		77.616629	99.129914	21.513285
+14	1	0	omp_min_pairs_s	task	omp_min_pairs	99.129914	125.392125	26.262210
+14	2	0	omp_prefix_s~2	prefill		125.392125	127.730765	2.338640
+14	2	0	omp_prefix_s~2	decode		127.730765	232.888599	105.157834
+14	2	0	omp_prefix_s~2	task	omp_prefix	232.888599	252.600291	19.711692
+14	3	0	omp_prefix_s~2	prefill		252.600291	256.619227	4.018936
+14	3	0	omp_prefix_s~2	decode		256.619227	373.000808	116.381582
+14	3	0	omp_prefix_s~2	task	omp_prefix	373.000808	391.124259	18.123450
+14	4	0	omp_prefix_m~3	prefill		391.124259	391.563433	0.439175
+14	4	0	omp_prefix_m~3	decode		391.563433	507.760516	116.197083
+14	4	0	omp_prefix_m~3	task	omp_prefix	507.760516	511.555851	3.795335
+14	5	0	omp_prefix_m~3	prefill		511.555851	513.299746	1.743895
+14	5	0	omp_prefix_m~3	decode		513.299746	583.975318	70.675572
+14	5	0	omp_prefix_m~3	task	omp_prefix	583.975318	613.612236	29.636918
+14	6	0	omp_jacobi1d_m~4	prefill		613.612236	615.187945	1.575709
+14	6	0	omp_jacobi1d_m~4	decode		615.187945	648.047687	32.859742
+14	6	0	omp_jacobi1d_m~4	task	omp_jacobi1d	648.047687	658.128895	10.081208
+14	7	0	omp_jacobi1d_m~4	prefill		658.128895	661.057210	2.928315
+14	7	0	omp_jacobi1d_m~4	decode		661.057210	704.981733	43.924523
+14	7	0	omp_jacobi1d_m~4	task	omp_jacobi1d	704.981733	724.218177	19.236444
+14	8	0	omp_jacobi2d_h~5	prefill		724.218177	726.525532	2.307354
+14	8	0	omp_jacobi2d_h~5	decode		726.525532	768.940873	42.415341
+14	8	0	omp_jacobi2d_h~5	task	omp_jacobi2d	768.940873	773.902297	4.961424
+14	9	0	omp_jacobi2d_h~5	prefill		773.902297	775.597675	1.695378
+14	9	0	omp_jacobi2d_h~5	decode		775.597675	818.934434	43.336759
+14	9	0	omp_jacobi2d_h~5	task	omp_jacobi2d	818.934434	823.925190	4.990755
+15	0	0	omp_prefix_m	prefill		0.004484	19.204297	19.199813
+15	0	0	omp_prefix_m	decode		19.204297	65.530782	46.326485
+15	0	0	omp_prefix_m	task	omp_prefix	65.530782	74.241532	8.710751
+15	1	0	omp_prefix_m	prefill		74.241532	79.026479	4.784947
+15	1	0	omp_prefix_m	decode		79.026479	185.671232	106.644753
+15	1	0	omp_prefix_m	task	omp_prefix	185.671232	201.004950	15.333718
+15	2	0	omp_negate_odds_h~2	prefill		201.004950	201.442735	0.437785
+15	2	0	omp_negate_odds_h~2	decode		201.442735	222.963960	21.521225
+15	2	0	omp_negate_odds_h~2	task	omp_negate_odds	222.963960	247.122378	24.158418
+15	3	0	omp_negate_odds_h~2	prefill		247.122378	251.088297	3.965919
+15	3	0	omp_negate_odds_h~2	decode		251.088297	275.239908	24.151611
+15	3	0	omp_negate_odds_h~2	task	omp_negate_odds	275.239908	288.934943	13.695035
+15	4	0	omp_prefix_s~3	prefill		288.934943	290.865790	1.930847
+15	4	0	omp_prefix_s~3	decode		290.865790	399.623641	108.757851
+15	4	0	omp_prefix_s~3	task	omp_prefix	399.623641	404.559030	4.935389
+15	5	0	omp_prefix_s~3	prefill		404.559030	406.422958	1.863928
+15	5	0	omp_prefix_s~3	decode		406.422958	514.362753	107.939795
+15	5	0	omp_prefix_s~3	task	omp_prefix	514.362753	520.667932	6.305179
+15	6	0	omp_axpy_h~4	prefill		520.667932	521.102884	0.434951
+15	6	0	omp_axpy_h~4	decode		521.102884	532.423806	11.320922
+15	6	0	omp_axpy_h~4	task	omp_axpy	532.423806	551.345976	18.922170
+15	7	0	omp_axpy_h~4	prefill		551.345976	555.087646	3.741670
+15	7	0	omp_axpy_h~4	decode		555.087646	570.091604	15.003957
+15	7	0	omp_axpy_h~4	task	omp_axpy	570.091604	605.775904	35.684301
+15	8	0	omp_jacobi1d_s~4	prefill		605.775904	606.097603	0.321698
+15	8	0	omp_jacobi1d_s~4	decode		606.097603	645.700724	39.603121
+15	8	0	omp_jacobi1d_s~4	task	omp_jacobi1d	645.700724	655.642060	9.941336
+15	9	0	omp_jacobi1d_s~4	prefill		655.642060	657.710238	2.068177
+15	9	0	omp_jacobi1d_s~4	decode		657.710238	703.242116	45.531878
+15	9	0	omp_jacobi1d_s~4	task	omp_jacobi1d	703.242116	723.452299	20.210184
+15	10	0	omp_prefix_h~5	prefill		723.452299	726.525532	3.073232
+15	10	0	omp_prefix_h~5	decode		726.525532	804.882664	78.357133
+15	10	0	omp_prefix_h~5	task	omp_prefix	804.882664	805.174082	0.291417
+15	11	0	omp_prefix_h~5	prefill		805.174082	806.717335	1.543253
+15	11	0	omp_prefix_h~5	decode		806.717335	837.278767	30.561432
+15	11	0	omp_prefix_h~5	task	omp_prefix	837.278767	840.954460	3.675693
+15	12	0	omp_prefix_h~5	prefill		840.954460	842.402165	1.447704
+15	12	0	omp_prefix_h~5	decode		842.402165	859.286053	16.883889
+15	12	0	omp_prefix_h~5	task	omp_prefix	859.286053	863.003156	3.717103

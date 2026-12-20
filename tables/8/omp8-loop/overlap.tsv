@@ -1,0 +1,193 @@
+tool	cores	copies	mult	source	basis	threads
+omp_num	8	1	1.000000	one		8
+omp_num	8	2	2.835758	measured	rounds 38847.1 in 6 groups	8
+omp_num	8	3	5.152403	measured	rounds 27137.4 in 6 groups	8
+omp_num	8	4	6.184691	measured	rounds 22813.3 in 6 groups	8
+omp_num	8	5	9.016739	interp	4,6	8
+omp_num	8	6	11.848786	measured	rounds 25842.5 in 6 groups	8
+omp_num	8	7	12.594826	interp	6,8	8
+omp_num	8	8	13.340867	measured	rounds 28694 in 6 groups	8
+omp_num	8	9	14.717040	interp	8,12	8
+omp_num	8	10	16.093212	interp	8,12	8
+omp_num	8	11	17.469385	interp	8,12	8
+omp_num	8	12	18.845558	measured	rounds 22139.1 in 5 groups	8
+omp_num	8	13	20.454546	interp	12,16	8
+omp_num	8	14	22.063533	interp	12,16	8
+omp_num	8	15	23.672520	interp	12,16	8
+omp_num	8	16	25.281508	measured	rounds 19079 in 5 groups	8
+omp_num	8	17	26.890053	interp	16,24	8
+omp_num	8	18	28.498598	interp	16,24	8
+omp_num	8	19	30.107143	interp	16,24	8
+omp_num	8	20	31.715688	interp	16,24	8
+omp_num	8	21	33.324234	interp	16,24	8
+omp_num	8	22	34.932779	interp	16,24	8
+omp_num	8	23	36.541324	interp	16,24	8
+omp_num	8	24	38.149869	measured	rounds 10071.6 in 3 groups	8
+omp_num	8	25	39.230221	interp	24,32	8
+omp_num	8	26	40.310573	interp	24,32	8
+omp_num	8	27	41.390925	interp	24,32	8
+omp_num	8	28	42.471277	interp	24,32	8
+omp_num	8	29	43.551629	interp	24,32	8
+omp_num	8	30	44.631981	interp	24,32	8
+omp_num	8	31	45.712333	interp	24,32	8
+omp_num	8	32	46.792685	measured	rounds 9257.53 in 3 groups	8
+omp_num	15	1	1.000000	one		15
+omp_num	15	2	3.393213	measured	rounds 44213.5 in 6 groups	15
+omp_num	15	3	6.329689	measured	rounds 30441.2 in 6 groups	15
+omp_num	15	4	7.210813	measured	rounds 27313.2 in 6 groups	15
+omp_num	15	5	10.709581	interp	4,6	15
+omp_num	15	6	14.208348	measured	rounds 29737.2 in 6 groups	15
+omp_num	15	7	15.026896	interp	6,8	15
+omp_num	15	8	15.845445	measured	rounds 32669.4 in 6 groups	15
+omp_num	15	9	17.175644	interp	8,12	15
+omp_num	15	10	18.505843	interp	8,12	15
+omp_num	15	11	19.836042	interp	8,12	15
+omp_num	15	12	21.166241	measured	rounds 27355.3 in 5 groups	15
+omp_num	15	13	23.320916	interp	12,16	15
+omp_num	15	14	25.475592	interp	12,16	15
+omp_num	15	15	27.630267	interp	12,16	15
+omp_num	15	16	29.784943	measured	rounds 22278.6 in 5 groups	15
+omp_num	15	17	31.604463	interp	16,24	15
+omp_num	15	18	33.423983	interp	16,24	15
+omp_num	15	19	35.243504	interp	16,24	15
+omp_num	15	20	37.063024	interp	16,24	15
+omp_num	15	21	38.882544	interp	16,24	15
+omp_num	15	22	40.702064	interp	16,24	15
+omp_num	15	23	42.521585	interp	16,24	15
+omp_num	15	24	44.341105	measured	rounds 11475.9 in 3 groups	15
+omp_num	15	25	45.298534	interp	24,32	15
+omp_num	15	26	46.255964	interp	24,32	15
+omp_num	15	27	47.213393	interp	24,32	15
+omp_num	15	28	48.170822	interp	24,32	15
+omp_num	15	29	49.128251	interp	24,32	15
+omp_num	15	30	50.085681	interp	24,32	15
+omp_num	15	31	51.043110	interp	24,32	15
+omp_num	15	32	52.000539	measured	rounds 10621 in 3 groups	15
+omp_hash	8	1	1.000000	one		8
+omp_hash	8	2	2.456164	measured	rounds 2380.54 in 6 groups	8
+omp_hash	8	3	3.820168	measured	rounds 2885.17 in 6 groups	8
+omp_hash	8	4	5.383378	measured	rounds 3118.31 in 5 groups	8
+omp_hash	8	5	6.488509	interp	4,6	8
+omp_hash	8	6	7.593639	measured	rounds 2756.93 in 6 groups	8
+omp_hash	8	7	8.894384	interp	6,8	8
+omp_hash	8	8	10.195129	measured	rounds 2111.21 in 6 groups	8
+omp_hash	8	9	11.384797	interp	8,12	8
+omp_hash	8	10	12.574464	interp	8,12	8
+omp_hash	8	11	13.764132	interp	8,12	8
+omp_hash	8	12	14.953800	measured	rounds 1621.94 in 5 groups	8
+omp_hash	8	13	16.020264	interp	12,16	8
+omp_hash	8	14	17.086729	interp	12,16	8
+omp_hash	8	15	18.153194	interp	12,16	8
+omp_hash	8	16	19.219658	measured	rounds 1585.21 in 5 groups	8
+omp_hash	8	17	20.223537	interp	16,24	8
+omp_hash	8	18	21.227416	interp	16,24	8
+omp_hash	8	19	22.231295	interp	16,24	8
+omp_hash	8	20	23.235174	interp	16,24	8
+omp_hash	8	21	24.239054	interp	16,24	8
+omp_hash	8	22	25.242933	interp	16,24	8
+omp_hash	8	23	26.246812	interp	16,24	8
+omp_hash	8	24	27.250691	measured	rounds 1421.82 in 3 groups	8
+omp_hash	8	25	28.585111	interp	24,32	8
+omp_hash	8	26	29.919531	interp	24,32	8
+omp_hash	8	27	31.253951	interp	24,32	8
+omp_hash	8	28	32.588370	interp	24,32	8
+omp_hash	8	29	33.922790	interp	24,32	8
+omp_hash	8	30	35.257210	interp	24,32	8
+omp_hash	8	31	36.591630	interp	24,32	8
+omp_hash	8	32	37.926050	measured	rounds 1061.07 in 3 groups	8
+omp_hash	15	1	1.000000	one		15
+omp_hash	15	2	2.350845	measured	rounds 2797.32 in 6 groups	15
+omp_hash	15	3	3.355410	measured	rounds 3038.89 in 6 groups	15
+omp_hash	15	4	4.514029	measured	rounds 3134.59 in 6 groups	15
+omp_hash	15	5	5.385600	interp	4,6	15
+omp_hash	15	6	6.257172	measured	rounds 3123.64 in 6 groups	15
+omp_hash	15	7	7.105285	interp	6,8	15
+omp_hash	15	8	7.953399	measured	rounds 2737.91 in 6 groups	15
+omp_hash	15	9	8.935151	interp	8,12	15
+omp_hash	15	10	9.916904	interp	8,12	15
+omp_hash	15	11	10.898657	interp	8,12	15
+omp_hash	15	12	11.880409	measured	rounds 1915.18 in 5 groups	15
+omp_hash	15	13	12.848248	interp	12,16	15
+omp_hash	15	14	13.816088	interp	12,16	15
+omp_hash	15	15	14.783927	interp	12,16	15
+omp_hash	15	16	15.751766	measured	rounds 2232 in 5 groups	15
+omp_hash	15	17	16.509062	interp	16,24	15
+omp_hash	15	18	17.266358	interp	16,24	15
+omp_hash	15	19	18.023654	interp	16,24	15
+omp_hash	15	20	18.780949	interp	16,24	15
+omp_hash	15	21	19.538245	interp	16,24	15
+omp_hash	15	22	20.295541	interp	16,24	15
+omp_hash	15	23	21.052837	interp	16,24	15
+omp_hash	15	24	21.810133	measured	rounds 1650.49 in 3 groups	15
+omp_hash	15	25	22.805908	interp	24,32	15
+omp_hash	15	26	23.801683	interp	24,32	15
+omp_hash	15	27	24.797458	interp	24,32	15
+omp_hash	15	28	25.793233	interp	24,32	15
+omp_hash	15	29	26.789009	interp	24,32	15
+omp_hash	15	30	27.784784	interp	24,32	15
+omp_hash	15	31	28.780559	interp	24,32	15
+omp_hash	15	32	29.776334	measured	rounds 1208.22 in 3 groups	15
+omp_lbm	8	1	1.000000	one		8
+omp_lbm	8	2	2.112510	measured	rounds 870.363 in 6 groups	8
+omp_lbm	8	3	3.329788	measured	rounds 946.856 in 6 groups	8
+omp_lbm	8	4	4.340694	measured	rounds 1063.89 in 6 groups	8
+omp_lbm	8	5	5.552414	interp	4,6	8
+omp_lbm	8	6	6.764134	measured	rounds 907.219 in 6 groups	8
+omp_lbm	8	7	7.767461	interp	6,8	8
+omp_lbm	8	8	8.770788	measured	rounds 728.774 in 6 groups	8
+omp_lbm	8	9	9.944663	interp	8,12	8
+omp_lbm	8	10	11.118537	interp	8,12	8
+omp_lbm	8	11	12.292412	interp	8,12	8
+omp_lbm	8	12	13.466287	measured	rounds 653.049 in 5 groups	8
+omp_lbm	8	13	14.509259	interp	12,16	8
+omp_lbm	8	14	15.552232	interp	12,16	8
+omp_lbm	8	15	16.595204	interp	12,16	8
+omp_lbm	8	16	17.638177	measured	rounds 966.43 in 5 groups	8
+omp_lbm	8	17	18.519646	interp	16,24	8
+omp_lbm	8	18	19.401115	interp	16,24	8
+omp_lbm	8	19	20.282584	interp	16,24	8
+omp_lbm	8	20	21.164053	interp	16,24	8
+omp_lbm	8	21	22.045522	interp	16,24	8
+omp_lbm	8	22	22.926991	interp	16,24	8
+omp_lbm	8	23	23.808460	interp	16,24	8
+omp_lbm	8	24	24.689929	measured	rounds 407.046 in 3 groups	8
+omp_lbm	8	25	25.801504	interp	24,32	8
+omp_lbm	8	26	26.913080	interp	24,32	8
+omp_lbm	8	27	28.024655	interp	24,32	8
+omp_lbm	8	28	29.136230	interp	24,32	8
+omp_lbm	8	29	30.247806	interp	24,32	8
+omp_lbm	8	30	31.359381	interp	24,32	8
+omp_lbm	8	31	32.470957	interp	24,32	8
+omp_lbm	8	32	33.582532	measured	rounds 527.426 in 3 groups	8
+omp_lbm	15	1	1.000000	one		15
+omp_lbm	15	2	2.158315	measured	rounds 954.713 in 6 groups	15
+omp_lbm	15	3	3.484313	measured	rounds 1273.39 in 6 groups	15
+omp_lbm	15	4	4.563649	measured	rounds 1355.86 in 6 groups	15
+omp_lbm	15	5	5.715805	interp	4,6	15
+omp_lbm	15	6	6.867961	measured	rounds 986.884 in 6 groups	15
+omp_lbm	15	7	7.999316	interp	6,8	15
+omp_lbm	15	8	9.130671	measured	rounds 756.821 in 6 groups	15
+omp_lbm	15	9	10.235012	interp	8,12	15
+omp_lbm	15	10	11.339353	interp	8,12	15
+omp_lbm	15	11	12.443693	interp	8,12	15
+omp_lbm	15	12	13.548034	measured	rounds 647.827 in 5 groups	15
+omp_lbm	15	13	14.761739	interp	12,16	15
+omp_lbm	15	14	15.975444	interp	12,16	15
+omp_lbm	15	15	17.189150	interp	12,16	15
+omp_lbm	15	16	18.402855	measured	rounds 1075.34 in 5 groups	15
+omp_lbm	15	17	19.330375	interp	16,24	15
+omp_lbm	15	18	20.257894	interp	16,24	15
+omp_lbm	15	19	21.185414	interp	16,24	15
+omp_lbm	15	20	22.112934	interp	16,24	15
+omp_lbm	15	21	23.040454	interp	16,24	15
+omp_lbm	15	22	23.967973	interp	16,24	15
+omp_lbm	15	23	24.895493	interp	16,24	15
+omp_lbm	15	24	25.823013	measured	rounds 621.173 in 3 groups	15
+omp_lbm	15	25	27.166859	interp	24,32	15
+omp_lbm	15	26	28.510706	interp	24,32	15
+omp_lbm	15	27	29.854552	interp	24,32	15
+omp_lbm	15	28	31.198398	interp	24,32	15
+omp_lbm	15	29	32.542244	interp	24,32	15
+omp_lbm	15	30	33.886090	interp	24,32	15
+omp_lbm	15	31	35.229937	interp	24,32	15
+omp_lbm	15	32	36.573783	measured	rounds 757.885 in 3 groups	15

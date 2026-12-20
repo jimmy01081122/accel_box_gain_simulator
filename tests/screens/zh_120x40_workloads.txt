@@ -1,0 +1,41 @@
+=== workloads (120 columns x 40 rows) ===
+ 加速器效益模擬器
+ 選擇 workload（一種 agent 工作負載）
+  1. verilog-loop    agent 數：4 8
+     硬體設計小題：模型寫 Verilog，工具做驗證與合成。
+  2. verilog-cpp-loop    agent 數：4 8 16 32
+     Verilog 加 C++ 的混合小題，工具做編譯與驗證。
+  3. repo-loop    agent 數：4 8 16 32
+     修真實 C++ 專案（nlohmann/json、fmt）的錯，工具平行建置與測試。
+  4. omp-loop    agent 數：4 8 16 32
+     C++/OpenMP 數值函式題（ParEval）。
+  5. omp8-loop    agent 數：4 8 16 32
+     C++/OpenMP 數值運算混合題組（22 題，每個工具 8 條執行緒），記憶體型與算力型的題都有。
+  6. omp8mem-loop    agent 數：4 8 16 32
+     C++/OpenMP 數值運算，只取記憶體型的題：relu、axpy、jacobi、prefix 等。
+  7. omp8comp-loop    agent 數：4 8 16 32
+     C++/OpenMP 數值運算，只取算力型的題：流體格點（lattice-Boltzmann，lbm）、closest_pi、pixel_hist、spmv、gemv。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 上下 移動  Enter 選取  數字 跳  ? 說明  q 返回

@@ -1,0 +1,20 @@
+closed loop (next request after the previous one and its tools), tasks original, table window all (mean), context split 'DMP', gap model event, client gap 0.000 s, request latency 0.0 ms
+new conversation break before the first user message (rule 3): start token verilog 35; requests with user_break>0: 0
+  all problems done (last agent end - first start): original 1380.3 s, simulated 1377.6 s (-0.19%)
+  agent 0 end: original 1353.1 s, simulated 1348.9 s (-0.31%)
+  agent 1 end: original 1380.3 s, simulated 1377.6 s (-0.19%)
+  agent 2 end: original 1248.4 s, simulated 1244.4 s (-0.32%)
+  agent 3 end: original 1292.3 s, simulated 1288.0 s (-0.33%)
+  prefill  agent-seconds: original    525.6, simulated    511.0 (-2.76%)
+  decode   agent-seconds: original   3943.3, simulated   3945.7 (+0.06%)
+  tasks    agent-seconds: original    802.2, simulated    802.2 (+0.00%)
+  decode agent-time share by number of concurrent decoders k: original k1=10.0% k2=18.2% k3=29.3% k4=42.6% | simulated k1=9.9% k2=18.7% k3=28.6% k4=42.8%
+  agents in prefill at the same time (sent -> first token), share of prefill-open time: original m1=61.8% m2=21.2% m3=10.9% m4=6.1% (m>=2: 38.2%) | simulated m1=61.6% m2=21.1% m3=11.3% m4=6.1% (m>=2: 38.4%)
+  per round decode seconds (closed loop): measured 3943.3 s, simulated 3945.7 s (+0.06%); per round % error median +1.0, p10 -5.3, p90 +8.5, mean abs 5.1%
+step layer (measured window 1380.3 s, 18088 ubatches; simulated 18065 ubatches):
+  pure decode                                ubatches measured  17172, simulated  17144 (-0.2%); seconds measured    985.2, simulated    985.0
+  mixed (decode + others' 1 prompt token)    ubatches measured    490, simulated    494 (+0.8%); seconds measured     36.0, simulated     36.3
+  reading (n>=2 per sequence)                ubatches measured    426, simulated    427 (+0.2%); seconds measured    260.6, simulated    261.0
+  pure decode ubatches by k (number of decoding sequences): k=1 measured 2313 (67 s) simulated 2274 (66 s); k=2 measured 2892 (127 s) simulated 2948 (129 s); k=3 measured 4402 (258 s) simulated 4310 (253 s); k=4 measured 7565 (533 s) simulated 7612 (537 s)
+  decode tokens in pure decode ubatches: measured 51563, simulated 51548; mean k: measured 3.003, simulated 3.007
+  calls (llama_decode)  measured 17603, simulated 17579; calls with decode and reading together: measured 389, simulated 395; reading only: measured 42, simulated 40

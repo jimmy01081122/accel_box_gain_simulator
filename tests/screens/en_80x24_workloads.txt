@@ -1,0 +1,25 @@
+=== workloads (80 columns x 24 rows) ===
+ Accelerator box gain simulator
+ Choose a workload (a kind of agent work)
+  1. verilog-loop    agents: 4 8
+     Small hardware-design problems: the model writes Verilog, tools run
+     checks and synthesis.
+  2. verilog-cpp-loop    agents: 4 8 16 32
+     Mixed small Verilog and C++ problems; tools compile and check.
+  3. repo-loop    agents: 4 8 16 32
+     Fix bugs in real C++ projects (nlohmann/json, fmt); tools build and test
+     in parallel.
+  4. omp-loop    agents: 4 8 16 32
+     C++/OpenMP numerical function problems (ParEval).
+  5. omp8-loop    agents: 4 8 16 32
+     A mixed set of C++/OpenMP numerical problems (22, 8 threads per tool),
+     memory-bound and compute-bound ones together.
+  6. omp8mem-loop    agents: 4 8 16 32
+     C++/OpenMP numerical problems, only the memory-bound ones: relu, axpy,
+     jacobi, prefix, ...
+  7. omp8comp-loop    agents: 4 8 16 32
+     C++/OpenMP numerical problems, only the compute-bound ones:
+     lattice-Boltzmann (lbm), closest_pi, pixel_hist, spmv, gemv.
+
+
+ Up/Down move  Enter select  digit jump  ? help  q back

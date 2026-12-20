@@ -1,0 +1,291 @@
+{
+ "run_id": "formal_a16",
+ "task": "T-204",
+ "t_zero": "start of measurement (warm-up over, barrier released), CLOCK_MONOTONIC",
+ "t0_monotonic_ns": 5220547964456866,
+ "t_end_monotonic_ns": 5221915459599003,
+ "measure_s": 1200.0,
+ "finish_problem": true,
+ "hard_limit_s": 3600.0,
+ "max_tasks": 0,
+ "t_line_monotonic_ns": 5221747964456866,
+ "t_hard_monotonic_ns": 5224147964456866,
+ "agent_end_s": {
+  "0": 1285.411,
+  "1": 1287.413,
+  "2": 1221.903,
+  "3": 1367.495,
+  "4": 1271.201,
+  "5": 1227.452,
+  "6": 1337.274,
+  "7": 1278.464,
+  "8": 1280.583,
+  "9": 1230.853,
+  "10": 1293.85,
+  "11": 1241.804,
+  "12": 1357.791,
+  "13": 1276.25,
+  "14": 1243.458,
+  "15": 1237.456
+ },
+ "completed_after_line": {
+  "0": [
+   "omp_min_pairs_m~2"
+  ],
+  "1": [
+   "omp_spmv_m~2"
+  ],
+  "2": [
+   "omp_rev_prefix_x"
+  ],
+  "3": [
+   "omp_rev_prefix_h~2"
+  ],
+  "4": [
+   "omp_negate_odds_m~2"
+  ],
+  "5": [
+   "omp_sum_x~2"
+  ],
+  "6": [
+   "omp_rev_prefix_m~2"
+  ],
+  "7": [
+   "omp_min_pairs_x~2"
+  ],
+  "8": [
+   "omp_highest_degree_x~2"
+  ],
+  "9": [
+   "omp_relu_m~2"
+  ],
+  "10": [
+   "omp_prefix_h~2"
+  ],
+  "11": [
+   "omp_edge_count_m~2"
+  ],
+  "12": [
+   "omp_spmv_x~2"
+  ],
+  "13": [
+   "omp_last_struct_m~2"
+  ],
+  "14": [
+   "omp_prefix_x~2"
+  ],
+  "15": [
+   "omp_highest_degree_h~2"
+  ]
+ },
+ "problems_completed": {
+  "0": 7,
+  "1": 8,
+  "2": 4,
+  "3": 4,
+  "4": 6,
+  "5": 6,
+  "6": 5,
+  "7": 8,
+  "8": 8,
+  "9": 7,
+  "10": 8,
+  "11": 4,
+  "12": 8,
+  "13": 9,
+  "14": 7,
+  "15": 7
+ },
+ "cut_detail": {},
+ "warmup_s": 120.0,
+ "warmup_actual_s": 600.595,
+ "shared_queue": true,
+ "warmup_queue_ran_out": false,
+ "warmup_list": "/home/USER/workspace/round9/t204/flow/variants.json",
+ "warmup_problems_completed": {
+  "0": [
+   "omp_last_struct_w",
+   "omp_first_letter_w~2",
+   "omp_spmv_w~2"
+  ],
+  "1": [
+   "omp_sparse_axpy_w",
+   "omp_jacobi2d_w~2"
+  ],
+  "2": [
+   "omp_highest_degree_w",
+   "omp_highest_degree_w~2",
+   "omp_relu_w~2",
+   "omp_pixel_hist_w~2",
+   "omp_inverse_offset_w~3"
+  ],
+  "3": [
+   "omp_sum_w",
+   "omp_axpy_w",
+   "omp_prefix_w~2"
+  ],
+  "4": [],
+  "5": [
+   "omp_negate_odds_w"
+  ],
+  "6": [
+   "omp_first_letter_w",
+   "omp_negate_odds_w~2",
+   "omp_min_pairs_w~2",
+   "omp_sparse_axpy_w~3",
+   "omp_relu_w~3"
+  ],
+  "7": [
+   "omp_inverse_offset_w",
+   "omp_spmv_w"
+  ],
+  "8": [
+   "omp_prefix_w",
+   "omp_highest_degree_w~3"
+  ],
+  "9": [
+   "omp_edge_count_w",
+   "omp_sparse_axpy_w~2",
+   "omp_sum_prefix_w~2",
+   "omp_first_letter_w~3"
+  ],
+  "10": [
+   "omp_relu_w",
+   "omp_jacobi2d_w",
+   "omp_last_struct_w~3"
+  ],
+  "11": [
+   "omp_min_pairs_w",
+   "omp_pixel_hist_w",
+   "omp_jacobi1d_w~2"
+  ],
+  "12": [
+   "omp_jacobi1d_w"
+  ],
+  "13": [
+   "omp_gemv_w",
+   "omp_sum_w~2",
+   "omp_edge_count_w~2",
+   "omp_axpy_w~2"
+  ],
+  "14": [
+   "omp_sum_prefix_w",
+   "omp_inverse_offset_w~2",
+   "omp_gemv_w~2",
+   "omp_sum_w~3"
+  ],
+  "15": [
+   "omp_closest_pi_w"
+  ]
+ },
+ "warmup_agents_without_a_completed_problem": {
+  "4": {
+   "problem": "omp_rev_prefix_w",
+   "requests_sent": 3,
+   "last_step": "idle"
+  }
+ },
+ "warmup_rule": {
+  "each_agent_at_least": 1,
+  "min_s": 120.0,
+  "max_s": 600.0,
+  "order": "shared queue, warm-up list (0.7x sizes) in its order, repeats get ~n"
+ },
+ "agents": 16,
+ "endpoint": "http://127.0.0.1:18193",
+ "model": "qwen3.8-flash-next",
+ "max_attempts": 4,
+ "extra_rounds": 1,
+ "max_tokens": 2048,
+ "temperature": 0,
+ "thinking": "off",
+ "omp": {
+  "threads": 2,
+  "cap_s": 90.0,
+  "call_limit_s": 150.0,
+  "compile_limit_s": 60.0,
+  "as_mib": 3072,
+  "pareval": "/home/USER/workspace/round9/t204/ParEval",
+  "gpp_version": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "variants_file": "/home/USER/workspace/round9/t204/flow/variants.json",
+  "variants_meta": {
+   "task": "T-204",
+   "order_seed": 20261217,
+   "warm_seed": 20261218,
+   "passes": 3,
+   "warm_passes": 4,
+   "n_variants": 60,
+   "n_warm": 20,
+   "shorts": [
+    "axpy",
+    "closest_pi",
+    "edge_count",
+    "first_letter",
+    "gemv",
+    "highest_degree",
+    "inverse_offset",
+    "jacobi1d",
+    "jacobi2d",
+    "last_struct",
+    "min_pairs",
+    "negate_odds",
+    "pixel_hist",
+    "prefix",
+    "relu",
+    "rev_prefix",
+    "sparse_axpy",
+    "spmv",
+    "sum",
+    "sum_prefix"
+   ],
+   "left_out_not_qualified": [
+    "first_even"
+   ],
+   "rounds_source": "calib:calib.json",
+   "sizes": "half/m/x15 = 0.5x/1x/1.5x of the M size (2-D: side x0.7/x1/x1.2), warm = 0.7x (2-D: side x0.84)"
+  },
+  "measure_queue_len": 180
+ },
+ "cores": "8-15",
+ "cut_problem": {},
+ "exhausted_agents": [],
+ "agent_errors": {},
+ "harness_errors": {},
+ "python": "3.12.3",
+ "loop_cpu": {
+  "program_start": {
+   "t_monotonic_ns": 5219947369278091,
+   "self_user_s": 0.14846,
+   "self_sys_s": 0.025432,
+   "children_user_s": 0.181795,
+   "children_sys_s": 0.029504
+  },
+  "warmup_end_measure_start": {
+   "t_monotonic_ns": 5220547964479937,
+   "self_user_s": 7.663592,
+   "self_sys_s": 2.476597,
+   "children_user_s": 2844.975394,
+   "children_sys_s": 83.124072
+  },
+  "measure_end": {
+   "t_monotonic_ns": 5221915459858107,
+   "self_user_s": 26.309575,
+   "self_sys_s": 9.051328,
+   "children_user_s": 9424.086285,
+   "children_sys_s": 276.544174
+  }
+ },
+ "samples": {
+  "file": "samples.tsv",
+  "period_s": 1.0,
+  "busy_inf_cores": "0-7",
+  "busy_work_cores": "8-15"
+ },
+ "mode": "formal",
+ "ratio": 0.75,
+ "program_commit": "68367d2db",
+ "variants": "/home/USER/workspace/round9/t204/flow/variants.json",
+ "llama": "6f9dfadb66 + R9_STEPREC_END patch (code/6f9dfadb66-stepend); R9_STEPREC=steprec.txt R9_STEPREC_END=1",
+ "server_flags": "-ngl 99 --n-cpu-moe 48 --jinja -c 131072 --load-mode none -np 32 -ub 512 -t 7 --moe-cache-mib 8384 -kvu --moe-cache-cpu-share 0.75 --no-cache-idle-slots -lzm on --metrics; taskset 0-7",
+ "solo_15_16_from_8": true
+}

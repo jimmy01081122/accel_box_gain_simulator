@@ -1,0 +1,31 @@
+tool	cores	copies	factor	source	basis	threads
+omp_num	8	1	1.198945	measured	rounds 24820.3 in 2 groups	8
+omp_num	8	4	1.141036	measured	rounds 5728.89 in 2 groups	8
+omp_num	8	8	1.214447	measured	rounds 8290.17 in 2 groups	8
+omp_num	8	16	1.146130	measured	rounds 7234.89 in 2 groups	8
+omp_num	8	32	1.230737	measured	rounds 5495.09 in 2 groups	8
+omp_num	15	1	4.304022	measured	rounds 11549.5 in 2 groups	15
+omp_num	15	4	0.985321	measured	rounds 7116.06 in 2 groups	15
+omp_num	15	8	1.120918	measured	rounds 10111.5 in 2 groups	15
+omp_num	15	16	0.969156	measured	rounds 9451.79 in 2 groups	15
+omp_num	15	32	1.058131	measured	rounds 6881.89 in 2 groups	15
+omp_hash	8	1	1.252216	measured	rounds 3967.86 in 2 groups	8
+omp_hash	8	4	1.231355	measured	rounds 461.049 in 2 groups	8
+omp_hash	8	8	1.253415	measured	rounds 530.896 in 2 groups	8
+omp_hash	8	16	1.275440	measured	rounds 417.399 in 2 groups	8
+omp_hash	8	32	1.314370	measured	rounds 605.8 in 2 groups	8
+omp_hash	15	1	2.044686	measured	rounds 1966.43 in 2 groups	15
+omp_hash	15	4	1.049266	pooled	omp_hash rounds 460.874 in 1 groups (need 100 in 2 groups), all classes rounds 8329.02 in 2 groups	15
+omp_hash	15	8	1.019390	measured	rounds 1143.13 in 2 groups	15
+omp_hash	15	16	0.893268	measured	rounds 693.119 in 2 groups	15
+omp_hash	15	32	1.057208	measured	rounds 815.752 in 2 groups	15
+omp_lbm	8	1	1.036791	measured	rounds 1423.02 in 2 groups	8
+omp_lbm	8	4	1.021177	measured	rounds 559.822 in 2 groups	8
+omp_lbm	8	8	1.040316	measured	rounds 382.196 in 2 groups	8
+omp_lbm	8	16	1.054505	measured	rounds 338.536 in 2 groups	8
+omp_lbm	8	32	1.068458	measured	rounds 361.799 in 2 groups	8
+omp_lbm	15	1	2.323348	measured	rounds 1013.81 in 2 groups	15
+omp_lbm	15	4	1.138895	measured	rounds 752.08 in 2 groups	15
+omp_lbm	15	8	1.035133	measured	rounds 266.592 in 2 groups	15
+omp_lbm	15	16	0.980593	measured	rounds 451.116 in 2 groups	15
+omp_lbm	15	32	1.000415	measured	rounds 553.95 in 2 groups	15

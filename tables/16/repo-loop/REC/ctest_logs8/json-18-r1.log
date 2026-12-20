@@ -1,0 +1,3 @@
+# extract of a ctest run: only the Start and Test lines (test names and durations); the rest of the log is left out
+    Start 1: json_unit
+1/1 Test #1: json_unit ........................   Passed    0.02 sec

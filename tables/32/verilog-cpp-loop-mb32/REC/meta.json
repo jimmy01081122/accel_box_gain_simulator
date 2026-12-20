@@ -1,0 +1,431 @@
+{
+  "run_id": "T199-a32-r0.9",
+  "t_zero": "量測開始（暖機結束，barrier 放行）的 CLOCK_MONOTONIC",
+  "t0_monotonic_ns": 4880165460381394,
+  "t_end_monotonic_ns": 4884350464502706,
+  "measure_s": 2400.0,
+  "finish_problem": true,
+  "hard_limit_s": 4800.0,
+  "t_line_monotonic_ns": 4882565460381394,
+  "t_hard_monotonic_ns": 4884965460381394,
+  "agent_end_s": {
+    "0": 2435.469,
+    "1": 3230.768,
+    "2": 2817.956,
+    "3": 2482.622,
+    "4": 2541.507,
+    "5": 2544.016,
+    "6": 2478.769,
+    "7": 2463.482,
+    "8": 3514.801,
+    "9": 3138.168,
+    "10": 3035.347,
+    "11": 2675.266,
+    "12": 2547.976,
+    "13": 2957.304,
+    "14": 4083.397,
+    "15": 3193.161,
+    "16": 2559.025,
+    "17": 3930.695,
+    "18": 4185.004,
+    "19": 2784.179,
+    "20": 2544.078,
+    "21": 2445.838,
+    "22": 3710.976,
+    "23": 3768.934,
+    "24": 3010.268,
+    "25": 2403.473,
+    "26": 2569.541,
+    "27": 2502.879,
+    "28": 2476.098,
+    "29": 2634.389,
+    "30": 3847.236,
+    "31": 2446.85
+  },
+  "completed_after_line": {
+    "0": [
+      "ve2_Prob110_fsm2"
+    ],
+    "1": [
+      "cbv_Prob031_johnson_counter"
+    ],
+    "2": [
+      "mple_mbpp_284_check_element"
+    ],
+    "3": [
+      "mple_mbpp_610_remove_kth_element"
+    ],
+    "4": [
+      "mple_mbpp_102_snake_to_camel"
+    ],
+    "5": [
+      "ve2_Prob096_review2015_fsmseq"
+    ],
+    "6": [
+      "mple_mbpp_793_last"
+    ],
+    "7": [
+      "mple_HumanEval_1_separate_paren_groups"
+    ],
+    "8": [
+      "cbv_Prob012_state_machine_overlapping_sequence_detection"
+    ],
+    "9": [
+      "mple_mbpp_222_check_type"
+    ],
+    "10": [
+      "cbv_Prob014_sequence_generator"
+    ],
+    "11": [
+      "mple_mbpp_802_count_rotation"
+    ],
+    "12": [
+      "mple_HumanEval_113_odd_count"
+    ],
+    "13": [
+      "ve2_Prob112_always_case2"
+    ],
+    "14": [
+      "cbv_Prob008_non-integer_data_width_conversion_24to128"
+    ],
+    "15": [
+      "ve2_Prob116_m2014_q3"
+    ],
+    "16": [
+      "ve2_Prob099_m2014_q6c"
+    ],
+    "17": [
+      "ve2_Prob133_2014_q3fsm"
+    ],
+    "18": [
+      "ve2_Prob147_circuit10"
+    ],
+    "19": [
+      "ve2_Prob091_2012_q2b"
+    ],
+    "20": [
+      "mple_mbpp_453_sumofFactors"
+    ],
+    "21": [
+      "mple_HumanEval_25_factorize"
+    ],
+    "22": [
+      "ve2_Prob151_review2015_fsm"
+    ],
+    "23": [
+      "ve2_Prob152_lemmings3"
+    ],
+    "24": [
+      "ve2_Prob066_edgecapture"
+    ],
+    "25": [
+      "mple_mbpp_239_get_total_number_of_sequences"
+    ],
+    "26": [
+      "ve2_Prob130_circuit5"
+    ],
+    "27": [
+      "mple_mbpp_421_concatenate_tuple"
+    ],
+    "28": [
+      "ve2_Prob128_fsm_ps2"
+    ],
+    "29": [
+      "mple_mbpp_408_k_smallest_pairs"
+    ],
+    "30": [
+      "ve2_Prob145_circuit8"
+    ],
+    "31": [
+      "mple_mbpp_280_sequential_search"
+    ]
+  },
+  "problems_completed": {
+    "0": 6,
+    "1": 3,
+    "2": 8,
+    "3": 7,
+    "4": 6,
+    "5": 7,
+    "6": 5,
+    "7": 9,
+    "8": 7,
+    "9": 8,
+    "10": 9,
+    "11": 5,
+    "12": 6,
+    "13": 7,
+    "14": 10,
+    "15": 2,
+    "16": 6,
+    "17": 5,
+    "18": 7,
+    "19": 9,
+    "20": 7,
+    "21": 6,
+    "22": 4,
+    "23": 1,
+    "24": 2,
+    "25": 8,
+    "26": 7,
+    "27": 11,
+    "28": 1,
+    "29": 3,
+    "30": 1,
+    "31": 7
+  },
+  "cut_detail": {},
+  "warmup_s": 120.0,
+  "warmup_actual_s": 603.063,
+  "shared_queue": true,
+  "warmup_queue_ran_out": false,
+  "warmup_list": "/home/USER/workspace/round9/t198/set4/manifest_warm1632.json",
+  "warmup_problems_completed": {
+    "0": [
+      "mple_mbpp_608_bell_Number",
+      "ve2_Prob059_wire4"
+    ],
+    "1": [
+      "mple_mbpp_59_is_octagonal",
+      "mple_mbpp_594_diff_even_odd"
+    ],
+    "2": [
+      "mple_mbpp_135_hexagonal_num",
+      "mple_HumanEval_6_parse_nested_parens"
+    ],
+    "3": [
+      "mple_mbpp_3_is_not_prime",
+      "mple_HumanEval_44_change_base",
+      "mple_mbpp_792_count_list"
+    ],
+    "4": [
+      "mple_mbpp_458_rectangle_area",
+      "mple_mbpp_564_count_Pairs",
+      "mple_HumanEval_36_fizz_buzz"
+    ],
+    "5": [
+      "mple_mbpp_269_ascii_value"
+    ],
+    "6": [
+      "mple_mbpp_20_is_woodall"
+    ],
+    "7": [
+      "mple_mbpp_404_minimum",
+      "mple_mbpp_475_sort_counter"
+    ],
+    "8": [
+      "mple_mbpp_479_first_Digit",
+      "mple_HumanEval_114_minSubArraySum",
+      "mple_HumanEval_26_remove_duplicates"
+    ],
+    "9": [
+      "mple_mbpp_397_median_numbers",
+      "ve2_Prob049_m2014_q4b"
+    ],
+    "10": [
+      "mple_mbpp_426_filter_oddnumbers",
+      "mple_HumanEval_67_fruit_distribution",
+      "mple_HumanEval_45_triangle_area"
+    ],
+    "11": [
+      "mple_mbpp_420_cube_Sum",
+      "mple_mbpp_117_list_to_float"
+    ],
+    "12": [
+      "mple_mbpp_62_smallest_num",
+      "mple_mbpp_270_sum_even_and_even_index"
+    ],
+    "13": [
+      "mple_mbpp_406_find_Parity",
+      "mple_mbpp_745_divisible_by_digits"
+    ],
+    "14": [
+      "mple_mbpp_593_removezero_ip"
+    ],
+    "15": [
+      "mple_mbpp_113_check_integer"
+    ],
+    "16": [
+      "mple_mbpp_598_armstrong_number",
+      "mple_mbpp_576_is_Sub_Array",
+      "mple_HumanEval_139_special_factorial"
+    ],
+    "17": [
+      "mple_mbpp_477_is_lower",
+      "mple_mbpp_439_multiple_to_single"
+    ],
+    "18": [
+      "mple_mbpp_565_split",
+      "mple_HumanEval_48_is_palindrome",
+      "mple_mbpp_797_sum_in_range"
+    ],
+    "19": [
+      "mple_mbpp_293_otherside_rightangle",
+      "mple_HumanEval_39_prime_fib"
+    ],
+    "20": [
+      "mple_mbpp_796_return_sum",
+      "ve2_Prob037_review2015_count1k"
+    ],
+    "21": [
+      "mple_mbpp_567_issort_list"
+    ],
+    "22": [
+      "mple_mbpp_394_check_distinct",
+      "mple_HumanEval_112_reverse_delete"
+    ],
+    "23": [
+      "mple_mbpp_66_pos_count"
+    ],
+    "24": [
+      "mple_mbpp_17_square_perimeter",
+      "mple_HumanEval_102_choose_num",
+      "mple_HumanEval_154_cycpattern_check"
+    ],
+    "25": [
+      "mple_mbpp_244_next_Perfect_Square",
+      "ve2_Prob033_ece241_2014_q1c"
+    ],
+    "26": [
+      "mple_mbpp_68_is_Monotonic"
+    ],
+    "27": [
+      "mple_mbpp_434_text_match_one"
+    ],
+    "28": [
+      "mple_mbpp_436_neg_nos"
+    ],
+    "29": [],
+    "30": [
+      "mple_mbpp_388_highest_Power_of_2",
+      "mple_mbpp_88_freq_count",
+      "mple_mbpp_256_count_Primes_nums"
+    ],
+    "31": [
+      "mple_mbpp_171_perimeter_pentagon",
+      "mple_HumanEval_150_x_or_y"
+    ]
+  },
+  "agents": 32,
+  "endpoint": "http://127.0.0.1:18193",
+  "model": "qwen3.8-flash-next",
+  "max_attempts": 4,
+  "opt_rounds": 1,
+  "max_tokens": 4096,
+  "temperature": 0,
+  "thinking": "off",
+  "verilator_j": 2,
+  "timeouts_s": {
+    "build": 600,
+    "sim": 300,
+    "synth": 30.0
+  },
+  "cores": "8-15",
+  "cut_problem": {},
+  "exhausted_agents": [],
+  "agent_errors": {},
+  "verilator_version": "Verilator 5.053 devel rev v5.052-647-gb1b0142e7 (mod)",
+  "yosys_version": "Yosys 0.66 (git sha1 86f2ddebc, clang++ 11.0.1-2 -fPIC -O3)",
+  "yosys_sv": true,
+  "python": "3.12.3",
+  "keep_build": false,
+  "samples": {
+    "file": "samples.tsv",
+    "period_s": 1.0,
+    "busy_inf_cores": "0-7",
+    "busy_work_cores": "8-15",
+    "gpu": "nvidia-smi utilization.gpu（整數 %，讀取當下）",
+    "busy": "兩組核各自的 (忙 jiffies 加總)/(總 jiffies 加總)，idle 與 iowait 算閒置"
+  },
+  "gpp": {
+    "std": "c++17",
+    "opt": "-O0",
+    "extra": "-w -pipe",
+    "build_timeout_s": 60,
+    "run_timeout_s": 10,
+    "run_mem_mb": 2048,
+    "gpp_version": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "problems_by_lang": {
+      "verilog": 133,
+      "cpp": 379
+    }
+  },
+  "loop_cpu": {
+    "program_start": {
+      "t_monotonic_ns": 4879562297671917,
+      "self_user_s": 0.078298,
+      "self_sys_s": 0.015429,
+      "children_user_s": 0.0,
+      "children_sys_s": 0.0
+    },
+    "warmup_end_measure_start": {
+      "t_monotonic_ns": 4880165460408660,
+      "self_user_s": 2.148481,
+      "self_sys_s": 0.49048,
+      "children_user_s": 138.992793,
+      "children_sys_s": 12.977516
+    },
+    "measure_end": {
+      "t_monotonic_ns": 4884350465707400,
+      "self_user_s": 25.444115,
+      "self_sys_s": 6.044914,
+      "children_user_s": 1144.729353,
+      "children_sys_s": 160.395186
+    }
+  },
+  "warmup_rule": {
+    "each_agent_at_least": 1,
+    "min_s": 120.0,
+    "max_s": 600.0,
+    "extra_manifest": "/home/USER/workspace/round9/t198/set4/manifest_b.json",
+    "order": "shared queue: warm-up list then extra list, in order, no repeats"
+  },
+  "warmup_agents_without_a_completed_problem": {
+    "29": {
+      "problem": "mple_mbpp_130_max_occurrences",
+      "requests_sent": 4,
+      "last_step": "idle"
+    }
+  },
+  "warmup_extra_completed": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 1,
+    "11": 0,
+    "12": 0,
+    "13": 0,
+    "14": 0,
+    "15": 0,
+    "16": 1,
+    "17": 0,
+    "18": 0,
+    "19": 0,
+    "20": 0,
+    "21": 0,
+    "22": 0,
+    "23": 0,
+    "24": 0,
+    "25": 0,
+    "26": 0,
+    "27": 0,
+    "28": 0,
+    "29": 0,
+    "30": 0,
+    "31": 0
+  },
+  "task": "T-198",
+  "manifest": "/home/USER/workspace/round9/t198/set4/manifest.json",
+  "ratio": 0.9,
+  "program_commit": "e84d08308",
+  "llama": "6f9dfadb66 + R9_STEPREC_END patch (code/6f9dfadb66-stepend); R9_STEPREC=steprec.txt R9_STEPREC_END=1",
+  "server_flags": "-ngl 99 --n-cpu-moe 48 --jinja -c 131072 --load-mode none -np 32 -ub 512 -t 7 --moe-cache-mib 8384 -kvu --moe-cache-cpu-share 0.9 --no-cache-idle-slots -lzm on --metrics; taskset 0-7",
+  "mode": "finish-problem, step end times (R9_STEPREC_END); measure_s=2400 hard_limit_s=4800"
+}

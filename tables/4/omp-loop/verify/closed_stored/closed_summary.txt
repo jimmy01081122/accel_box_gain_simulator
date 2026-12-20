@@ -1,0 +1,29 @@
+closed loop (next request after the previous one and its tools), tasks solo8, table window all (mean), context split 'DMP', gap model event, client gap 0.000 s, request latency 0.0 ms
+new conversation break before the first user message (rule 3): start token omp 120; requests with user_break>0: 0
+  task multiplier: by the total number of tools running, one column per tool class; table cells are measured, interpolated between measured copies, or taken from 8 cores (source column of overlap.tsv)
+  all problems done (last agent end - first start): original 1288.8 s, simulated 1296.0 s (+0.56%)
+  multiplier cells used (share of tool progress time): one copy (1, by definition) 15.1%, measured 84.9%
+  agent 0 end: original 1288.8 s, simulated 1293.5 s (+0.36%)
+  agent 1 end: original 1226.7 s, simulated 1235.7 s (+0.73%)
+  agent 2 end: original 1222.4 s, simulated 1254.2 s (+2.61%)
+  agent 3 end: original 1281.4 s, simulated 1296.0 s (+1.15%)
+  prefill  agent-seconds: original    323.2, simulated    302.2 (-6.49%)
+  decode   agent-seconds: original   2389.0, simulated   2460.8 (+3.01%)
+  tasks    agent-seconds: original   2306.5, simulated   2316.4 (+0.43%)
+  decode agent-time share by number of concurrent decoders k: original k1=35.3% k2=34.0% k3=21.6% k4=9.1% | simulated k1=33.1% k2=33.4% k3=22.1% k4=11.4%
+  agents in prefill at the same time (sent -> first token), share of prefill-open time: original m1=75.9% m2=21.0% m3=0.7% m4=2.4% (m>=2: 24.1%) | simulated m1=81.3% m2=15.4% m3=1.1% m4=2.3% (m>=2: 18.7%)
+  per round decode seconds (closed loop): measured 2389.0 s, simulated 2460.8 s (+3.01%); per round % error median +5.1, p10 -20.4, p90 +42.5, mean abs 21.9%
+step layer (measured window 1288.8 s, 23776 ubatches; simulated 22960 ubatches):
+  pure decode                                ubatches measured  23087, simulated  22244 (-3.7%); seconds measured    944.8, simulated    926.7
+  mixed (decode + others' 1 prompt token)    ubatches measured    352, simulated    381 (+8.2%); seconds measured     24.6, simulated     26.7
+  reading (n>=2 per sequence)                ubatches measured    337, simulated    335 (-0.6%); seconds measured    200.9, simulated    200.3
+  pure decode ubatches by k (number of decoding sequences): k=1 measured 10464 (315 s) simulated 9506 (287 s); k=2 measured 7090 (310 s) simulated 6923 (302 s); k=3 measured 3930 (217 s) simulated 3838 (210 s); k=4 measured 1603 (103 s) simulated 1977 (128 s)
+  decode tokens in pure decode ubatches: measured 42846, simulated 42774; mean k: measured 1.856, simulated 1.923
+  calls (llama_decode)  measured 23452, simulated 22619; calls with decode and reading together: measured 286, simulated 312; reading only: measured 79, simulated 63
+shared queue (b): the simulator takes problems from the queue itself (first take of each agent as recorded)
+  all problems done: original 1288.8 s, simulated 1312.7 s (+1.86%); agent ends: 0:+0.30% 1:+1.13% 2:+1.92% 3:+2.45%
+  prefill  agent-seconds: original    323.2, simulated    296.7 (-8.20%)
+  decode   agent-seconds: original   2389.0, simulated   2473.9 (+3.55%)
+  tasks    agent-seconds: original   2306.5, simulated   2321.3 (+0.64%)
+  multiplier cells used (share of tool progress time): one copy (1, by definition) 16.3%, measured 83.7%
+  agent-problem assignment same as measured: 20 of 72 problems (27.8%); takes without records: 0

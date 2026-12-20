@@ -1,0 +1,121 @@
+# extract of a ctest run: only the Start and Test lines (test names and durations); the rest of the log is left out
+      Start  1: download_test_data
+      Start 51: cmake_import_configure
+ 1/60 Test  #1: download_test_data ...........................   Passed    0.16 sec
+      Start 53: cmake_import_minver_configure
+ 2/60 Test #51: cmake_import_configure .......................   Passed    0.67 sec
+      Start 55: cmake_add_subdirectory_configure
+ 3/60 Test #53: cmake_import_minver_configure ................   Passed    0.66 sec
+      Start 57: cmake_fetch_content_configure
+ 4/60 Test #55: cmake_add_subdirectory_configure .............   Passed    0.61 sec
+      Start 59: cmake_target_include_directories_configure
+ 5/60 Test #59: cmake_target_include_directories_configure ...   Passed    0.65 sec
+      Start  2: test-algorithms
+ 6/60 Test  #2: test-algorithms ..............................   Passed    0.00 sec
+      Start  3: test-allocator
+ 7/60 Test  #3: test-allocator ...............................   Passed    0.00 sec
+      Start  4: test-alt-string
+ 8/60 Test  #4: test-alt-string ..............................   Passed    0.00 sec
+      Start  5: test-assert_macro
+ 9/60 Test  #5: test-assert_macro ............................   Passed    0.00 sec
+      Start  6: test-bson
+10/60 Test  #6: test-bson ....................................   Passed    0.01 sec
+      Start  7: test-capacity
+11/60 Test  #7: test-capacity ................................   Passed    0.00 sec
+      Start  8: test-cbor
+12/60 Test #57: cmake_fetch_content_configure ................   Passed    1.32 sec
+      Start  9: test-class_const_iterator
+13/60 Test  #9: test-class_const_iterator ....................   Passed    0.00 sec
+      Start 10: test-class_iterator
+14/60 Test #10: test-class_iterator ..........................   Passed    0.00 sec
+      Start 11: test-class_lexer
+15/60 Test #11: test-class_lexer .............................   Passed    0.00 sec
+      Start 12: test-class_parser
+16/60 Test #12: test-class_parser ............................   Passed    0.09 sec
+      Start 13: test-comparison
+17/60 Test #13: test-comparison ..............................   Passed    0.00 sec
+      Start 14: test-concepts
+18/60 Test #14: test-concepts ................................   Passed    0.00 sec
+      Start 15: test-constructor1
+19/60 Test #15: test-constructor1 ............................   Passed    0.01 sec
+      Start 16: test-constructor2
+20/60 Test #16: test-constructor2 ............................   Passed    0.00 sec
+      Start 17: test-convenience
+21/60 Test #17: test-convenience .............................   Passed    0.00 sec
+      Start 18: test-conversions
+22/60 Test #18: test-conversions .............................   Passed    0.01 sec
+      Start 19: test-deserialization
+23/60 Test #19: test-deserialization .........................   Passed    0.01 sec
+      Start 20: test-element_access1
+24/60 Test #20: test-element_access1 .........................   Passed    0.01 sec
+      Start 21: test-element_access2
+25/60 Test #21: test-element_access2 .........................   Passed    0.01 sec
+      Start 22: test-hash
+26/60 Test #22: test-hash ....................................   Passed    0.00 sec
+      Start 23: test-inspection
+27/60 Test #23: test-inspection ..............................   Passed    3.47 sec
+      Start 24: test-items
+28/60 Test #24: test-items ...................................   Passed    0.00 sec
+      Start 25: test-iterators1
+29/60 Test #25: test-iterators1 ..............................   Passed    0.01 sec
+      Start 26: test-iterators2
+30/60 Test #26: test-iterators2 ..............................   Passed    0.02 sec
+      Start 27: test-json_patch
+31/60 Test #27: test-json_patch ..............................   Passed    0.01 sec
+      Start 28: test-json_pointer
+32/60 Test #28: test-json_pointer ............................   Passed    0.00 sec
+      Start 29: test-large_json
+33/60 Test #29: test-large_json ..............................   Passed    3.10 sec
+      Start 30: test-merge_patch
+34/60 Test #30: test-merge_patch .............................   Passed    0.00 sec
+      Start 31: test-meta
+35/60 Test #31: test-meta ....................................   Passed    0.00 sec
+      Start 32: test-modifiers
+36/60 Test #32: test-modifiers ...............................   Passed    0.00 sec
+      Start 33: test-msgpack
+37/60 Test  #8: test-cbor ....................................   Passed   25.90 sec
+      Start 34: test-noexcept
+38/60 Test #34: test-noexcept ................................   Passed    0.00 sec
+      Start 35: test-ordered_json
+39/60 Test #35: test-ordered_json ............................   Passed    0.00 sec
+      Start 36: test-ordered_map
+40/60 Test #36: test-ordered_map .............................   Passed    0.00 sec
+      Start 37: test-pointer_access
+41/60 Test #37: test-pointer_access ..........................   Passed    0.00 sec
+      Start 38: test-readme
+42/60 Test #38: test-readme ..................................   Passed    0.00 sec
+      Start 39: test-reference_access
+43/60 Test #39: test-reference_access ........................   Passed    0.00 sec
+      Start 40: test-regression1
+44/60 Test #40: test-regression1 .............................   Passed    4.44 sec
+      Start 41: test-regression2
+45/60 Test #41: test-regression2 .............................   Passed    0.01 sec
+      Start 42: test-serialization
+46/60 Test #42: test-serialization ...........................   Passed    0.00 sec
+      Start 43: test-testsuites
+47/60 Test #43: test-testsuites ..............................   Passed    0.05 sec
+      Start 44: test-to_chars
+48/60 Test #44: test-to_chars ................................   Passed    0.00 sec
+      Start 45: test-ubjson
+49/60 Test #33: test-msgpack .................................   Passed   26.00 sec
+      Start 46: test-udt
+50/60 Test #46: test-udt .....................................   Passed    0.00 sec
+      Start 47: test-udt_macro
+51/60 Test #47: test-udt_macro ...............................   Passed    0.00 sec
+      Start 48: test-unicode
+52/60 Test #45: test-ubjson ..................................   Passed    9.25 sec
+      Start 49: test-user_defined_input
+53/60 Test #49: test-user_defined_input ......................   Passed    0.00 sec
+      Start 50: test-wstring
+54/60 Test #50: test-wstring .................................   Passed    0.00 sec
+      Start 52: cmake_import_build
+55/60 Test #52: cmake_import_build ...........................   Passed    1.60 sec
+      Start 54: cmake_import_minver_build
+56/60 Test #54: cmake_import_minver_build ....................   Passed    0.79 sec
+      Start 56: cmake_add_subdirectory_build
+57/60 Test #56: cmake_add_subdirectory_build .................   Passed    1.08 sec
+      Start 58: cmake_fetch_content_build
+58/60 Test #58: cmake_fetch_content_build ....................   Passed    1.22 sec
+      Start 60: cmake_target_include_directories_build
+59/60 Test #60: cmake_target_include_directories_build .......   Passed    2.26 sec
+60/60 Test #48: test-unicode .................................   Passed  177.12 sec

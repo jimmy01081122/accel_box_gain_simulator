@@ -1,0 +1,55 @@
+closed loop (next request after the previous one and its tools), tasks solo8, table window all (mean), context split 'DMP', gap model event, client gap 0.000 s, request latency 0.0 ms
+new conversation break before the first user message (rule 3): start token cpp 54, verilog 35; requests with user_break>0: 30
+  task multiplier: by concurrent-tool state (Verilator and g++ counts; Yosys by total running count)
+  all problems done (last agent end - first start): original 4185.0 s, simulated 4229.2 s (+1.06%)
+  agent 0 end: original 2435.5 s, simulated 2485.9 s (+2.07%)
+  agent 1 end: original 3230.8 s, simulated 3275.8 s (+1.39%)
+  agent 2 end: original 2818.0 s, simulated 2861.5 s (+1.55%)
+  agent 3 end: original 2482.6 s, simulated 2529.9 s (+1.91%)
+  agent 4 end: original 2541.5 s, simulated 2589.0 s (+1.87%)
+  agent 5 end: original 2544.0 s, simulated 2587.8 s (+1.72%)
+  agent 6 end: original 2478.8 s, simulated 2526.6 s (+1.93%)
+  agent 7 end: original 2463.5 s, simulated 2512.5 s (+1.99%)
+  agent 8 end: original 3514.8 s, simulated 3559.3 s (+1.27%)
+  agent 9 end: original 3138.2 s, simulated 3183.1 s (+1.43%)
+  agent 10 end: original 3035.3 s, simulated 3081.2 s (+1.51%)
+  agent 11 end: original 2675.3 s, simulated 2722.1 s (+1.75%)
+  agent 12 end: original 2548.0 s, simulated 2595.3 s (+1.86%)
+  agent 13 end: original 2957.3 s, simulated 3002.7 s (+1.53%)
+  agent 14 end: original 4083.4 s, simulated 4126.5 s (+1.06%)
+  agent 15 end: original 3193.2 s, simulated 3237.7 s (+1.39%)
+  agent 16 end: original 2559.0 s, simulated 2605.0 s (+1.80%)
+  agent 17 end: original 3930.7 s, simulated 3975.3 s (+1.13%)
+  agent 18 end: original 4185.0 s, simulated 4229.2 s (+1.06%)
+  agent 19 end: original 2784.2 s, simulated 2829.0 s (+1.61%)
+  agent 20 end: original 2544.1 s, simulated 2589.3 s (+1.78%)
+  agent 21 end: original 2445.8 s, simulated 2492.3 s (+1.90%)
+  agent 22 end: original 3711.0 s, simulated 3755.6 s (+1.20%)
+  agent 23 end: original 3768.9 s, simulated 3813.8 s (+1.19%)
+  agent 24 end: original 3010.3 s, simulated 3056.8 s (+1.54%)
+  agent 25 end: original 2403.5 s, simulated 2452.4 s (+2.04%)
+  agent 26 end: original 2569.5 s, simulated 2616.1 s (+1.81%)
+  agent 27 end: original 2502.9 s, simulated 2550.4 s (+1.90%)
+  agent 28 end: original 2476.1 s, simulated 2524.5 s (+1.95%)
+  agent 29 end: original 2634.4 s, simulated 2682.8 s (+1.84%)
+  agent 30 end: original 3847.2 s, simulated 3892.3 s (+1.17%)
+  agent 31 end: original 2446.8 s, simulated 2495.7 s (+2.00%)
+  prefill  agent-seconds: original   2623.0, simulated   2555.2 (-2.58%)
+  decode   agent-seconds: original  90670.6, simulated  92306.1 (+1.80%)
+  tasks    agent-seconds: original    661.8, simulated    575.7 (-13.01%)
+  decode agent-time share by number of concurrent decoders k: original k1=2.6% k2=3.9% k3=1.8% k4=1.8% k5=1.9% k6=4.7% k7=6.4% k8=0.9% k9=1.8% k10=2.0% k11=0.7% k12=1.3% k13=3.3% k14=1.3% k15=2.2% k16=1.3% k17=1.3% k18=0.1% k19=0.2% k20=0.1% k21=0.1% k22=0.3% k23=0.6% k24=0.6% k25=0.2% k26=0.1% k27=0.3% k28=0.8% k29=2.8% k30=7.7% k31=17.5% k32=29.3% | simulated k1=2.9% k2=3.7% k3=1.8% k4=1.8% k5=1.9% k6=4.7% k7=6.3% k8=0.9% k9=1.8% k10=1.9% k11=0.7% k12=1.3% k13=3.1% k14=1.3% k15=2.4% k16=1.3% k17=1.3% k18=0.1% k19=0.2% k20=0.1% k21=0.0% k22=0.3% k23=0.6% k24=0.5% k25=0.2% k26=0.2% k27=0.2% k28=0.7% k29=2.6% k30=7.9% k31=15.8% k32=31.4%
+  agents in prefill at the same time (sent -> first token), share of prefill-open time: original m1=68.4% m2=19.9% m3=6.0% m4=1.0% m5=0.0% m6=0.0% m7=0.0% m8=0.6% m9=0.0% m10=0.0% m11=0.0% m12=0.0% m13=0.0% m14=0.0% m15=0.0% m16=0.0% m17=0.0% m18=0.0% m19=0.7% m20=0.0% m21=0.0% m22=0.0% m23=0.0% m24=0.0% m25=0.0% m26=0.0% m27=0.0% m28=0.0% m29=0.0% m30=0.0% m31=0.0% m32=3.4% (m>=2: 31.6%) | simulated m1=66.1% m2=22.1% m3=6.5% m4=0.9% m5=0.0% m6=0.1% m7=0.0% m8=0.0% m9=0.0% m10=0.0% m11=0.0% m12=0.0% m13=0.0% m14=0.0% m15=0.0% m16=0.0% m17=1.1% m18=0.0% m19=0.0% m20=0.0% m21=0.0% m22=0.0% m23=0.0% m24=0.0% m25=0.0% m26=0.0% m27=0.0% m28=0.0% m29=0.0% m30=0.0% m31=1.6% m32=1.7% (m>=2: 33.9%)
+  per round decode seconds (closed loop): measured 90670.6 s, simulated 92306.1 s (+1.80%); per round % error median +1.4, p10 -2.2, p90 +6.6, mean abs 3.1%
+step layer (measured window 4185.0 s, 18130 ubatches; simulated 18126 ubatches):
+  pure decode                                ubatches measured  16819, simulated  16822 (+0.0%); seconds measured   3120.2, simulated   3186.7
+  mixed (decode + others' 1 prompt token)    ubatches measured    702, simulated    704 (+0.3%); seconds measured    524.2, simulated    513.1
+  reading (n>=2 per sequence)                ubatches measured    609, simulated    600 (-1.5%); seconds measured    413.0, simulated    407.4
+  pure decode ubatches by k (number of decoding sequences): k=1 measured 3223 (104 s) simulated 3240 (105 s); k=2 measured 2960 (153 s) simulated 2925 (151 s); k=3 measured 1049 (73 s) simulated 1070 (75 s); k=4 measured 878 (72 s) simulated 884 (73 s); k=5 measured 703 (72 s) simulated 687 (70 s); k=6 measured 1546 (184 s) simulated 1545 (184 s); k=7 measured 1849 (256 s) simulated 1861 (257 s); k=8 measured 224 (35 s) simulated 227 (36 s); k=9 measured 367 (63 s) simulated 369 (64 s); k=10 measured 425 (81 s) simulated 404 (77 s); k=11 measured 122 (26 s) simulated 130 (27 s); k=12 measured 220 (49 s) simulated 225 (50 s); k=13 measured 531 (123 s) simulated 537 (125 s); k=14 measured 185 (45 s) simulated 180 (44 s); k=15 measured 316 (83 s) simulated 312 (82 s); k=16 measured 167 (46 s) simulated 160 (44 s); k=17 measured 170 (50 s) simulated 178 (52 s); k=18 measured 12 (4 s) simulated 16 (5 s); k=19 measured 23 (7 s) simulated 20 (6 s); k=20 measured 11 (4 s) simulated 17 (6 s); k=21 measured 7 (2 s) simulated 1 (0 s); k=22 measured 18 (7 s) simulated 23 (9 s); k=23 measured 68 (26 s) simulated 63 (24 s); k=24 measured 51 (20 s) simulated 51 (20 s); k=25 measured 12 (5 s) simulated 10 (4 s); k=26 measured 6 (2 s) simulated 5 (2 s); k=27 measured 23 (10 s) simulated 22 (9 s); k=28 measured 30 (13 s) simulated 30 (13 s); k=29 measured 16 (7 s) simulated 16 (7 s); k=30 measured 155 (71 s) simulated 123 (57 s); k=31 measured 473 (228 s) simulated 431 (207 s); k=32 measured 979 (1198 s) simulated 1060 (1303 s)
+  decode tokens in pure decode ubatches: measured 131884, simulated 132099; mean k: measured 7.841, simulated 7.853
+  calls (llama_decode)  measured 17411, simulated 17407; calls with decode and reading together: measured 589, simulated 583; reading only: measured 3, simulated 2
+shared queue (b): the simulator takes problems from the queue itself (first take of each agent as recorded)
+  all problems done: original 4185.0 s, simulated 4217.9 s (+0.79%); agent ends: 0:+6.12% 1:+1.05% 2:-5.24% 3:+1.32% 4:+1.41% 5:-1.70% 6:+0.21% 7:+14.39% 8:+0.95% 9:-17.00% 10:+4.53% 11:-7.56% 12:-4.19% 13:-16.12% 14:+3.29% 15:+1.04% 16:+1.34% 17:+0.83% 18:-39.89% 19:+2.47% 20:+1.32% 21:+10.84% 22:+0.90% 23:+0.89% 24:+1.18% 25:+5.64% 26:+60.15% 27:+19.52% 28:+1.50% 29:-2.11% 30:+0.88% 31:+25.45%
+  prefill  agent-seconds: original   2623.0, simulated   2512.2 (-4.23%)
+  decode   agent-seconds: original  90670.6, simulated  91987.3 (+1.45%)
+  tasks    agent-seconds: original    661.8, simulated    574.9 (-13.14%)
+  agent-problem assignment same as measured: 94 of 190 problems (49.5%); takes without records: 0

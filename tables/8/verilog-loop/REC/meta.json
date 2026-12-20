@@ -1,0 +1,96 @@
+{
+  "run_id": "T197-r0.75",
+  "t_zero": "量測開始（暖機結束，barrier 放行）的 CLOCK_MONOTONIC",
+  "t0_monotonic_ns": 4792892397609641,
+  "t_end_monotonic_ns": 4794601402729273,
+  "measure_s": 1200.0,
+  "finish_problem": true,
+  "hard_limit_s": 3600.0,
+  "t_line_monotonic_ns": 4794092397609641,
+  "t_hard_monotonic_ns": 4796492397609641,
+  "agent_end_s": {
+    "0": 1390.165,
+    "1": 1474.379,
+    "2": 1257.405,
+    "3": 1217.529,
+    "4": 1367.025,
+    "5": 1709.005,
+    "6": 1623.999,
+    "7": 1323.876
+  },
+  "completed_after_line": {
+    "0": [
+      "Prob057_kmap2"
+    ],
+    "1": [
+      "Prob066_edgecapture"
+    ],
+    "2": [
+      "Prob107_fsm1s"
+    ],
+    "3": [
+      "Prob084_ece241_2013_q12"
+    ],
+    "4": [
+      "Prob093_ece241_2014_q3"
+    ],
+    "5": [
+      "Prob070_ece241_2013_q2"
+    ],
+    "6": [
+      "Prob095_review2015_fsmshift"
+    ],
+    "7": [
+      "Prob120_fsm3s"
+    ]
+  },
+  "problems_completed": {
+    "0": 8,
+    "1": 9,
+    "2": 14,
+    "3": 11,
+    "4": 12,
+    "5": 9,
+    "6": 12,
+    "7": 15
+  },
+  "cut_detail": {},
+  "warmup_s": 120.0,
+  "agents": 8,
+  "endpoint": "http://127.0.0.1:18193",
+  "model": "qwen3.8-flash-next",
+  "max_attempts": 4,
+  "opt_rounds": 1,
+  "max_tokens": 4096,
+  "temperature": 0,
+  "thinking": "off",
+  "verilator_j": 2,
+  "timeouts_s": {
+    "build": 600,
+    "sim": 300,
+    "synth": 300
+  },
+  "cores": "8-15",
+  "cut_problem": {},
+  "exhausted_agents": [],
+  "agent_errors": {},
+  "verilator_version": "Verilator 5.053 devel rev v5.052-647-gb1b0142e7 (mod)",
+  "yosys_version": "Yosys 0.66 (git sha1 86f2ddebc, clang++ 11.0.1-2 -fPIC -O3)",
+  "python": "3.12.3",
+  "keep_build": false,
+  "samples": {
+    "file": "samples.tsv",
+    "period_s": 1.0,
+    "busy_inf_cores": "0-7",
+    "busy_work_cores": "8-15",
+    "gpu": "nvidia-smi utilization.gpu（整數 %，讀取當下）",
+    "busy": "兩組核各自的 (忙 jiffies 加總)/(總 jiffies 加總)，idle 與 iowait 算閒置"
+  },
+  "task": "T-197",
+  "agents_note": "8 agents; only the agent count differs from T-193",
+  "ratio": 0.75,
+  "program_commit": "691be4f05",
+  "llama": "6f9dfadb66 + R9_STEPREC_END patch (code/6f9dfadb66-stepend); R9_STEPREC=steprec.txt R9_STEPREC_END=1",
+  "server_flags": "-ngl 99 --n-cpu-moe 48 --jinja -c 131072 --load-mode none -np 32 -ub 512 -t 7 --moe-cache-mib 8384 -kvu --moe-cache-cpu-share 0.75 --no-cache-idle-slots -lzm on --metrics; taskset 0-7",
+  "mode": "finish-problem, step end times (R9_STEPREC_END); measure_s=1200 hard_limit_s=3600"
+}

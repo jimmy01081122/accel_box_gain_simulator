@@ -1,0 +1,24 @@
+what-if: decode taken over by an external device, CPU only does the rest (8/verilog-cpp-loop; whole-run tables, context split 'DMP', gap model event)
+  decode: 原系統的 decode 表（沒有外部值；只看任務換成 CPU 全速的單獨影響）
+  readings, between-step gaps and new-request handling: as measured in the original system; no number is made up
+  [measured] 原系統實測
+      all problems done: 1475.3 s; agent ends: 0:1295.5 1:1233.4 2:1296.3 3:1284.8 4:1206.4 5:1299.7 6:1475.3 7:1203.0
+      agent-seconds: prefill 453.6 (4.4%), decode 9445.1 (91.8%), tasks 393.2 (3.8%)
+  [A] 原系統自己代回（decode 原表；任務＝實測時長）
+      all problems done: 1474.1 s; agent ends: 0:1293.8 1:1230.1 2:1297.4 3:1285.3 4:1204.3 5:1298.7 6:1474.1 7:1195.0
+      agent-seconds: prefill 463.9 (4.5%), decode 9421.7 (91.7%), tasks 393.2 (3.8%)
+  [B] 原系統自己代回（decode 原表；任務＝8 核單獨時長 × 8 核倍率；驗證用的設定）
+      all problems done: 1471.0 s; agent ends: 0:1293.0 1:1228.8 2:1294.5 3:1280.9 4:1201.6 5:1295.9 6:1471.0 7:1193.9
+      agent-seconds: prefill 448.5 (4.4%), decode 9460.6 (92.2%), tasks 350.5 (3.4%)
+  [Bq] 原系統自己代回（同 B，但模擬器自己照佇列領題）
+      all problems done: 1471.5 s; agent ends: 0:1292.1 1:1471.5 2:1294.4 3:1197.2 4:1296.4 5:1225.2 6:1194.1 7:1280.1
+      agent-seconds: prefill 456.1 (4.4%), decode 9443.6 (92.1%), tasks 351.2 (3.4%)
+  [E15] 推估（decode：原系統的 decode 表（沒有外部值；只看任務換成 CPU 全速的單獨影響）；任務＝15 核單獨時長 × 15 核倍率）
+      all problems done: 1471.1 s; agent ends: 0:1292.7 1:1471.1 2:1294.0 3:1196.5 4:1296.3 5:1225.9 6:1194.7 7:1280.5
+      agent-seconds: prefill 445.7 (4.3%), decode 9456.4 (92.2%), tasks 349.6 (3.4%)
+  [E16] 並列：推估（decode：原系統的 decode 表（沒有外部值；只看任務換成 CPU 全速的單獨影響）；任務＝16 核單獨時長 × 16 核倍率）
+      all problems done: 1471.7 s; agent ends: 0:1293.3 1:1471.7 2:1294.5 3:1281.1 4:1296.9 5:1227.0 6:1196.0 7:1197.4
+      agent-seconds: prefill 449.7 (4.4%), decode 9457.7 (92.2%), tasks 350.4 (3.4%)
+  speedup (all problems done, longer / estimate E15): measured 1.003, A 1.002, B 1.000
+  speedup (all problems done, longer / estimate E16): measured 1.002, A 1.002, B 1.000
+  (no external decode values: the estimate differs from B only in the task model; the speedup is the effect of tasks on 15 / 16 cores without inference alone)

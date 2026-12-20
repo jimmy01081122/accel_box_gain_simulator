@@ -1,0 +1,25 @@
+=== options (80 columns x 24 rows) ===
+ Accelerator box gain simulator
+ Scenario options (workload: omp8comp-loop, 4 agents)
+ C++/OpenMP numerical problems, only the compute-bound ones: lattice-Boltzmann
+ (lbm), closest_pi, pixel_hist, spmv, gemv.
+
+  1. Task cores: [ both (8 and 15) ]
+     8 = validation only (replay the recording with 8-core task times); 15 =
+     estimate only; both = both.
+  2. External decode table: [ (not used) ]
+  3. 15-core layout: [ shared ]
+  4. Inference slowdown table: [ on ]
+  5. Slowdown also on compile etc.: [ off ]
+  6. Run
+  7. Back
+
+
+
+
+
+
+
+
+
+ Up/Down move  Left/Right/Enter change  ? help  q back

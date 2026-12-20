@@ -1,0 +1,41 @@
+=== options_changed (120 columns x 40 rows) ===
+ Accelerator box gain simulator
+ Scenario options (workload: omp8comp-loop, 4 agents)
+ C++/OpenMP numerical problems, only the compute-bound ones: lattice-Boltzmann (lbm), closest_pi, pixel_hist, spmv,
+ gemv.
+
+  1. Task cores: [ both (8 and 15) ]
+  2. External decode table: [ (not used) ]
+  3. 15-core layout: [ sleep ]
+     shared = 15 threads in total shared out over the tools that run at once; sleep = every tool gets 15 threads and
+     sleeps while waiting. The default is shared.
+  4. Inference slowdown table: [ on ]
+  5. Slowdown also on compile etc.: [ off ]
+  6. Run
+  7. Back
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Up/Down move  Left/Right/Enter change  ? help  q back

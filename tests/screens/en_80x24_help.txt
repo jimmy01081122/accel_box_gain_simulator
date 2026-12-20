@@ -1,0 +1,25 @@
+=== help (80 columns x 24 rows) ===
+ Accelerator box gain simulator
+ Help and glossary
+ This program uses stored measurement records and tables to estimate, on your
+   own machine, how long the whole agent flow takes to finish all its problems:
+   how much faster it gets with the tools on 15 cores, and, if you give it a
+   decode-time table of an external device, with that device taking over decode
+   (token-by-token generation). Everything is computed locally; it never goes
+   online.
+
+ Keys: Up/Down move, Enter selects, Left/Right change an option value, a
+   digit selects that item in a menu (on the options screen it only moves
+   there), PgUp/PgDn scroll, q or Esc goes back or quits, m returns to the main
+   menu (result page), Ctrl-C leaves at once, ? shows this page.
+
+ Terms
+ workload: a kind of agent work, for example writing hardware descriptions,
+   fixing bugs in a C++ project, or running OpenMP numerical code.
+ agents: the number of model agents working at the same time (4, 8, 16, 32).
+ prefill: the time the model spends reading the prompt before it answers.
+ decode: the time the model spends generating the answer token by token; this
+   is the part the external device takes over.
+ tasks: the time the tools the model calls (compile, check, run a program)
+   take.
+ Up/Down/PgUp/PgDn scroll  ? help  q back

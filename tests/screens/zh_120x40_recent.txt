@@ -1,0 +1,41 @@
+=== recent (120 columns x 40 rows) ===
+ 加速器效益模擬器
+ 最近的執行
+  1. 比較（最近 1 次）
+  2. YYYY-MM-DD HH:MM:SS  omp8comp-loop  4 agent  （預設）
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 上下 移動  Enter 選取  數字 跳  ? 說明  q 返回

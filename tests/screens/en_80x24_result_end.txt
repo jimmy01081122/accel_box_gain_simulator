@@ -1,0 +1,25 @@
+=== result_end (80 columns x 24 rows) ===
+ Accelerator box gain simulator
+ Result: omp8comp-loop, 4 agents
+   15-thread layout: overall 1.060x, tasks only 1.563x
+   inference slowdown removed: overall 0.999x, tasks only 1.037x
+   cores 8 -> 15: overall 1.053x, tasks only 1.835x
+
+ Output files (paths relative to the run folder)
+   Run folder: ./YYYYMMDD_HHMMSS_omp8comp-loop_4
+   summary:
+     closed_solo8/closed_summary.txt
+     whatif/whatif_summary.txt
+   timelines:
+     closed_solo8/  timeline.tsv  timeline_queue.tsv
+     whatif/  timeline_B.tsv  timeline_Bq.tsv  timeline_Bp.tsv
+       timeline_E15.tsv  timeline_E15s.tsv
+   timeline chart (SVG):
+     original system: chart_original.svg
+     simulated 8-core: chart_sim8.svg
+     simulated 15-core: chart_sim15.svg
+
+ This run took N.N s
+
+
+ Up/Down/PgUp/PgDn scroll  m main menu  ? help  q back

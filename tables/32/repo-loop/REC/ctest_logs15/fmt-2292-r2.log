@@ -1,0 +1,37 @@
+# extract of a ctest run: only the Start and Test lines (test names and durations); the rest of the log is left out
+      Start  1: args-test
+ 1/18 Test  #1: args-test ........................   Passed    0.01 sec
+      Start  2: assert-test
+ 2/18 Test  #2: assert-test ......................   Passed    0.00 sec
+      Start  3: chrono-test
+ 3/18 Test  #3: chrono-test ......................   Passed    0.00 sec
+      Start  4: color-test
+ 4/18 Test  #4: color-test .......................   Passed    0.00 sec
+      Start  5: core-test
+ 5/18 Test  #5: core-test ........................   Passed    0.00 sec
+      Start  6: gtest-extra-test
+ 6/18 Test  #6: gtest-extra-test .................   Passed    0.00 sec
+      Start  7: format-test
+ 7/18 Test  #7: format-test ......................   Passed    0.01 sec
+      Start  8: format-impl-test
+ 8/18 Test  #8: format-impl-test .................   Passed    0.01 sec
+      Start  9: locale-test
+ 9/18 Test  #9: locale-test ......................   Passed    0.00 sec
+      Start 10: ostream-test
+10/18 Test #10: ostream-test .....................   Passed    0.00 sec
+      Start 11: compile-test
+11/18 Test #11: compile-test .....................   Passed    0.00 sec
+      Start 12: printf-test
+12/18 Test #12: printf-test ......................   Passed    0.00 sec
+      Start 13: ranges-test
+13/18 Test #13: ranges-test ......................   Passed    0.00 sec
+      Start 14: scan-test
+14/18 Test #14: scan-test ........................   Passed    0.00 sec
+      Start 15: wchar-test
+15/18 Test #15: wchar-test .......................   Passed    0.00 sec
+      Start 16: enforce-checks-test
+16/18 Test #16: enforce-checks-test ..............   Passed    0.00 sec
+      Start 17: posix-mock-test
+17/18 Test #17: posix-mock-test ..................   Passed    0.00 sec
+      Start 18: os-test
+18/18 Test #18: os-test ..........................   Passed    0.00 sec

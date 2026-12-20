@@ -1,0 +1,41 @@
+=== recent (120 columns x 40 rows) ===
+ Accelerator box gain simulator
+ Recent runs
+  1. Compare (last 1 runs)
+  2. YYYY-MM-DD HH:MM:SS  omp8comp-loop  4 agents  (default)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Up/Down move  Enter select  digit jump  ? help  q back

@@ -1,0 +1,153 @@
+# extract of a ctest run: only the Start and Test lines (test names and durations); the rest of the log is left out
+      Start  1: test-algorithms_default
+      Start  2: test-algorithms_all
+      Start  3: test-allocator_default
+      Start  4: test-allocator_all
+      Start  5: test-capacity_default
+      Start  6: test-capacity_all
+      Start  7: test-cbor_default
+      Start  8: test-cbor_all
+      Start  9: test-class_const_iterator_default
+      Start 10: test-class_const_iterator_all
+      Start 11: test-class_iterator_default
+      Start 12: test-class_iterator_all
+      Start 13: test-class_lexer_default
+      Start 14: test-class_lexer_all
+      Start 15: test-class_parser_default
+ 1/76 Test  #1: test-algorithms_default .............   Passed    0.02 sec
+      Start 16: test-class_parser_all
+ 2/76 Test  #2: test-algorithms_all .................   Passed    0.02 sec
+      Start 17: test-comparison_default
+ 3/76 Test  #3: test-allocator_default ..............   Passed    0.02 sec
+      Start 18: test-comparison_all
+ 4/76 Test  #4: test-allocator_all ..................   Passed    0.02 sec
+      Start 19: test-concepts_default
+ 5/76 Test  #5: test-capacity_default ...............   Passed    0.02 sec
+      Start 20: test-concepts_all
+ 6/76 Test  #6: test-capacity_all ...................   Passed    0.02 sec
+      Start 21: test-constructor1_default
+ 7/76 Test  #9: test-class_const_iterator_default ...   Passed    0.01 sec
+      Start 22: test-constructor1_all
+ 8/76 Test #10: test-class_const_iterator_all .......   Passed    0.01 sec
+      Start 23: test-constructor2_default
+ 9/76 Test #11: test-class_iterator_default .........   Passed    0.01 sec
+      Start 24: test-constructor2_all
+10/76 Test #12: test-class_iterator_all .............   Passed    0.01 sec
+      Start 25: test-convenience_default
+11/76 Test #13: test-class_lexer_default ............   Passed    0.01 sec
+      Start 26: test-convenience_all
+12/76 Test #14: test-class_lexer_all ................   Passed    0.01 sec
+      Start 27: test-conversions_default
+13/76 Test #17: test-comparison_default .............   Passed    0.01 sec
+      Start 28: test-conversions_all
+14/76 Test #19: test-concepts_default ...............   Passed    0.01 sec
+      Start 29: test-deserialization_default
+15/76 Test #20: test-concepts_all ...................   Passed    0.01 sec
+      Start 30: test-deserialization_all
+16/76 Test #23: test-constructor2_default ...........   Passed    0.00 sec
+      Start 31: test-element_access1_default
+17/76 Test #24: test-constructor2_all ...............   Passed    0.00 sec
+      Start 32: test-element_access1_all
+18/76 Test #18: test-comparison_all .................   Passed    0.02 sec
+      Start 33: test-element_access2_default
+19/76 Test #25: test-convenience_default ............   Passed    0.01 sec
+      Start 34: test-element_access2_all
+20/76 Test #26: test-convenience_all ................   Passed    0.01 sec
+      Start 35: test-inspection_default
+21/76 Test #22: test-constructor1_all ...............   Passed    0.01 sec
+      Start 36: test-inspection_all
+22/76 Test #27: test-conversions_default ............   Passed    0.01 sec
+      Start 37: test-items_default
+23/76 Test #29: test-deserialization_default ........   Passed    0.01 sec
+      Start 38: test-items_all
+24/76 Test #30: test-deserialization_all ............   Passed    0.00 sec
+      Start 39: test-iterators1_default
+25/76 Test #21: test-constructor1_default ...........   Passed    0.02 sec
+      Start 40: test-iterators1_all
+26/76 Test #28: test-conversions_all ................   Passed    0.01 sec
+      Start 41: test-iterators2_default
+27/76 Test #31: test-element_access1_default ........   Passed    0.01 sec
+      Start 42: test-iterators2_all
+28/76 Test #32: test-element_access1_all ............   Passed    0.01 sec
+      Start 43: test-json_patch_default
+29/76 Test #37: test-items_default ..................   Passed    0.01 sec
+      Start 44: test-json_patch_all
+30/76 Test #38: test-items_all ......................   Passed    0.01 sec
+      Start 45: test-json_pointer_default
+31/76 Test #33: test-element_access2_default ........   Passed    0.01 sec
+      Start 46: test-json_pointer_all
+32/76 Test #34: test-element_access2_all ............   Passed    0.01 sec
+      Start 47: test-merge_patch_default
+33/76 Test #40: test-iterators1_all .................   Passed    0.01 sec
+      Start 48: test-merge_patch_all
+34/76 Test #39: test-iterators1_default .............   Passed    0.01 sec
+      Start 49: test-meta_default
+35/76 Test #45: test-json_pointer_default ...........   Passed    0.01 sec
+      Start 50: test-meta_all
+36/76 Test #46: test-json_pointer_all ...............   Passed    0.01 sec
+      Start 51: test-modifiers_default
+37/76 Test #48: test-merge_patch_all ................   Passed    0.00 sec
+      Start 52: test-modifiers_all
+38/76 Test #47: test-merge_patch_default ............   Passed    0.00 sec
+      Start 53: test-msgpack_default
+39/76 Test #43: test-json_patch_default .............   Passed    0.01 sec
+      Start 54: test-msgpack_all
+40/76 Test #49: test-meta_default ...................   Passed    0.00 sec
+      Start 55: test-noexcept_default
+41/76 Test #50: test-meta_all .......................   Passed    0.00 sec
+      Start 56: test-noexcept_all
+42/76 Test #44: test-json_patch_all .................   Passed    0.01 sec
+      Start 57: test-pointer_access_default
+43/76 Test #51: test-modifiers_default ..............   Passed    0.01 sec
+      Start 58: test-pointer_access_all
+44/76 Test #52: test-modifiers_all ..................   Passed    0.01 sec
+      Start 59: test-readme_default
+45/76 Test #55: test-noexcept_default ...............   Passed    0.00 sec
+      Start 60: test-readme_all
+46/76 Test #56: test-noexcept_all ...................   Passed    0.00 sec
+      Start 61: test-reference_access_default
+47/76 Test #57: test-pointer_access_default .........   Passed    0.00 sec
+      Start 62: test-reference_access_all
+48/76 Test #58: test-pointer_access_all .............   Passed    0.00 sec
+      Start 63: test-regression_default
+49/76 Test #59: test-readme_default .................   Passed    0.00 sec
+      Start 64: test-regression_all
+50/76 Test #60: test-readme_all .....................   Passed    0.00 sec
+      Start 65: test-serialization_default
+51/76 Test #61: test-reference_access_default .......   Passed    0.00 sec
+      Start 66: test-serialization_all
+52/76 Test #41: test-iterators2_default .............   Passed    0.03 sec
+      Start 67: test-testsuites_default
+53/76 Test #62: test-reference_access_all ...........   Passed    0.01 sec
+      Start 68: test-testsuites_all
+54/76 Test #65: test-serialization_default ..........   Passed    0.00 sec
+      Start 69: test-to_chars_default
+55/76 Test #66: test-serialization_all ..............   Passed    0.00 sec
+      Start 70: test-to_chars_all
+56/76 Test #42: test-iterators2_all .................   Passed    0.03 sec
+      Start 71: test-ubjson_default
+57/76 Test #69: test-to_chars_default ...............   Passed    0.00 sec
+      Start 72: test-ubjson_all
+58/76 Test #70: test-to_chars_all ...................   Passed    0.00 sec
+      Start 73: test-udt_default
+59/76 Test #73: test-udt_default ....................   Passed    0.00 sec
+      Start 74: test-udt_all
+60/76 Test #74: test-udt_all ........................   Passed    0.00 sec
+      Start 75: test-unicode_default
+61/76 Test #75: test-unicode_default ................   Passed    0.00 sec
+      Start 76: test-unicode_all
+62/76 Test #15: test-class_parser_default ...........   Passed    0.08 sec
+63/76 Test #16: test-class_parser_all ...............   Passed    0.08 sec
+64/76 Test #67: test-testsuites_default .............   Passed    0.03 sec
+65/76 Test #68: test-testsuites_all .................   Passed    0.03 sec
+66/76 Test #71: test-ubjson_default .................   Passed    0.42 sec
+67/76 Test #53: test-msgpack_default ................   Passed    0.88 sec
+68/76 Test  #7: test-cbor_default ...................   Passed    0.96 sec
+69/76 Test #64: test-regression_all .................   Passed    2.26 sec
+70/76 Test #63: test-regression_default .............   Passed    2.26 sec
+71/76 Test #35: test-inspection_default .............   Passed    2.41 sec
+72/76 Test #36: test-inspection_all .................   Passed    2.41 sec
+73/76 Test #72: test-ubjson_all .....................   Passed    4.65 sec
+74/76 Test  #8: test-cbor_all .......................   Passed   11.78 sec
+75/76 Test #54: test-msgpack_all ....................   Passed   12.13 sec
+76/76 Test #76: test-unicode_all ....................   Passed   87.17 sec

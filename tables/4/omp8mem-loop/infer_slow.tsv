@@ -1,0 +1,6 @@
+tool	cores	copies	factor	source	basis	threads	f_compile	src_compile	tab_compile	f_startup	src_startup	tab_startup	f_check	src_check	tab_check
+omp_num	8	1	1.208870	measured	rounds 16046.3 in 2 groups	8	1.112458	measured	one	1.108518	measured	one	1.174312	measured	one
+omp_num	8	4	1.127614	measured	rounds 12519.6 in 2 groups	8	1.019116	measured	measured	1.074521	measured	measured	1.239558	measured	measured
+omp_num	8	8	1.054010	measured	rounds 12432.4 in 2 groups	8	1.189006	measured	measured	1.114865	measured	measured	1.343263	measured	measured
+omp_num	8	16	1.171369	measured	rounds 12415.8 in 2 groups	8	1.200618	measured	measured	1.043620	measured	measured	1.191969	measured	measured
+omp_num	8	32	1.133879	measured	rounds 11158.6 in 2 groups	8	1.211944	measured	measured	1.110444	measured	measured	1.180319	measured	measured

@@ -1,0 +1,25 @@
+=== help_page2 (80 columns x 24 rows) ===
+ Accelerator box gain simulator
+ Help and glossary
+   take.
+ total and parts: the total is the time until all problems are done; prefill,
+   decode and tasks add up the time of every agent (agent-seconds), so the
+   three parts can add up to more than the total.
+ measured: the time really measured on the original system.
+ simulated 8-core / 15-core: recomputed from the stored records, with the
+   tasks taking their solo time on 8 or 15 cores times the slowdown of running
+   together. An estimate, not a measurement.
+ validation error: how far the simulated 8-core total time is from the
+   measured total time, (simulated - measured) / measured. The closer to 0, the
+   more the simulator can be trusted for this scenario.
+ overall speedup: the simulated 8-core total time divided by the simulated
+   15-core total time; with an external decode table it also includes that
+   device taking over decode.
+ speedup of the tasks only: the same ratio for the task part alone
+   (agent-seconds).
+ split: for the workloads omp8mem-loop and omp8comp-loop the speedup is split
+   into factors (15-thread layout, inference slowdown removed, cores 8 to 15;
+   without the inference slowdown table there is no second one) that multiply
+   to the speedup; shown only when available.
+ task cores: 8 = validation only, 15 = estimate only, both = both.
+ Up/Down/PgUp/PgDn scroll  ? help  q back

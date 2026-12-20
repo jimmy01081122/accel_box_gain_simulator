@@ -1,0 +1,67 @@
+closed loop (next request after the previous one and its tools), tasks solo8, table window all (mean), context split 'DMP', gap model event, client gap 0.000 s, request latency 0.0 ms
+new conversation break before the first user message (rule 3): start token omp 162; requests with user_break>0: 0
+  task multiplier: by the total number of tools running, one column per tool class; table cells are measured by the class itself, pooled over all tool classes (too few rounds, or too few groups, of that class at that number of copies), or interpolated between known copies (source column of overlap.tsv)
+  table cells of omp_axpy at 8 cores, 8 threads per copy (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_axpy at 8 cores: compile measured 5, pooled 4, interpolated 22, one copy 1; start-up measured 5, pooled 4, interpolated 22, one copy 1; check measured 2, pooled 7, interpolated 22, one copy 1
+  table cells of omp_axpy at 15 cores, 15 threads in total shared out over the copies, part(15, copies) (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_axpy at 15 cores: compile measured 7, pooled 2, interpolated 22, one copy 1; start-up measured 7, pooled 2, interpolated 22, one copy 1; check measured 7, pooled 2, interpolated 22, one copy 1
+  table cells of omp_inverse_offset at 8 cores, 8 threads per copy (copies 1..32): measured 8, pooled 1, interpolated 22, one copy 1
+  segment cells of omp_inverse_offset at 8 cores: compile measured 5, pooled 4, interpolated 22, one copy 1; start-up measured 5, pooled 4, interpolated 22, one copy 1; check measured 4, pooled 5, interpolated 22, one copy 1
+  table cells of omp_inverse_offset at 15 cores, 15 threads in total shared out over the copies, part(15, copies) (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_inverse_offset at 15 cores: compile measured 6, pooled 3, interpolated 22, one copy 1; start-up measured 6, pooled 3, interpolated 22, one copy 1; check measured 6, pooled 3, interpolated 22, one copy 1
+  table cells of omp_jacobi1d at 8 cores, 8 threads per copy (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_jacobi1d at 8 cores: compile measured 4, pooled 5, interpolated 22, one copy 1; start-up measured 4, pooled 5, interpolated 22, one copy 1; check measured 3, pooled 6, interpolated 22, one copy 1
+  table cells of omp_jacobi1d at 15 cores, 15 threads in total shared out over the copies, part(15, copies) (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_jacobi1d at 15 cores: compile measured 5, pooled 4, interpolated 22, one copy 1; start-up measured 5, pooled 4, interpolated 22, one copy 1; check measured 5, pooled 4, interpolated 22, one copy 1
+  table cells of omp_jacobi2d at 8 cores, 8 threads per copy (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_jacobi2d at 8 cores: compile measured 7, pooled 2, interpolated 22, one copy 1; start-up measured 6, pooled 3, interpolated 22, one copy 1; check measured 2, pooled 7, interpolated 22, one copy 1
+  table cells of omp_jacobi2d at 15 cores, 15 threads in total shared out over the copies, part(15, copies) (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_jacobi2d at 15 cores: compile measured 8, pooled 1, interpolated 22, one copy 1; start-up measured 8, pooled 1, interpolated 22, one copy 1; check measured 8, pooled 1, interpolated 22, one copy 1
+  table cells of omp_min_pairs at 8 cores, 8 threads per copy (copies 1..32): measured 8, pooled 1, interpolated 22, one copy 1
+  segment cells of omp_min_pairs at 8 cores: compile measured 5, pooled 4, interpolated 22, one copy 1; start-up measured 5, pooled 4, interpolated 22, one copy 1; check measured 3, pooled 6, interpolated 22, one copy 1
+  table cells of omp_min_pairs at 15 cores, 15 threads in total shared out over the copies, part(15, copies) (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_min_pairs at 15 cores: compile measured 8, pooled 1, interpolated 22, one copy 1; start-up measured 8, pooled 1, interpolated 22, one copy 1; check measured 6, pooled 3, interpolated 22, one copy 1
+  table cells of omp_negate_odds at 8 cores, 8 threads per copy (copies 1..32): measured 8, pooled 1, interpolated 22, one copy 1
+  segment cells of omp_negate_odds at 8 cores: compile measured 4, pooled 5, interpolated 22, one copy 1; start-up measured 4, pooled 5, interpolated 22, one copy 1; check measured 2, pooled 7, interpolated 22, one copy 1
+  table cells of omp_negate_odds at 15 cores, 15 threads in total shared out over the copies, part(15, copies) (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_negate_odds at 15 cores: compile measured 7, pooled 2, interpolated 22, one copy 1; start-up measured 7, pooled 2, interpolated 22, one copy 1; check measured 7, pooled 2, interpolated 22, one copy 1
+  table cells of omp_prefix at 8 cores, 8 threads per copy (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_prefix at 8 cores: compile measured 6, pooled 3, interpolated 22, one copy 1; start-up measured 6, pooled 3, interpolated 22, one copy 1; check measured 5, pooled 4, interpolated 22, one copy 1
+  table cells of omp_prefix at 15 cores, 15 threads in total shared out over the copies, part(15, copies) (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_prefix at 15 cores: compile measured 9, pooled 0, interpolated 22, one copy 1; start-up measured 9, pooled 0, interpolated 22, one copy 1; check measured 8, pooled 1, interpolated 22, one copy 1
+  table cells of omp_relu at 8 cores, 8 threads per copy (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_relu at 8 cores: compile measured 7, pooled 2, interpolated 22, one copy 1; start-up measured 7, pooled 2, interpolated 22, one copy 1; check measured 6, pooled 3, interpolated 22, one copy 1
+  table cells of omp_relu at 15 cores, 15 threads in total shared out over the copies, part(15, copies) (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_relu at 15 cores: compile measured 8, pooled 1, interpolated 22, one copy 1; start-up measured 8, pooled 1, interpolated 22, one copy 1; check measured 8, pooled 1, interpolated 22, one copy 1
+  time limits in the simulation (REC/meta.json omp.cap_s, omp.call_limit_s): the timed section stops when it has run its limit since it began (the rest of its timed work is dropped, the call goes on with what follows it); the call is killed when its run has lasted the limit (compile time not counted); requests and feedback are not changed, only the time
+  multiplier applied to: FOUR SEGMENTS (compile, start-up, timed section, check after the timed section; cut by run_start_s, timed_start_s, timed_end_s of the solo replay), each by its own measured multiplier of the number of tools running (columns mult_compile, mult_startup, mult, mult_check of the table; sources in src_*); the timed-section limit and the call limit apply, the compile limit is not applied; the inference slowdown, when on, is applied to the timed section only; --mult-scope call gives the whole-call rule for comparison; the 'multiplier cells used' share below counts the timed section only, the cells of the other three segments are listed in the 'segment cells of' lines
+  all problems done (last agent end - first start): original 1255.3 s, simulated 1233.8 s (-1.72%)
+  multiplier cells used (share of tool progress time): one copy (1, by definition) 9.1%, measured 76.8%, pooled over all tool classes 14.1%
+  calls at a time limit (timed section 90 s, whole call 150 s): simulated: timed section stopped 0, call killed 0 of 169 calls | original record: timed section stopped 0, call killed 0 of 169 calls
+  calls whose simulated compile segment took >= 60 s of wall time (the compile limit of the flow is not applied; the call goes on): 0 of 169 calls
+  agent 0 end: original 1255.3 s, simulated 1233.8 s (-1.72%)
+  agent 1 end: original 1212.4 s, simulated 1129.7 s (-6.82%)
+  agent 2 end: original 1216.1 s, simulated 1145.3 s (-5.82%)
+  agent 3 end: original 1206.3 s, simulated 1135.8 s (-5.84%)
+  prefill  agent-seconds: original    358.5, simulated    384.2 (+7.19%)
+  decode   agent-seconds: original   2236.3, simulated   2275.5 (+1.75%)
+  tasks    agent-seconds: original   2294.8, simulated   1984.8 (-13.51%)
+  decode agent-time share by number of concurrent decoders k: original k1=38.1% k2=25.6% k3=17.6% k4=18.7% | simulated k1=34.9% k2=25.7% k3=19.6% k4=19.8%
+  agents in prefill at the same time (sent -> first token), share of prefill-open time: original m1=75.2% m2=21.5% m3=1.9% m4=1.5% (m>=2: 24.8%) | simulated m1=62.6% m2=28.7% m3=6.8% m4=1.9% (m>=2: 37.4%)
+  per round decode seconds (closed loop): measured 2236.3 s, simulated 2275.5 s (+1.75%); per round % error median +1.8, p10 -31.7, p90 +61.1, mean abs 29.9%
+step layer (measured window 1255.3 s, 19026 ubatches; simulated 18150 ubatches):
+  pure decode                                ubatches measured  18311, simulated  17453 (-4.7%); seconds measured    782.1, simulated    768.3
+  mixed (decode + others' 1 prompt token)    ubatches measured    362, simulated    359 (-0.8%); seconds measured     29.9, simulated     29.6
+  reading (n>=2 per sequence)                ubatches measured    353, simulated    338 (-4.2%); seconds measured    218.2, simulated    213.1
+  pure decode ubatches by k (number of decoding sequences): k=1 measured 9709 (300 s) simulated 8511 (263 s); k=2 measured 3696 (179 s) simulated 3622 (175 s); k=3 measured 1860 (117 s) simulated 2163 (136 s); k=4 measured 3046 (186 s) simulated 3157 (193 s)
+  decode tokens in pure decode ubatches: measured 34865, simulated 34872; mean k: measured 1.904, simulated 1.998
+  calls (llama_decode)  measured 18692, simulated 17807; calls with decode and reading together: measured 295, simulated 288; reading only: measured 86, simulated 66
+shared queue (b): the simulator takes problems from the queue itself (first take of each agent as recorded)
+  all problems done: original 1255.3 s, simulated 1186.7 s (-5.47%); agent ends: 0:-8.97% 1:-2.12% 2:-6.70% 3:-5.59%
+  prefill  agent-seconds: original    358.5, simulated    362.5 (+1.13%)
+  decode   agent-seconds: original   2236.3, simulated   2352.1 (+5.18%)
+  tasks    agent-seconds: original   2294.8, simulated   1888.3 (-17.72%)
+  multiplier cells used (share of tool progress time): one copy (1, by definition) 10.8%, measured 73.3%, pooled over all tool classes 15.9%
+  calls at a time limit (timed section 90 s, whole call 150 s): simulated: timed section stopped 0, call killed 0 of 169 calls | original record: timed section stopped 0, call killed 0 of 169 calls
+  calls whose simulated compile segment took >= 60 s of wall time (the compile limit of the flow is not applied; the call goes on): 0 of 169 calls
+  agent-problem assignment same as measured: 29 of 82 problems (35.4%); takes without records: 0

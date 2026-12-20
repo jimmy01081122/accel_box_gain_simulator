@@ -1,0 +1,25 @@
+=== agents (80 columns x 24 rows) ===
+ Accelerator box gain simulator
+ Choose the number of agents (workload: omp8comp-loop)
+ C++/OpenMP numerical problems, only the compute-bound ones: lattice-Boltzmann
+ (lbm), closest_pi, pixel_hist, spmv, gemv.
+
+  1. 4 agents
+  2. 8 agents
+  3. 16 agents
+  4. 32 agents
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Up/Down move  Enter select  digit jump  ? help  q back

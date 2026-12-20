@@ -1,0 +1,13 @@
+verilator	gpp	cores	tool	mult	mean_s	n	threads_per_copy	threads_needed	threads_per_core
+1	0	8	verilator	1.0000	3.7642	3	1.62	1.62	0.203
+2	0	8	verilator	1.0346	3.8945	6	1.62	3.25	0.406
+3	0	8	verilator	1.0574	3.9801	9	1.62	4.87	0.609
+4	0	8	verilator	1.0776	4.0562	12	1.62	6.49	0.812
+1	0	15	verilator	1.0000	3.7258	3	1.62	1.62	0.108
+2	0	15	verilator	1.0374	3.8652	6	1.62	3.25	0.216
+3	0	15	verilator	1.1038	4.1125	9	1.62	4.87	0.325
+4	0	15	verilator	1.1099	4.1352	12	1.62	6.49	0.433
+1	0	16	verilator	1.0000	3.7375	3	1.62	1.62	0.101
+2	0	16	verilator	1.0276	3.8407	6	1.62	3.25	0.203
+3	0	16	verilator	1.0656	3.9828	9	1.62	4.87	0.304
+4	0	16	verilator	1.0904	4.0753	12	1.62	6.49	0.406

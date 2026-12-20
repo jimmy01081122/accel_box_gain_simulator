@@ -1,0 +1,429 @@
+{
+ "run_id": "formal_a32",
+ "task": "T-207",
+ "t_zero": "start of measurement (warm-up over, barrier released), CLOCK_MONOTONIC",
+ "t0_monotonic_ns": 5304036613505616,
+ "t_end_monotonic_ns": 5305679573209119,
+ "measure_s": 1200.0,
+ "finish_problem": true,
+ "hard_limit_s": 3600.0,
+ "max_tasks": 0,
+ "t_line_monotonic_ns": 5305236613505616,
+ "t_hard_monotonic_ns": 5307636613505616,
+ "agent_end_s": {
+  "0": 1415.197,
+  "1": 1244.727,
+  "2": 1393.673,
+  "3": 1226.889,
+  "4": 1301.474,
+  "5": 1407.865,
+  "6": 1452.61,
+  "7": 1570.247,
+  "8": 1355.439,
+  "9": 1383.035,
+  "10": 1545.235,
+  "11": 1381.536,
+  "12": 1601.355,
+  "13": 1306.601,
+  "14": 1215.248,
+  "15": 1294.586,
+  "16": 1278.445,
+  "17": 1385.313,
+  "18": 1259.206,
+  "19": 1510.852,
+  "20": 1352.809,
+  "21": 1311.733,
+  "22": 1271.686,
+  "23": 1374.133,
+  "24": 1382.708,
+  "25": 1642.96,
+  "26": 1602.1,
+  "27": 1221.338,
+  "28": 1248.908,
+  "29": 1438.796,
+  "30": 1267.877,
+  "31": 1336.164
+ },
+ "completed_after_line": {
+  "0": [
+   "omp_closest_pi_s~2"
+  ],
+  "1": [
+   "omp_highest_degree_m~2"
+  ],
+  "2": [
+   "omp_prefix_m~2"
+  ],
+  "3": [
+   "omp_closest_pi_m~2"
+  ],
+  "4": [
+   "omp_edge_count_m~2"
+  ],
+  "5": [
+   "omp_spmv_m~2"
+  ],
+  "6": [
+   "omp_rev_prefix_s"
+  ],
+  "7": [
+   "omp_lbm_m~2"
+  ],
+  "8": [
+   "omp_rev_prefix_m"
+  ],
+  "9": [
+   "omp_jacobi1d_m~2"
+  ],
+  "10": [
+   "omp_rev_prefix_m~2"
+  ],
+  "11": [
+   "omp_sum_prefix_h~2"
+  ],
+  "12": [
+   "omp_rev_prefix_h~2"
+  ],
+  "13": [
+   "omp_relu_h~2"
+  ],
+  "14": [
+   "omp_jacobi2d_h~2"
+  ],
+  "15": [
+   "omp_first_letter_m~2"
+  ],
+  "16": [
+   "omp_sparse_axpy_s~2"
+  ],
+  "17": [
+   "omp_rev_prefix_h"
+  ],
+  "18": [
+   "omp_sparse_axpy_h~2"
+  ],
+  "19": [
+   "omp_lbm_s"
+  ],
+  "20": [
+   "omp_sum_prefix_s~2"
+  ],
+  "21": [
+   "omp_highest_degree_s~2"
+  ],
+  "22": [
+   "omp_prefix_h~2"
+  ],
+  "23": [
+   "omp_jacobi1d_h~2"
+  ],
+  "24": [
+   "omp_last_struct_s~2"
+  ],
+  "25": [
+   "omp_rev_prefix_s~2"
+  ],
+  "26": [
+   "omp_lbm_h~2"
+  ],
+  "27": [
+   "omp_last_struct_m~2"
+  ],
+  "28": [
+   "omp_jacobi1d_s~2"
+  ],
+  "29": [
+   "omp_lbm_m"
+  ],
+  "30": [
+   "omp_sparse_axpy_m~2"
+  ],
+  "31": [
+   "omp_gemv_h~2"
+  ]
+ },
+ "problems_completed": {
+  "0": 4,
+  "1": 5,
+  "2": 4,
+  "3": 2,
+  "4": 4,
+  "5": 5,
+  "6": 2,
+  "7": 2,
+  "8": 2,
+  "9": 4,
+  "10": 4,
+  "11": 4,
+  "12": 4,
+  "13": 6,
+  "14": 4,
+  "15": 3,
+  "16": 6,
+  "17": 1,
+  "18": 3,
+  "19": 3,
+  "20": 6,
+  "21": 4,
+  "22": 4,
+  "23": 4,
+  "24": 5,
+  "25": 5,
+  "26": 4,
+  "27": 3,
+  "28": 3,
+  "29": 1,
+  "30": 4,
+  "31": 3
+ },
+ "cut_detail": {},
+ "warmup_s": 120.0,
+ "warmup_actual_s": 609.162,
+ "shared_queue": true,
+ "warmup_queue_ran_out": false,
+ "warmup_list": "/home/USER/workspace/round9/t207/flow/variants207_s4.json",
+ "warmup_problems_completed": {
+  "0": [
+   "omp_jacobi1d_w"
+  ],
+  "1": [
+   "omp_highest_degree_w",
+   "omp_sum_w~3"
+  ],
+  "2": [
+   "omp_closest_pi_w"
+  ],
+  "3": [
+   "omp_axpy_w"
+  ],
+  "4": [
+   "omp_pixel_hist_w"
+  ],
+  "5": [
+   "omp_gemv_w",
+   "omp_negate_odds_w~3"
+  ],
+  "6": [
+   "omp_sum_w",
+   "omp_relu_w~2"
+  ],
+  "7": [
+   "omp_negate_odds_w"
+  ],
+  "8": [
+   "omp_min_pairs_w"
+  ],
+  "9": [
+   "omp_inverse_offset_w"
+  ],
+  "10": [],
+  "11": [
+   "omp_first_letter_w"
+  ],
+  "12": [
+   "omp_edge_count_w"
+  ],
+  "13": [],
+  "14": [],
+  "15": [
+   "omp_groupby_w"
+  ],
+  "16": [
+   "omp_last_struct_w"
+  ],
+  "17": [
+   "omp_sum_prefix_w"
+  ],
+  "18": [
+   "omp_relu_w",
+   "omp_edge_count_w~2"
+  ],
+  "19": [
+   "omp_spmv_w"
+  ],
+  "20": [],
+  "21": [
+   "omp_sparse_axpy_w"
+  ],
+  "22": [
+   "omp_jacobi1d_w~2"
+  ],
+  "23": [
+   "omp_highest_degree_w~2",
+   "omp_inverse_offset_w~3"
+  ],
+  "24": [
+   "omp_closest_pi_w~2",
+   "omp_axpy_w~3"
+  ],
+  "25": [
+   "omp_axpy_w~2"
+  ],
+  "26": [
+   "omp_pixel_hist_w~2"
+  ],
+  "27": [
+   "omp_gemv_w~2"
+  ],
+  "28": [
+   "omp_sum_w~2",
+   "omp_sum_prefix_w~2"
+  ],
+  "29": [
+   "omp_negate_odds_w~2"
+  ],
+  "30": [
+   "omp_min_pairs_w~2"
+  ],
+  "31": [
+   "omp_inverse_offset_w~2",
+   "omp_first_letter_w~2"
+  ]
+ },
+ "warmup_agents_without_a_completed_problem": {
+  "14": {
+   "problem": "omp_rev_prefix_w",
+   "requests_sent": 2,
+   "last_step": "idle"
+  },
+  "20": {
+   "problem": "omp_lbm_w",
+   "requests_sent": 2,
+   "last_step": "idle"
+  },
+  "13": {
+   "problem": "omp_jacobi2d_w",
+   "requests_sent": 2,
+   "last_step": "idle"
+  },
+  "10": {
+   "problem": "omp_prefix_w",
+   "requests_sent": 2,
+   "last_step": "omp"
+  }
+ },
+ "warmup_rule": {
+  "each_agent_at_least": 1,
+  "min_s": 120.0,
+  "max_s": 600.0,
+  "order": "shared queue, warm-up list (w sizes) in its order, repeats get ~n"
+ },
+ "agents": 32,
+ "endpoint": "http://127.0.0.1:18193",
+ "model": "qwen3.8-flash-next",
+ "max_attempts": 4,
+ "extra_rounds": 1,
+ "max_tokens": 2048,
+ "temperature": 0,
+ "thinking": "off",
+ "omp": {
+  "threads": 8,
+  "cap_s": 90.0,
+  "call_limit_s": 150.0,
+  "compile_limit_s": 60.0,
+  "as_mib": 3072,
+  "s_target_s": 4.0,
+  "cpu_limit_s": 1600,
+  "pareval": "/home/USER/workspace/round9/t204/ParEval",
+  "gpp_version": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "variants_file": "/home/USER/workspace/round9/t207/flow/variants207_s4.json",
+  "variants_meta": {
+   "task": "T-207",
+   "order_seed": 20261218,
+   "warm_seed": 20261219,
+   "passes": 3,
+   "warm_passes": 4,
+   "n_variants": 66,
+   "n_warm": 22,
+   "shorts": [
+    "axpy",
+    "closest_pi",
+    "edge_count",
+    "first_letter",
+    "gemv",
+    "groupby",
+    "highest_degree",
+    "inverse_offset",
+    "jacobi1d",
+    "jacobi2d",
+    "last_struct",
+    "lbm",
+    "min_pairs",
+    "negate_odds",
+    "pixel_hist",
+    "prefix",
+    "relu",
+    "rev_prefix",
+    "sparse_axpy",
+    "spmv",
+    "sum",
+    "sum_prefix"
+   ],
+   "left_out_not_qualified": [],
+   "dropped_failed_sizes": [],
+   "rounds_source": "calib:calib.json",
+   "s_target_s": 4.0,
+   "t_min_s": null,
+   "t_max_s": null,
+   "threads": 8,
+   "own_dir": "/home/USER/workspace/round9/t207/flow/src/T-207/own",
+   "sizes": "h/s/m = 0.5x/0.7x/1x of the m size (2-D: side x0.7/x0.84/x1), w = 0.6x (2-D: side x0.77), warm-up only; groupby pairs 2^24/2^25/2^26 (w 3*2^23), lbm side 1792/2048/2304 (w 1920)"
+  },
+  "measure_queue_len": 198,
+  "measure_queue_classes": {
+   "num": 180,
+   "hash": 9,
+   "lbm": 9
+  },
+  "queue_source": "variants.order",
+  "order_ids": null,
+  "own_dir": "/home/USER/workspace/round9/t207/flow/src/T-207/own",
+  "system_prompt": "(prompt text left out of the public export)"
+ },
+ "cores": "8-15",
+ "cut_problem": {},
+ "exhausted_agents": [],
+ "agent_errors": {},
+ "harness_errors": {},
+ "python": "3.12.3",
+ "loop_cpu": {
+  "program_start": {
+   "t_monotonic_ns": 5303427451187247,
+   "self_user_s": 0.108536,
+   "self_sys_s": 0.012262,
+   "children_user_s": 0.188602,
+   "children_sys_s": 0.035312
+  },
+  "warmup_end_measure_start": {
+   "t_monotonic_ns": 5304036613526946,
+   "self_user_s": 9.083662,
+   "self_sys_s": 4.192587,
+   "children_user_s": 4135.128341,
+   "children_sys_s": 23.290573
+  },
+  "measure_end": {
+   "t_monotonic_ns": 5305679573430263,
+   "self_user_s": 29.843963,
+   "self_sys_s": 11.580707,
+   "children_user_s": 13557.162293,
+   "children_sys_s": 124.598889
+  }
+ },
+ "samples": {
+  "file": "samples.tsv",
+  "period_s": 1.0,
+  "busy_inf_cores": "0-7",
+  "busy_work_cores": "8-15"
+ },
+ "mode": "formal",
+ "ratio": 0.9,
+ "offload_min_batch": 33,
+ "offload_min_batch_source": "explicit",
+ "program_commit": "b9ed0ae0d6",
+ "variants": "/home/USER/workspace/round9/t207/flow/variants207_s4.json",
+ "s_target": 4.0,
+ "order_ids": "",
+ "llama": "6f9dfadb66 + R9_STEPREC_END patch (code/6f9dfadb66-stepend); R9_STEPREC=steprec.txt R9_STEPREC_END=1",
+ "server_flags": "-ngl 99 --n-cpu-moe 48 --jinja -c 131072 --load-mode none -np 32 -ub 512 -t 7 --moe-cache-mib 8384 -kvu --moe-cache-cpu-share 0.9 --no-cache-idle-slots -lzm on --metrics; taskset 0-7",
+ "solo_15_from_replay": true
+}

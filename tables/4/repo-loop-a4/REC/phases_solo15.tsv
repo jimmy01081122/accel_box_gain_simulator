@@ -1,0 +1,211 @@
+agent	round	seq	idx	kind	repo	jobs	solo_s	cpu_s	ctest_log
+0	0	0	0	serial	fmt	15	0.064	0.036	
+0	0	0	1	serial	fmt	15	0.063	0.036	
+0	0	0	2	serial	fmt	15	2.064	2.036	
+0	0	0	3	rebuild	fmt	15	20.449	76.566	
+0	0	0	4	ctest	fmt	15	0.192	0.087	ctest_logs15/fmt-493-r1.log
+1	0	0	0	serial	json	15	0.050	0.025	
+1	0	0	1	serial	json	15	0.065	0.034	
+1	0	0	2	serial	json	15	1.354	1.326	
+1	0	0	3	rebuild	json	15	6.992	6.962	
+1	0	0	4	ctest	json	15	0.085	0.056	ctest_logs15/json-18-r1.log
+1	0	0	5	serial	json	15	0.760		
+2	0	0	0	serial	json	15	0.115	0.057	
+2	0	0	1	serial	json	15	0.123	0.095	
+2	0	0	2	serial	json	15	0.820	0.792	
+2	0	0	3	rebuild	json	15	2.966	2.936	
+1	0	1	0	serial	json	15	0.139		
+1	0	1	1	serial	json	15	0.053	0.025	
+1	0	1	2	serial	json	15	0.836	0.521	
+0	1	0	0	serial	fmt	15	0.067	0.035	
+0	1	0	1	serial	fmt	15	0.064	0.034	
+0	1	0	2	rebuild	fmt	15	16.181	28.587	
+0	1	0	3	ctest	fmt	15	0.177	0.095	ctest_logs15/fmt-493-r2.log
+2	1	0	0	serial	json	15	0.118	0.058	
+2	1	0	1	serial	json	15	0.116	0.085	
+2	1	0	2	rebuild	json	15	4.139	37.852	
+0	2	0	0	serial	fmt	15	0.061	0.037	
+0	2	0	1	serial	fmt	15	0.060	0.035	
+0	2	0	2	rebuild	fmt	15	16.158	28.433	
+0	2	0	3	ctest	fmt	15	0.167	0.088	ctest_logs15/fmt-493-r3.log
+3	0	0	0	serial	json	15	0.116	0.060	
+3	0	0	1	serial	json	15	0.112	0.087	
+3	0	0	2	serial	json	15	0.787	0.758	
+3	0	0	3	rebuild	json	15	8.018	49.653	
+3	0	0	4	ctest	json	15	23.252	26.613	ctest_logs15/json-545-r1.log
+3	0	0	5	serial	json	15	0.204		
+2	2	0	0	serial	json	15	0.112	0.063	
+2	2	0	1	serial	json	15	0.089	0.063	
+2	2	0	2	rebuild	json	15	0.825	0.801	
+3	0	1	0	serial	json	15	0.126		
+3	0	1	1	serial	json	15	0.051	0.025	
+3	0	1	2	serial	json	15	0.798	0.550	
+0	3	0	0	serial	fmt	15	0.056	0.032	
+0	3	0	1	serial	fmt	15	0.055	0.029	
+0	3	0	2	rebuild	fmt	15	0.522	1.165	
+0	3	0	3	serial	fmt	15	0.086		
+3	1	0	0	serial	json	15	0.055	0.028	
+3	1	0	1	serial	json	15	0.081	0.056	
+3	1	0	2	serial	json	15	0.764	0.735	
+3	1	0	3	rebuild	json	15	9.123	66.800	
+3	1	0	4	ctest	json	15	102.655	107.328	ctest_logs15/json-708-r1.log
+3	1	0	5	serial	json	15	0.060		
+0	3	1	0	serial	json	15	0.129		
+0	3	1	1	serial	json	15	0.056	0.028	
+0	3	1	2	serial	json	15	0.956	0.714	
+2	3	0	0	serial	json	15	0.109	0.059	
+2	3	0	1	serial	json	15	0.088	0.061	
+2	3	0	2	rebuild	json	15	4.973	38.377	
+2	3	0	3	serial	json	15	0.179		
+0	4	0	0	serial	json	15	0.062	0.034	
+0	4	0	1	serial	json	15	0.090	0.060	
+0	4	0	2	serial	json	15	0.896	0.866	
+0	4	0	3	rebuild	json	15	7.921	46.899	
+2	3	1	0	serial	json	15	0.124		
+2	3	1	1	serial	json	15	0.058	0.028	
+2	3	1	2	serial	json	15	0.845	0.578	
+0	5	0	0	serial	json	15	0.055	0.029	
+0	5	0	1	serial	json	15	0.067	0.040	
+0	5	0	2	rebuild	json	15	5.071	43.921	
+2	7	0	0	serial	json	15	0.050		
+2	7	1	0	serial	fmt	15	0.114		
+2	7	1	1	serial	fmt	15	0.050	0.026	
+2	7	1	2	serial	fmt	15	0.092	0.046	
+0	6	0	0	serial	json	15	0.052	0.027	
+0	6	0	1	serial	json	15	0.078	0.056	
+0	6	0	2	rebuild	json	15	4.967	43.576	
+1	1	0	0	serial	json	15	0.057	0.030	
+1	1	0	1	serial	json	15	0.082	0.055	
+1	1	0	2	serial	json	15	0.806	0.776	
+1	1	0	3	rebuild	json	15	7.259	34.219	
+3	1	1	0	serial	json	15	0.123		
+3	1	1	1	serial	json	15	0.053	0.026	
+3	1	1	2	serial	json	15	0.871	0.582	
+0	7	0	0	serial	json	15	0.055	0.027	
+0	7	0	1	serial	json	15	0.064	0.040	
+0	7	0	2	rebuild	json	15	4.926	43.538	
+0	7	0	3	serial	json	15	0.203		
+0	7	1	0	serial	fmt	15	0.136		
+0	7	1	1	serial	fmt	15	0.058	0.030	
+0	7	1	2	serial	fmt	15	0.095	0.049	
+1	2	0	0	serial	json	15	0.054	0.026	
+1	2	0	1	serial	json	15	0.081	0.053	
+1	2	0	2	rebuild	json	15	5.093	32.852	
+3	2	0	0	serial	json	15	0.056	0.030	
+3	2	0	1	serial	json	15	0.136	0.110	
+3	2	0	2	serial	json	15	0.092	0.062	
+3	2	0	3	serial	json	15	0.855	0.828	
+3	2	0	4	rebuild	json	15	8.485	79.886	
+3	2	0	5	ctest	json	15	85.611	126.031	ctest_logs15/json-969-r1.log
+3	2	0	6	serial	json	15	0.072		
+1	3	0	0	serial	json	15	0.053	0.027	
+1	3	0	1	serial	json	15	0.071	0.044	
+1	3	0	2	rebuild	json	15	5.064	32.572	
+1	4	0	0	serial	json	15	0.053	0.029	
+1	4	0	1	serial	json	15	0.061	0.039	
+1	4	0	2	rebuild	json	15	5.099	32.595	
+1	4	0	3	serial	json	15	0.204		
+2	8	0	0	serial	fmt	15	0.066	0.034	
+2	8	0	1	serial	fmt	15	0.059	0.035	
+2	8	0	2	serial	fmt	15	1.517	1.493	
+2	8	0	3	rebuild	fmt	15	37.223	119.270	
+1	4	1	0	serial	json	15	0.126		
+1	4	1	1	serial	json	15	0.051	0.023	
+1	4	1	2	serial	json	15	0.850	0.583	
+3	2	1	0	serial	json	15	0.130		
+3	2	1	1	serial	json	15	0.056	0.029	
+3	2	1	2	serial	json	15	0.868	0.592	
+1	5	0	0	serial	json	15	0.057	0.032	
+1	5	0	1	serial	json	15	0.154	0.125	
+1	5	0	2	serial	json	15	0.090	0.062	
+1	5	0	3	serial	json	15	0.934	0.905	
+1	5	0	4	rebuild	json	15	7.960	49.678	
+1	6	0	0	serial	json	15	0.049	0.026	
+1	6	0	1	serial	json	15	0.131	0.104	
+1	6	0	2	serial	json	15	0.060	0.038	
+1	6	0	3	rebuild	json	15	6.320	76.267	
+1	6	0	4	ctest	json	15	85.229	125.251	ctest_logs15/json-986-r2.log
+0	8	0	0	serial	fmt	15	0.060	0.032	
+0	8	0	1	serial	fmt	15	0.063	0.036	
+0	8	0	2	serial	fmt	15	1.650	1.625	
+0	8	0	3	rebuild	fmt	15	38.037	124.338	
+3	3	0	0	serial	json	15	0.064	0.036	
+3	3	0	1	serial	json	15	0.145	0.118	
+3	3	0	2	serial	json	15	0.103	0.075	
+3	3	0	3	serial	json	15	0.870	0.838	
+3	3	0	4	rebuild	json	15	9.975	94.516	
+3	3	0	5	ctest	json	15	92.029	141.348	ctest_logs15/json-1138-r1.log
+3	3	0	6	serial	json	15	0.058		
+2	9	0	0	serial	fmt	15	0.065	0.036	
+2	9	0	1	serial	fmt	15	0.060	0.031	
+2	9	0	2	rebuild	fmt	15	0.864	1.164	
+1	7	0	0	serial	json	15	0.055	0.029	
+1	7	0	1	serial	json	15	0.134	0.101	
+1	7	0	2	serial	json	15	0.074	0.048	
+1	7	0	3	rebuild	json	15	5.439	45.431	
+1	8	0	0	serial	json	15	0.051	0.027	
+1	8	0	1	serial	json	15	0.129	0.098	
+1	8	0	2	serial	json	15	0.061	0.036	
+1	8	0	3	rebuild	json	15	6.323	76.273	
+1	8	0	4	ctest	json	15	85.789	126.506	ctest_logs15/json-986-r4.log
+1	8	0	5	serial	json	15	0.062		
+3	3	1	0	serial	fmt	15	0.131		
+3	3	1	1	serial	fmt	15	0.055	0.028	
+3	3	1	2	serial	fmt	15	0.094	0.049	
+0	9	0	0	serial	fmt	15	0.061	0.036	
+0	9	0	1	serial	fmt	15	0.067	0.036	
+0	9	0	2	rebuild	fmt	15	0.880	1.196	
+3	4	0	0	serial	fmt	15	0.054	0.030	
+3	4	0	1	serial	fmt	15	0.054	0.029	
+3	4	0	2	serial	fmt	15	1.145	1.116	
+3	4	0	3	rebuild	fmt	15	38.131	132.995	
+2	10	0	0	serial	fmt	15	0.062	0.035	
+2	10	0	1	serial	fmt	15	0.058	0.029	
+2	10	0	2	rebuild	fmt	15	0.879	1.176	
+2	11	0	0	serial	fmt	15	0.057	0.032	
+2	11	0	1	serial	fmt	15	0.058	0.029	
+2	11	0	2	rebuild	fmt	15	0.869	1.170	
+2	11	0	3	serial	fmt	15	0.086		
+2	11	1	0	serial	json	15	0.129		
+2	11	1	1	serial	json	15	0.058	0.030	
+2	11	1	2	serial	json	15	0.805	0.568	
+1	8	1	0	serial	json	15	0.129		
+1	8	1	1	serial	json	15	0.059	0.030	
+1	8	1	2	serial	json	15	0.876	0.616	
+3	5	0	0	serial	fmt	15	0.060	0.032	
+3	5	0	1	serial	fmt	15	0.068	0.039	
+3	5	0	2	rebuild	fmt	15	3.583	4.808	
+2	13	0	0	serial	json	15	0.059	0.030	
+2	13	0	1	serial	json	15	0.143	0.114	
+2	13	0	2	serial	json	15	0.097	0.071	
+2	13	0	3	serial	json	15	0.877	0.847	
+2	13	0	4	rebuild	json	15	10.276	99.219	
+2	13	0	5	ctest	json	15	94.008	155.896	ctest_logs15/json-1221-r2.log
+0	10	0	0	serial	fmt	15	0.062	0.032	
+0	10	0	1	serial	fmt	15	0.059	0.034	
+0	10	0	2	rebuild	fmt	15	6.586	6.904	
+0	10	0	3	ctest	fmt	15	0.179	0.093	ctest_logs15/fmt-974-r3.log
+3	6	0	0	serial	fmt	15	0.062	0.034	
+3	6	0	1	serial	fmt	15	0.065	0.037	
+3	6	0	2	rebuild	fmt	15	1.347	1.709	
+3	7	0	0	serial	fmt	15	0.057	0.032	
+3	7	0	1	serial	fmt	15	0.068	0.037	
+3	7	0	2	rebuild	fmt	15	1.073	1.423	
+3	7	0	3	serial	fmt	15	0.088		
+2	14	0	0	serial	json	15	0.051	0.026	
+2	14	0	1	serial	json	15	0.147	0.117	
+2	14	0	2	serial	json	15	0.109	0.084	
+2	14	0	3	rebuild	json	15	8.169	97.017	
+2	14	0	4	ctest	json	15	93.244	154.520	ctest_logs15/json-1221-r3.log
+1	12	0	0	serial	json	15	0.052		
+0	11	0	0	serial	fmt	15	0.054	0.028	
+0	11	0	1	serial	fmt	15	0.071	0.041	
+0	11	0	2	rebuild	fmt	15	6.561	6.871	
+0	11	0	3	ctest	fmt	15	0.185	0.083	ctest_logs15/fmt-974-r4.log
+0	11	0	4	serial	fmt	15	0.074		
+2	15	0	0	serial	json	15	0.063	0.035	
+2	15	0	1	serial	json	15	0.146	0.117	
+2	15	0	2	serial	json	15	0.095	0.073	
+2	15	0	3	rebuild	json	15	8.381	97.090	
+2	15	0	4	ctest	json	15	93.446	154.999	ctest_logs15/json-1221-r4.log
+2	15	0	5	serial	json	15	0.060		

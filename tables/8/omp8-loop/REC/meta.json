@@ -1,0 +1,219 @@
+{
+ "run_id": "formal_a8",
+ "task": "T-207",
+ "t_zero": "start of measurement (warm-up over, barrier released), CLOCK_MONOTONIC",
+ "t0_monotonic_ns": 5300037867576625,
+ "t_end_monotonic_ns": 5301382573654659,
+ "measure_s": 1200.0,
+ "finish_problem": true,
+ "hard_limit_s": 3600.0,
+ "max_tasks": 0,
+ "t_line_monotonic_ns": 5301237867576625,
+ "t_hard_monotonic_ns": 5303637867576625,
+ "agent_end_s": {
+  "0": 1260.293,
+  "1": 1240.19,
+  "2": 1273.675,
+  "3": 1263.582,
+  "4": 1344.706,
+  "5": 1205.083,
+  "6": 1251.61,
+  "7": 1235.915
+ },
+ "completed_after_line": {
+  "0": [
+   "omp_edge_count_s~2"
+  ],
+  "1": [
+   "omp_sum_h~2"
+  ],
+  "2": [
+   "omp_spmv_h~2"
+  ],
+  "3": [
+   "omp_lbm_s"
+  ],
+  "4": [
+   "omp_lbm_m~2"
+  ],
+  "5": [
+   "omp_prefix_s~2"
+  ],
+  "6": [
+   "omp_sum_m~2"
+  ],
+  "7": [
+   "omp_gemv_m~2"
+  ]
+ },
+ "problems_completed": {
+  "0": 13,
+  "1": 12,
+  "2": 12,
+  "3": 6,
+  "4": 7,
+  "5": 11,
+  "6": 8,
+  "7": 10
+ },
+ "cut_detail": {},
+ "warmup_s": 120.0,
+ "warmup_actual_s": 226.644,
+ "shared_queue": true,
+ "warmup_queue_ran_out": false,
+ "warmup_list": "/home/USER/workspace/round9/t207/flow/variants207.json",
+ "warmup_problems_completed": {
+  "0": [
+   "omp_jacobi1d_w"
+  ],
+  "1": [
+   "omp_highest_degree_w"
+  ],
+  "2": [
+   "omp_closest_pi_w"
+  ],
+  "3": [
+   "omp_axpy_w"
+  ],
+  "4": [
+   "omp_pixel_hist_w",
+   "omp_min_pairs_w"
+  ],
+  "5": [
+   "omp_gemv_w"
+  ],
+  "6": [
+   "omp_sum_w",
+   "omp_first_letter_w"
+  ],
+  "7": [
+   "omp_negate_odds_w",
+   "omp_inverse_offset_w"
+  ]
+ },
+ "warmup_agents_without_a_completed_problem": {},
+ "warmup_rule": {
+  "each_agent_at_least": 1,
+  "min_s": 120.0,
+  "max_s": 600.0,
+  "order": "shared queue, warm-up list (w sizes) in its order, repeats get ~n"
+ },
+ "agents": 8,
+ "endpoint": "http://127.0.0.1:18193",
+ "model": "qwen3.8-flash-next",
+ "max_attempts": 4,
+ "extra_rounds": 1,
+ "max_tokens": 2048,
+ "temperature": 0,
+ "thinking": "off",
+ "omp": {
+  "threads": 8,
+  "cap_s": 90.0,
+  "call_limit_s": 150.0,
+  "compile_limit_s": 60.0,
+  "as_mib": 3072,
+  "s_target_s": 5.0,
+  "cpu_limit_s": 1600,
+  "pareval": "/home/USER/workspace/round9/t204/ParEval",
+  "gpp_version": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "variants_file": "/home/USER/workspace/round9/t207/flow/variants207.json",
+  "variants_meta": {
+   "task": "T-207",
+   "order_seed": 20261218,
+   "warm_seed": 20261219,
+   "passes": 3,
+   "warm_passes": 4,
+   "n_variants": 66,
+   "n_warm": 22,
+   "shorts": [
+    "axpy",
+    "closest_pi",
+    "edge_count",
+    "first_letter",
+    "gemv",
+    "groupby",
+    "highest_degree",
+    "inverse_offset",
+    "jacobi1d",
+    "jacobi2d",
+    "last_struct",
+    "lbm",
+    "min_pairs",
+    "negate_odds",
+    "pixel_hist",
+    "prefix",
+    "relu",
+    "rev_prefix",
+    "sparse_axpy",
+    "spmv",
+    "sum",
+    "sum_prefix"
+   ],
+   "left_out_not_qualified": [],
+   "dropped_failed_sizes": [],
+   "rounds_source": "calib:calib.json",
+   "s_target_s": 5.0,
+   "t_min_s": 2.0,
+   "t_max_s": 4.0,
+   "threads": 8,
+   "own_dir": "/home/USER/workspace/round9/t207/flow/src/T-207/own",
+   "sizes": "h/s/m = 0.5x/0.7x/1x of the m size (2-D: side x0.7/x0.84/x1), w = 0.6x (2-D: side x0.77), warm-up only; groupby pairs 2^24/2^25/2^26 (w 3*2^23), lbm side 1792/2048/2304 (w 1920)"
+  },
+  "measure_queue_len": 198,
+  "measure_queue_classes": {
+   "num": 180,
+   "hash": 9,
+   "lbm": 9
+  },
+  "queue_source": "variants.order",
+  "order_ids": null,
+  "own_dir": "/home/USER/workspace/round9/t207/flow/src/T-207/own",
+  "system_prompt": "(prompt text left out of the public export)"
+ },
+ "cores": "8-15",
+ "cut_problem": {},
+ "exhausted_agents": [],
+ "agent_errors": {},
+ "harness_errors": {},
+ "python": "3.12.3",
+ "loop_cpu": {
+  "program_start": {
+   "t_monotonic_ns": 5299811223628555,
+   "self_user_s": 0.081283,
+   "self_sys_s": 0.012137,
+   "children_user_s": 0.132398,
+   "children_sys_s": 0.017415
+  },
+  "warmup_end_measure_start": {
+   "t_monotonic_ns": 5300037867602705,
+   "self_user_s": 2.403963,
+   "self_sys_s": 0.799049,
+   "children_user_s": 1548.342391,
+   "children_sys_s": 6.075528
+  },
+  "measure_end": {
+   "t_monotonic_ns": 5301382573826317,
+   "self_user_s": 15.809942,
+   "self_sys_s": 5.246383,
+   "children_user_s": 9620.510123,
+   "children_sys_s": 85.729059
+  }
+ },
+ "samples": {
+  "file": "samples.tsv",
+  "period_s": 1.0,
+  "busy_inf_cores": "0-7",
+  "busy_work_cores": "8-15"
+ },
+ "mode": "formal",
+ "ratio": 0.75,
+ "offload_min_batch": 32,
+ "offload_min_batch_source": "default",
+ "program_commit": "b9ed0ae0d6",
+ "variants": "/home/USER/workspace/round9/t207/flow/variants207.json",
+ "s_target": 5.0,
+ "order_ids": "",
+ "llama": "6f9dfadb66 + R9_STEPREC_END patch (code/6f9dfadb66-stepend); R9_STEPREC=steprec.txt R9_STEPREC_END=1",
+ "server_flags": "-ngl 99 --n-cpu-moe 48 --jinja -c 131072 --load-mode none -np 32 -ub 512 -t 7 --moe-cache-mib 8384 -kvu --moe-cache-cpu-share 0.75 --no-cache-idle-slots -lzm on --metrics; taskset 0-7",
+ "solo_15_from_replay": true
+}

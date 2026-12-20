@@ -1,0 +1,21 @@
+what-if: decode taken over by an external device, CPU only does the rest (4/verilog-loop; whole-run tables, context split 'DMP', gap model event)
+  decode: 原系統的 decode 表（沒有外部值；只看任務換成 CPU 全速的單獨影響）
+  readings, between-step gaps and new-request handling: as measured in the original system; no number is made up
+  [measured] 原系統實測
+      all problems done: 1380.3 s; agent ends: 0:1353.1 1:1380.3 2:1248.4 3:1292.3
+      agent-seconds: prefill 525.6 (10.0%), decode 3943.3 (74.8%), tasks 802.2 (15.2%)
+  [A] 原系統自己代回（decode 原表；任務＝實測時長）
+      all problems done: 1377.6 s; agent ends: 0:1348.9 1:1377.6 2:1244.4 3:1288.0
+      agent-seconds: prefill 511.0 (9.7%), decode 3945.7 (75.0%), tasks 802.2 (15.3%)
+  [B] 原系統自己代回（decode 原表；任務＝8 核單獨時長 × 8 核倍率；驗證用的設定）
+      all problems done: 1373.9 s; agent ends: 0:1334.4 1:1373.9 2:1234.1 3:1289.9
+      agent-seconds: prefill 490.0 (9.4%), decode 4002.8 (76.5%), tasks 739.6 (14.1%)
+  [E15] 推估（decode：原系統的 decode 表（沒有外部值；只看任務換成 CPU 全速的單獨影響）；任務＝15 核單獨時長 × 15 核倍率）
+      all problems done: 1375.7 s; agent ends: 0:1341.7 1:1375.7 2:1240.4 3:1289.4
+      agent-seconds: prefill 495.1 (9.4%), decode 3998.9 (76.2%), tasks 753.1 (14.4%)
+  [E16] 並列：推估（decode：原系統的 decode 表（沒有外部值；只看任務換成 CPU 全速的單獨影響）；任務＝16 核單獨時長 × 16 核倍率）
+      all problems done: 1373.2 s; agent ends: 0:1336.6 1:1373.2 2:1231.0 3:1287.4
+      agent-seconds: prefill 483.7 (9.3%), decode 4001.5 (76.5%), tasks 743.1 (14.2%)
+  speedup (all problems done, longer / estimate E15): measured 1.003, A 1.001, B 0.999
+  speedup (all problems done, longer / estimate E16): measured 1.005, A 1.003, B 1.000
+  (no external decode values: the estimate differs from B only in the task model; the speedup is the effect of tasks on 15 / 16 cores without inference alone)

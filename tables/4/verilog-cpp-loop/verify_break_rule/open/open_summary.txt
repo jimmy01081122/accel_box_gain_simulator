@@ -1,0 +1,13 @@
+open loop (arrivals at the recorded t_sent + request latency 0.0 ms), table window all (mean), context split 'DMP', gap model event: 135 requests, 14803 ubatches, 14496 calls
+new conversation break before the first user message (rule 3): start token cpp 54, verilog 35; requests with user_break>0: 1
+per-round comparison, 135 rounds:
+  decode (t_done-t_first)    measured   4264.3 s, simulated   4198.2 s (-1.55%); per round % error: median -1.0, p10 -7.2, p90 +10.7; mean abs 5.7%
+  prefill (t_first-t_sent)   measured    261.5 s, simulated    273.8 s (+4.69%); per round % error: median -4.3, p10 -10.9, p90 +6.3; mean abs 15.5%
+  whole round (t_done-t_sent) measured   4525.8 s, simulated   4472.0 s (-1.19%); per round % error: median -1.4, p10 -7.2, p90 +9.9; mean abs 5.7%
+step layer (measured window 1222.2 s, 14448 ubatches; simulated 14803 ubatches):
+  pure decode                                ubatches measured  13844, simulated  14196 (+2.5%); seconds measured    967.2, simulated    972.6
+  mixed (decode + others' 1 prompt token)    ubatches measured    333, simulated    338 (+1.5%); seconds measured     28.6, simulated     28.6
+  reading (n>=2 per sequence)                ubatches measured    271, simulated    269 (-0.7%); seconds measured    174.0, simulated    172.1
+  pure decode ubatches by k (number of decoding sequences): k=1 measured 464 (13 s) simulated 473 (13 s); k=2 measured 466 (21 s) simulated 907 (42 s); k=3 measured 3444 (209 s) simulated 3929 (239 s); k=4 measured 9470 (724 s) simulated 8887 (679 s)
+  decode tokens in pure decode ubatches: measured 49608, simulated 49622; mean k: measured 3.583, simulated 3.495
+  calls (llama_decode)  measured 14144, simulated 14496; calls with decode and reading together: measured 289, simulated 292; reading only: measured 11, simulated 8

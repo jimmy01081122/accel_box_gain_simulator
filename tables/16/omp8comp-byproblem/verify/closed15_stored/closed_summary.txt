@@ -1,0 +1,68 @@
+closed loop (next request after the previous one and its tools), tasks solo15, table window all (mean), context split 'DMP', gap model event, client gap 0.000 s, request latency 0.0 ms
+new conversation break before the first user message (rule 3): start token omp 162; requests with user_break>0: 0
+  task multiplier: by the total number of tools running, one column per tool class; table cells are measured by the class itself, pooled over all tool classes (too few rounds, or too few groups, of that class at that number of copies), or interpolated between known copies (source column of overlap.tsv)
+  table cells of omp_closest_pi at 8 cores, 8 threads per copy (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_closest_pi at 8 cores: compile measured 6, pooled 3, interpolated 22, one copy 1; start-up measured 6, pooled 3, interpolated 22, one copy 1; check measured 5, pooled 4, interpolated 22, one copy 1
+  table cells of omp_closest_pi at 15 cores, 15 threads in total shared out over the copies, part(15, copies) (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_closest_pi at 15 cores: compile measured 9, pooled 0, interpolated 22, one copy 1; start-up measured 9, pooled 0, interpolated 22, one copy 1; check measured 9, pooled 0, interpolated 22, one copy 1
+  table cells of omp_gemv at 8 cores, 8 threads per copy (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_gemv at 8 cores: compile measured 7, pooled 2, interpolated 22, one copy 1; start-up measured 7, pooled 2, interpolated 22, one copy 1; check measured 4, pooled 5, interpolated 22, one copy 1
+  table cells of omp_gemv at 15 cores, 15 threads in total shared out over the copies, part(15, copies) (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_gemv at 15 cores: compile measured 9, pooled 0, interpolated 22, one copy 1; start-up measured 9, pooled 0, interpolated 22, one copy 1; check measured 9, pooled 0, interpolated 22, one copy 1
+  table cells of omp_lbm at 8 cores, 8 threads per copy (copies 1..32): measured 8, pooled 1, interpolated 22, one copy 1
+  segment cells of omp_lbm at 8 cores: compile measured 7, pooled 2, interpolated 22, one copy 1; start-up measured 7, pooled 2, interpolated 22, one copy 1; check measured 6, pooled 3, interpolated 22, one copy 1
+  table cells of omp_lbm at 15 cores, 15 threads in total shared out over the copies, part(15, copies) (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_lbm at 15 cores: compile measured 8, pooled 1, interpolated 22, one copy 1; start-up measured 8, pooled 1, interpolated 22, one copy 1; check measured 8, pooled 1, interpolated 22, one copy 1
+  table cells of omp_pixel_hist at 8 cores, 8 threads per copy (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_pixel_hist at 8 cores: compile measured 8, pooled 1, interpolated 22, one copy 1; start-up measured 8, pooled 1, interpolated 22, one copy 1; check measured 8, pooled 1, interpolated 22, one copy 1
+  table cells of omp_pixel_hist at 15 cores, 15 threads in total shared out over the copies, part(15, copies) (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_pixel_hist at 15 cores: compile measured 9, pooled 0, interpolated 22, one copy 1; start-up measured 9, pooled 0, interpolated 22, one copy 1; check measured 9, pooled 0, interpolated 22, one copy 1
+  table cells of omp_spmv at 8 cores, 8 threads per copy (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_spmv at 8 cores: compile measured 7, pooled 2, interpolated 22, one copy 1; start-up measured 7, pooled 2, interpolated 22, one copy 1; check measured 3, pooled 6, interpolated 22, one copy 1
+  table cells of omp_spmv at 15 cores, 15 threads in total shared out over the copies, part(15, copies) (copies 1..32): measured 9, pooled 0, interpolated 22, one copy 1
+  segment cells of omp_spmv at 15 cores: compile measured 9, pooled 0, interpolated 22, one copy 1; start-up measured 9, pooled 0, interpolated 22, one copy 1; check measured 9, pooled 0, interpolated 22, one copy 1
+  solo times (15 cores): from a separate 15-core solo replay (tools_solo15.tsv; 15 threads per copy), not the 8-core values; no 16-core row
+  time limits in the simulation (REC/meta.json omp.cap_s, omp.call_limit_s): the timed section stops when it has run its limit since it began (the rest of its timed work is dropped, the call goes on with what follows it); the call is killed when its run has lasted the limit (compile time not counted); requests and feedback are not changed, only the time
+  multiplier applied to: FOUR SEGMENTS (compile, start-up, timed section, check after the timed section; cut by run_start_s, timed_start_s, timed_end_s of the solo replay), each by its own measured multiplier of the number of tools running (columns mult_compile, mult_startup, mult, mult_check of the table; sources in src_*); the timed-section limit and the call limit apply, the compile limit is not applied; the inference slowdown, when on, is applied to the timed section only; --mult-scope call gives the whole-call rule for comparison; the 'multiplier cells used' share below counts the timed section only, the cells of the other three segments are listed in the 'segment cells of' lines
+  all problems done (last agent end - first start): original 1629.2 s, simulated 1600.8 s (-1.74%)
+  multiplier cells used (share of tool progress time): one copy (1, by definition) 39.5%, measured 59.5%, interpolated 1.0%
+  calls at a time limit (timed section 90 s, whole call 150 s): simulated: timed section stopped 2, call killed 0 of 140 calls | original record: timed section stopped 16, call killed 0 of 140 calls
+  calls whose simulated compile segment took >= 60 s of wall time (the compile limit of the flow is not applied; the call goes on): 0 of 140 calls
+  agent 0 end: original 1389.3 s, simulated 1309.6 s (-5.74%)
+  agent 1 end: original 1629.2 s, simulated 1600.8 s (-1.74%)
+  agent 2 end: original 1248.6 s, simulated 906.9 s (-27.37%)
+  agent 3 end: original 1453.5 s, simulated 1249.6 s (-14.03%)
+  agent 4 end: original 1434.6 s, simulated 1364.2 s (-4.90%)
+  agent 5 end: original 1548.4 s, simulated 1426.7 s (-7.87%)
+  agent 6 end: original 1219.0 s, simulated 1306.3 s (+7.16%)
+  agent 7 end: original 1513.0 s, simulated 1445.3 s (-4.47%)
+  agent 8 end: original 1228.3 s, simulated 1029.6 s (-16.18%)
+  agent 9 end: original 1269.2 s, simulated 1244.1 s (-1.98%)
+  agent 10 end: original 1457.0 s, simulated 1489.3 s (+2.22%)
+  agent 11 end: original 1440.9 s, simulated 1491.3 s (+3.50%)
+  agent 12 end: original 1429.9 s, simulated 1198.9 s (-16.15%)
+  agent 13 end: original 1553.8 s, simulated 1471.3 s (-5.31%)
+  agent 14 end: original 1248.0 s, simulated 1241.4 s (-0.53%)
+  agent 15 end: original 1464.2 s, simulated 1310.9 s (-10.47%)
+  prefill  agent-seconds: original    648.6, simulated    687.4 (+5.99%)
+  decode   agent-seconds: original  16936.2, simulated  19528.1 (+15.30%)
+  tasks    agent-seconds: original   4941.3, simulated    870.7 (-82.38%)
+  decode agent-time share by number of concurrent decoders k: original k1=4.6% k2=0.3% k3=2.3% k4=3.6% k5=1.6% k6=2.6% k7=4.1% k8=6.9% k9=8.1% k10=10.7% k11=9.3% k12=10.1% k13=10.5% k14=7.5% k15=7.9% k16=9.7% | simulated k1=7.4% k2=0.1% k3=1.1% k4=1.6% k5=1.3% k6=4.0% k7=3.1% k8=0.4% k9=1.2% k10=4.2% k11=1.3% k12=4.6% k13=7.7% k14=12.3% k15=25.7% k16=23.6%
+  agents in prefill at the same time (sent -> first token), share of prefill-open time: original m1=75.8% m2=11.6% m3=2.1% m4=0.5% m5=0.0% m6=0.0% m7=0.0% m8=0.0% m9=0.0% m10=1.9% m11=0.0% m12=0.0% m13=0.0% m14=0.0% m15=0.0% m16=8.1% (m>=2: 24.2%) | simulated m1=74.6% m2=9.8% m3=3.8% m4=1.1% m5=0.0% m6=0.0% m7=0.0% m8=0.9% m9=0.0% m10=0.0% m11=0.0% m12=0.0% m13=0.0% m14=0.0% m15=4.3% m16=5.5% (m>=2: 25.4%)
+  per round decode seconds (closed loop): measured 16936.2 s, simulated 19528.1 s (+15.30%); per round % error median +21.3, p10 -11.8, p90 +54.8, mean abs 27.0%
+step layer (measured window 1629.2 s, 11284 ubatches; simulated 10696 ubatches):
+  pure decode                                ubatches measured  10653, simulated  10085 (-5.3%); seconds measured   1334.9, simulated   1301.6
+  mixed (decode + others' 1 prompt token)    ubatches measured    372, simulated    359 (-3.5%); seconds measured     66.4, simulated     73.8
+  reading (n>=2 per sequence)                ubatches measured    259, simulated    252 (-2.7%); seconds measured    154.4, simulated    154.5
+  pure decode ubatches by k (number of decoding sequences): k=1 measured 2385 (72 s) simulated 3457 (104 s); k=2 measured 115 (5 s) simulated 45 (2 s); k=3 measured 609 (35 s) simulated 293 (17 s); k=4 measured 736 (54 s) simulated 341 (25 s); k=5 measured 223 (20 s) simulated 209 (19 s); k=6 measured 286 (30 s) simulated 552 (59 s); k=7 measured 443 (57 s) simulated 374 (48 s); k=8 measured 634 (85 s) simulated 31 (4 s); k=9 measured 738 (109 s) simulated 82 (12 s); k=10 measured 888 (142 s) simulated 354 (57 s); k=11 measured 644 (110 s) simulated 93 (16 s); k=12 measured 718 (133 s) simulated 276 (51 s); k=13 measured 723 (142 s) simulated 519 (102 s); k=14 measured 422 (95 s) simulated 595 (133 s); k=15 measured 395 (96 s) simulated 1215 (296 s); k=16 measured 694 (150 s) simulated 1649 (357 s)
+  decode tokens in pure decode ubatches: measured 81948, simulated 81312; mean k: measured 7.692, simulated 8.063
+  calls (llama_decode)  measured 10951, simulated 10374; calls with decode and reading together: measured 293, simulated 281; reading only: measured 5, simulated 8
+shared queue (b): the simulator takes problems from the queue itself (first take of each agent as recorded)
+  all problems done: original 1629.2 s, simulated 1567.6 s (-3.78%); agent ends: 0:-10.02% 1:-16.95% 2:+7.46% 3:-18.99% 4:+0.57% 5:-8.88% 6:+0.35% 7:-10.54% 8:-8.96% 9:+16.16% 10:+7.59% 11:+3.19% 12:+3.23% 13:-21.37% 14:-12.49% 15:-9.43%
+  prefill  agent-seconds: original    648.6, simulated    694.5 (+7.08%)
+  decode   agent-seconds: original  16936.2, simulated  19707.4 (+16.36%)
+  tasks    agent-seconds: original   4941.3, simulated    914.2 (-81.50%)
+  multiplier cells used (share of tool progress time): one copy (1, by definition) 42.1%, measured 39.1%, interpolated 18.8%
+  calls at a time limit (timed section 90 s, whole call 150 s): simulated: timed section stopped 2, call killed 0 of 140 calls | original record: timed section stopped 16, call killed 0 of 140 calls
+  calls whose simulated compile segment took >= 60 s of wall time (the compile limit of the flow is not applied; the call goes on): 0 of 140 calls
+  agent-problem assignment same as measured: 24 of 66 problems (36.4%); takes without records: 0

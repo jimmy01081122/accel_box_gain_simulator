@@ -1,0 +1,25 @@
+=== result_end (80 columns x 24 rows) ===
+ 加速器效益模擬器
+ 結果：omp8comp-loop，4 個 agent
+   拿掉推論拖慢：整體 0.999x，只看任務 1.037x
+   核數 8 → 15：整體 1.053x，只看任務 1.835x
+
+ 輸出檔（路徑相對於執行資料夾）
+   執行資料夾：./YYYYMMDD_HHMMSS_omp8comp-loop_4
+   摘要:
+     closed_solo8/closed_summary.txt
+     whatif/whatif_summary.txt
+   時間軸:
+     closed_solo8/  timeline.tsv  timeline_queue.tsv
+     whatif/  timeline_B.tsv  timeline_Bq.tsv  timeline_Bp.tsv
+       timeline_E15.tsv  timeline_E15s.tsv
+   時間軸圖（SVG）:
+     原系統: chart_original.svg
+     模擬 8 核: chart_sim8.svg
+     模擬 15 核: chart_sim15.svg
+
+ 這次執行花了 N.N 秒
+
+ 已記入最近的執行
+
+ 上下/PgUp/PgDn 捲動  m 主選單  ? 說明  q 返回

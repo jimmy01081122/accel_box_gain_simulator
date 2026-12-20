@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this simulator or its data, please cite it as below, and cite the sources listed in docs/SOURCES.md for the workloads you use."
+title: "accel_box_gain_simulator: a step-level simulator of an LLM agent loop for estimating the gain of moving decode to an external accelerator"
+type: software
+authors:
+  - name: "ccm, NTU SDLAB"
+repository-code: "https://github.com/jimmy01081122/accel_box_gain_simulator"
+license:
+  - MIT
+  - CC-BY-4.0
+date-released: 2026-12-20

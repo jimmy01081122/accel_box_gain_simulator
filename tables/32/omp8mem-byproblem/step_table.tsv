@@ -1,0 +1,337 @@
+class	key	n_steps	mean_ms
+D	k=1	576	33.347
+D	k=2	288	51.518
+D	k=3	252	73.464
+D	k=4	252	88.840
+D	k=5	667	105.584
+D	k=6	247	131.912
+D	k=7	214	141.326
+D	k=8	239	154.578
+D	k=9	309	164.931
+D	k=10	347	182.041
+D	k=11	245	202.554
+D	k=12	275	206.226
+D	k=13	202	229.584
+D	k=14	215	239.498
+D	k=15	253	248.721
+D	k=16	114	268.606
+D	k=17	149	285.497
+D	k=18	153	298.530
+D	k=19	88	309.226
+D	k=20	48	332.149
+D	k=21	92	339.141
+D	k=22	36	350.752
+D	k=23	73	363.001
+D	k=24	36	362.429
+D	k=25	29	407.477
+D	k=26	30	424.695
+D	k=27	29	396.683
+D	k=28	1	290.965
+D	k=30	1	298.678
+D	k=32	70	240.561
+M	nseq=1,out=0	79	58.887
+M	nseq=2,out=0	30	72.712
+M	nseq=2,out=1	7	92.311
+M	nseq=3,out=0	6	79.513
+M	nseq=3,out=1	2	(fallback D+30.1)
+M	nseq=3,out=2	4	(fallback D+30.1)
+M	nseq=4,out=0	3	(fallback D+30.1)
+M	nseq=4,out=2	3	(fallback D+30.1)
+M	nseq=4,out=3	6	113.174
+M	nseq=5,out=4	20	143.394
+M	nseq=6,out=0	1	(fallback D+30.1)
+M	nseq=6,out=4	1	(fallback D+30.1)
+M	nseq=6,out=5	25	158.089
+M	nseq=7,out=6	14	173.114
+M	nseq=8,out=0	2	(fallback D+30.1)
+M	nseq=8,out=6	4	(fallback D+30.1)
+M	nseq=8,out=7	9	183.135
+M	nseq=9,out=7	1	(fallback D+30.1)
+M	nseq=9,out=8	23	204.961
+M	nseq=10,out=0	1	(fallback D+30.1)
+M	nseq=10,out=7	1	(fallback D+30.1)
+M	nseq=10,out=8	3	(fallback D+30.1)
+M	nseq=10,out=9	24	216.978
+M	nseq=11,out=9	5	237.910
+M	nseq=11,out=10	25	229.452
+M	nseq=12,out=9	2	(fallback D+30.1)
+M	nseq=12,out=10	7	246.578
+M	nseq=12,out=11	31	254.367
+M	nseq=13,out=10	1	(fallback D+30.1)
+M	nseq=13,out=11	4	(fallback D+30.1)
+M	nseq=13,out=12	18	263.829
+M	nseq=14,out=12	3	(fallback D+30.1)
+M	nseq=14,out=13	21	261.780
+M	nseq=15,out=11	1	(fallback D+30.1)
+M	nseq=15,out=12	2	(fallback D+30.1)
+M	nseq=15,out=13	7	285.101
+M	nseq=15,out=14	17	280.648
+M	nseq=16,out=13	3	(fallback D+30.1)
+M	nseq=16,out=14	3	(fallback D+30.1)
+M	nseq=16,out=15	18	311.748
+M	nseq=17,out=13	1	(fallback D+30.1)
+M	nseq=17,out=15	4	(fallback D+30.1)
+M	nseq=17,out=16	15	310.218
+M	nseq=18,out=14	1	(fallback D+30.1)
+M	nseq=18,out=17	31	331.689
+M	nseq=19,out=17	6	344.288
+M	nseq=19,out=18	14	344.498
+M	nseq=20,out=18	2	(fallback D+30.1)
+M	nseq=20,out=19	7	353.975
+M	nseq=21,out=19	5	353.596
+M	nseq=21,out=20	9	359.989
+M	nseq=22,out=20	1	(fallback D+30.1)
+M	nseq=22,out=21	7	375.494
+M	nseq=23,out=21	3	(fallback D+30.1)
+M	nseq=23,out=22	7	393.011
+M	nseq=24,out=21	1	(fallback D+30.1)
+M	nseq=24,out=22	2	(fallback D+30.1)
+M	nseq=24,out=23	4	(fallback D+30.1)
+M	nseq=25,out=22	2	(fallback D+30.1)
+M	nseq=25,out=23	1	(fallback D+30.1)
+M	nseq=25,out=24	11	441.868
+M	nseq=26,out=24	1	(fallback D+30.1)
+M	nseq=26,out=25	6	449.900
+M	nseq=27,out=25	2	(fallback D+30.1)
+M	nseq=27,out=26	3	(fallback D+30.1)
+M	nseq=32,out=11	1	(fallback D+30.1)
+M	nseq=32,out=22	1	(fallback D+30.1)
+P	N[2,3) meanN=2.0	27	64.408
+P	N[3,4) meanN=3.0	159	83.204
+P	N[4,5) meanN=4.0	7	103.530
+P	N[6,8) meanN=6.0	37	118.570
+P	N[8,12) meanN=8.9	7	139.335
+P	N[24,33) meanN=30.0	1	211.557
+P	N[40,48) meanN=40.0	1	530.725
+P	N[48,56) meanN=52.5	2	764.368
+P	N[56,64) meanN=60.7	108	941.675
+P	N[64,96) meanN=80.9	41	1014.396
+P	N[96,128) meanN=114.6	5	1017.225
+P	N[128,192) meanN=160.2	23	1390.369
+P	N[192,256) meanN=223.1	12	1553.491
+P	N[256,384) meanN=283.6	5	1778.973
+P	N[384,513) meanN=497.0	8	1685.454
+Dctx	k=1 ctx<500	0	(not split: n lo=0 hi=576)
+Dctx	k=1 ctx>=500	576	(not split: n lo=0 hi=576)
+Dctx	k=2 ctx<500	0	(not split: n lo=0 hi=288)
+Dctx	k=2 ctx>=500	288	(not split: n lo=0 hi=288)
+Dctx	k=3 ctx<500	0	(not split: n lo=0 hi=252)
+Dctx	k=3 ctx>=500	252	(not split: n lo=0 hi=252)
+Dctx	k=4 ctx<500	0	(not split: n lo=0 hi=252)
+Dctx	k=4 ctx>=500	252	(not split: n lo=0 hi=252)
+Dctx	k=5 ctx<500	0	(not split: n lo=0 hi=667)
+Dctx	k=5 ctx>=500	667	(not split: n lo=0 hi=667)
+Dctx	k=6 ctx<500	0	(not split: n lo=0 hi=247)
+Dctx	k=6 ctx>=500	247	(not split: n lo=0 hi=247)
+Dctx	k=7 ctx<500	0	(not split: n lo=0 hi=214)
+Dctx	k=7 ctx>=500	214	(not split: n lo=0 hi=214)
+Dctx	k=8 ctx<500	0	(not split: n lo=0 hi=239)
+Dctx	k=8 ctx>=500	239	(not split: n lo=0 hi=239)
+Dctx	k=9 ctx<500	0	(not split: n lo=0 hi=309)
+Dctx	k=9 ctx>=500	309	(not split: n lo=0 hi=309)
+Dctx	k=10 ctx<500	0	(not split: n lo=0 hi=347)
+Dctx	k=10 ctx>=500	347	(not split: n lo=0 hi=347)
+Dctx	k=11 ctx<500	0	(not split: n lo=0 hi=245)
+Dctx	k=11 ctx>=500	245	(not split: n lo=0 hi=245)
+Dctx	k=12 ctx<500	14	156.304
+Dctx	k=12 ctx>=500	261	208.904
+Dctx	k=13 ctx<500	0	(not split: n lo=0 hi=202)
+Dctx	k=13 ctx>=500	202	(not split: n lo=0 hi=202)
+Dctx	k=14 ctx<500	0	(not split: n lo=0 hi=215)
+Dctx	k=14 ctx>=500	215	(not split: n lo=0 hi=215)
+Dctx	k=15 ctx<500	2	(not split: n lo=2 hi=251)
+Dctx	k=15 ctx>=500	251	(not split: n lo=2 hi=251)
+Dctx	k=16 ctx<500	0	(not split: n lo=0 hi=114)
+Dctx	k=16 ctx>=500	114	(not split: n lo=0 hi=114)
+Dctx	k=17 ctx<500	1	(not split: n lo=1 hi=148)
+Dctx	k=17 ctx>=500	148	(not split: n lo=1 hi=148)
+Dctx	k=18 ctx<500	1	(not split: n lo=1 hi=152)
+Dctx	k=18 ctx>=500	152	(not split: n lo=1 hi=152)
+Dctx	k=19 ctx<500	0	(not split: n lo=0 hi=88)
+Dctx	k=19 ctx>=500	88	(not split: n lo=0 hi=88)
+Dctx	k=20 ctx<500	2	(not split: n lo=2 hi=46)
+Dctx	k=20 ctx>=500	46	(not split: n lo=2 hi=46)
+Dctx	k=21 ctx<500	2	(not split: n lo=2 hi=90)
+Dctx	k=21 ctx>=500	90	(not split: n lo=2 hi=90)
+Dctx	k=22 ctx<500	0	(not split: n lo=0 hi=36)
+Dctx	k=22 ctx>=500	36	(not split: n lo=0 hi=36)
+Dctx	k=23 ctx<500	2	(not split: n lo=2 hi=71)
+Dctx	k=23 ctx>=500	71	(not split: n lo=2 hi=71)
+Dctx	k=24 ctx<500	13	311.281
+Dctx	k=24 ctx>=500	23	391.339
+Dctx	k=25 ctx<500	3	(not split: n lo=3 hi=26)
+Dctx	k=25 ctx>=500	26	(not split: n lo=3 hi=26)
+Dctx	k=26 ctx<500	1	(not split: n lo=1 hi=29)
+Dctx	k=26 ctx>=500	29	(not split: n lo=1 hi=29)
+Dctx	k=27 ctx<500	3	(not split: n lo=3 hi=26)
+Dctx	k=27 ctx>=500	26	(not split: n lo=3 hi=26)
+Dctx	k=28 ctx<500	1	(not split: n lo=1 hi=0)
+Dctx	k=28 ctx>=500	0	(not split: n lo=1 hi=0)
+Dctx	k=30 ctx<500	1	(not split: n lo=1 hi=0)
+Dctx	k=30 ctx>=500	0	(not split: n lo=1 hi=0)
+Dctx	k=32 ctx<500	70	(not split: n lo=70 hi=0)
+Dctx	k=32 ctx>=500	0	(not split: n lo=70 hi=0)
+Mctx	nseq=1,out=0 ctx<500	53	59.114
+Mctx	nseq=1,out=0 ctx>=500	26	58.424
+Mctx	nseq=2,out=0 ctx<500	16	76.894
+Mctx	nseq=2,out=0 ctx>=500	14	67.933
+Mctx	nseq=2,out=1 ctx<500	0	(not split: n lo=0 hi=7)
+Mctx	nseq=2,out=1 ctx>=500	7	(not split: n lo=0 hi=7)
+Mctx	nseq=3,out=0 ctx<500	3	(not split: n lo=3 hi=3)
+Mctx	nseq=3,out=0 ctx>=500	3	(not split: n lo=3 hi=3)
+Mctx	nseq=3,out=1 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=2)
+Mctx	nseq=3,out=1 ctx>=500	2	(cell below 5 samples: fallback, not split; n lo=0 hi=2)
+Mctx	nseq=3,out=2 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=4)
+Mctx	nseq=3,out=2 ctx>=500	4	(cell below 5 samples: fallback, not split; n lo=0 hi=4)
+Mctx	nseq=4,out=0 ctx<500	3	(cell below 5 samples: fallback, not split; n lo=3 hi=0)
+Mctx	nseq=4,out=0 ctx>=500	0	(cell below 5 samples: fallback, not split; n lo=3 hi=0)
+Mctx	nseq=4,out=2 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=3)
+Mctx	nseq=4,out=2 ctx>=500	3	(cell below 5 samples: fallback, not split; n lo=0 hi=3)
+Mctx	nseq=4,out=3 ctx<500	0	(not split: n lo=0 hi=6)
+Mctx	nseq=4,out=3 ctx>=500	6	(not split: n lo=0 hi=6)
+Mctx	nseq=5,out=4 ctx<500	0	(not split: n lo=0 hi=20)
+Mctx	nseq=5,out=4 ctx>=500	20	(not split: n lo=0 hi=20)
+Mctx	nseq=6,out=0 ctx<500	1	(cell below 5 samples: fallback, not split; n lo=1 hi=0)
+Mctx	nseq=6,out=0 ctx>=500	0	(cell below 5 samples: fallback, not split; n lo=1 hi=0)
+Mctx	nseq=6,out=4 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=6,out=4 ctx>=500	1	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=6,out=5 ctx<500	0	(not split: n lo=0 hi=25)
+Mctx	nseq=6,out=5 ctx>=500	25	(not split: n lo=0 hi=25)
+Mctx	nseq=7,out=6 ctx<500	0	(not split: n lo=0 hi=14)
+Mctx	nseq=7,out=6 ctx>=500	14	(not split: n lo=0 hi=14)
+Mctx	nseq=8,out=0 ctx<500	2	(cell below 5 samples: fallback, not split; n lo=2 hi=0)
+Mctx	nseq=8,out=0 ctx>=500	0	(cell below 5 samples: fallback, not split; n lo=2 hi=0)
+Mctx	nseq=8,out=6 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=4)
+Mctx	nseq=8,out=6 ctx>=500	4	(cell below 5 samples: fallback, not split; n lo=0 hi=4)
+Mctx	nseq=8,out=7 ctx<500	0	(not split: n lo=0 hi=9)
+Mctx	nseq=8,out=7 ctx>=500	9	(not split: n lo=0 hi=9)
+Mctx	nseq=9,out=7 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=9,out=7 ctx>=500	1	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=9,out=8 ctx<500	0	(not split: n lo=0 hi=23)
+Mctx	nseq=9,out=8 ctx>=500	23	(not split: n lo=0 hi=23)
+Mctx	nseq=10,out=0 ctx<500	1	(cell below 5 samples: fallback, not split; n lo=1 hi=0)
+Mctx	nseq=10,out=0 ctx>=500	0	(cell below 5 samples: fallback, not split; n lo=1 hi=0)
+Mctx	nseq=10,out=7 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=10,out=7 ctx>=500	1	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=10,out=8 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=3)
+Mctx	nseq=10,out=8 ctx>=500	3	(cell below 5 samples: fallback, not split; n lo=0 hi=3)
+Mctx	nseq=10,out=9 ctx<500	0	(not split: n lo=0 hi=24)
+Mctx	nseq=10,out=9 ctx>=500	24	(not split: n lo=0 hi=24)
+Mctx	nseq=11,out=9 ctx<500	0	(not split: n lo=0 hi=5)
+Mctx	nseq=11,out=9 ctx>=500	5	(not split: n lo=0 hi=5)
+Mctx	nseq=11,out=10 ctx<500	0	(not split: n lo=0 hi=25)
+Mctx	nseq=11,out=10 ctx>=500	25	(not split: n lo=0 hi=25)
+Mctx	nseq=12,out=9 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=2)
+Mctx	nseq=12,out=9 ctx>=500	2	(cell below 5 samples: fallback, not split; n lo=0 hi=2)
+Mctx	nseq=12,out=10 ctx<500	0	(not split: n lo=0 hi=7)
+Mctx	nseq=12,out=10 ctx>=500	7	(not split: n lo=0 hi=7)
+Mctx	nseq=12,out=11 ctx<500	0	(not split: n lo=0 hi=31)
+Mctx	nseq=12,out=11 ctx>=500	31	(not split: n lo=0 hi=31)
+Mctx	nseq=13,out=10 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=13,out=10 ctx>=500	1	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=13,out=11 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=4)
+Mctx	nseq=13,out=11 ctx>=500	4	(cell below 5 samples: fallback, not split; n lo=0 hi=4)
+Mctx	nseq=13,out=12 ctx<500	0	(not split: n lo=0 hi=18)
+Mctx	nseq=13,out=12 ctx>=500	18	(not split: n lo=0 hi=18)
+Mctx	nseq=14,out=12 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=3)
+Mctx	nseq=14,out=12 ctx>=500	3	(cell below 5 samples: fallback, not split; n lo=0 hi=3)
+Mctx	nseq=14,out=13 ctx<500	0	(not split: n lo=0 hi=21)
+Mctx	nseq=14,out=13 ctx>=500	21	(not split: n lo=0 hi=21)
+Mctx	nseq=15,out=11 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=15,out=11 ctx>=500	1	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=15,out=12 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=2)
+Mctx	nseq=15,out=12 ctx>=500	2	(cell below 5 samples: fallback, not split; n lo=0 hi=2)
+Mctx	nseq=15,out=13 ctx<500	0	(not split: n lo=0 hi=7)
+Mctx	nseq=15,out=13 ctx>=500	7	(not split: n lo=0 hi=7)
+Mctx	nseq=15,out=14 ctx<500	0	(not split: n lo=0 hi=17)
+Mctx	nseq=15,out=14 ctx>=500	17	(not split: n lo=0 hi=17)
+Mctx	nseq=16,out=13 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=3)
+Mctx	nseq=16,out=13 ctx>=500	3	(cell below 5 samples: fallback, not split; n lo=0 hi=3)
+Mctx	nseq=16,out=14 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=3)
+Mctx	nseq=16,out=14 ctx>=500	3	(cell below 5 samples: fallback, not split; n lo=0 hi=3)
+Mctx	nseq=16,out=15 ctx<500	0	(not split: n lo=0 hi=18)
+Mctx	nseq=16,out=15 ctx>=500	18	(not split: n lo=0 hi=18)
+Mctx	nseq=17,out=13 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=17,out=13 ctx>=500	1	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=17,out=15 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=4)
+Mctx	nseq=17,out=15 ctx>=500	4	(cell below 5 samples: fallback, not split; n lo=0 hi=4)
+Mctx	nseq=17,out=16 ctx<500	0	(not split: n lo=0 hi=15)
+Mctx	nseq=17,out=16 ctx>=500	15	(not split: n lo=0 hi=15)
+Mctx	nseq=18,out=14 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=18,out=14 ctx>=500	1	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=18,out=17 ctx<500	0	(not split: n lo=0 hi=31)
+Mctx	nseq=18,out=17 ctx>=500	31	(not split: n lo=0 hi=31)
+Mctx	nseq=19,out=17 ctx<500	0	(not split: n lo=0 hi=6)
+Mctx	nseq=19,out=17 ctx>=500	6	(not split: n lo=0 hi=6)
+Mctx	nseq=19,out=18 ctx<500	0	(not split: n lo=0 hi=14)
+Mctx	nseq=19,out=18 ctx>=500	14	(not split: n lo=0 hi=14)
+Mctx	nseq=20,out=18 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=2)
+Mctx	nseq=20,out=18 ctx>=500	2	(cell below 5 samples: fallback, not split; n lo=0 hi=2)
+Mctx	nseq=20,out=19 ctx<500	0	(not split: n lo=0 hi=7)
+Mctx	nseq=20,out=19 ctx>=500	7	(not split: n lo=0 hi=7)
+Mctx	nseq=21,out=19 ctx<500	0	(not split: n lo=0 hi=5)
+Mctx	nseq=21,out=19 ctx>=500	5	(not split: n lo=0 hi=5)
+Mctx	nseq=21,out=20 ctx<500	0	(not split: n lo=0 hi=9)
+Mctx	nseq=21,out=20 ctx>=500	9	(not split: n lo=0 hi=9)
+Mctx	nseq=22,out=20 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=22,out=20 ctx>=500	1	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=22,out=21 ctx<500	0	(not split: n lo=0 hi=7)
+Mctx	nseq=22,out=21 ctx>=500	7	(not split: n lo=0 hi=7)
+Mctx	nseq=23,out=21 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=3)
+Mctx	nseq=23,out=21 ctx>=500	3	(cell below 5 samples: fallback, not split; n lo=0 hi=3)
+Mctx	nseq=23,out=22 ctx<500	0	(not split: n lo=0 hi=7)
+Mctx	nseq=23,out=22 ctx>=500	7	(not split: n lo=0 hi=7)
+Mctx	nseq=24,out=21 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=24,out=21 ctx>=500	1	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=24,out=22 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=2)
+Mctx	nseq=24,out=22 ctx>=500	2	(cell below 5 samples: fallback, not split; n lo=0 hi=2)
+Mctx	nseq=24,out=23 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=4)
+Mctx	nseq=24,out=23 ctx>=500	4	(cell below 5 samples: fallback, not split; n lo=0 hi=4)
+Mctx	nseq=25,out=22 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=2)
+Mctx	nseq=25,out=22 ctx>=500	2	(cell below 5 samples: fallback, not split; n lo=0 hi=2)
+Mctx	nseq=25,out=23 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=25,out=23 ctx>=500	1	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=25,out=24 ctx<500	0	(not split: n lo=0 hi=11)
+Mctx	nseq=25,out=24 ctx>=500	11	(not split: n lo=0 hi=11)
+Mctx	nseq=26,out=24 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=26,out=24 ctx>=500	1	(cell below 5 samples: fallback, not split; n lo=0 hi=1)
+Mctx	nseq=26,out=25 ctx<500	0	(not split: n lo=0 hi=6)
+Mctx	nseq=26,out=25 ctx>=500	6	(not split: n lo=0 hi=6)
+Mctx	nseq=27,out=25 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=2)
+Mctx	nseq=27,out=25 ctx>=500	2	(cell below 5 samples: fallback, not split; n lo=0 hi=2)
+Mctx	nseq=27,out=26 ctx<500	0	(cell below 5 samples: fallback, not split; n lo=0 hi=3)
+Mctx	nseq=27,out=26 ctx>=500	3	(cell below 5 samples: fallback, not split; n lo=0 hi=3)
+Mctx	nseq=32,out=11 ctx<500	1	(cell below 5 samples: fallback, not split; n lo=1 hi=0)
+Mctx	nseq=32,out=11 ctx>=500	0	(cell below 5 samples: fallback, not split; n lo=1 hi=0)
+Mctx	nseq=32,out=22 ctx<500	1	(cell below 5 samples: fallback, not split; n lo=1 hi=0)
+Mctx	nseq=32,out=22 ctx>=500	0	(cell below 5 samples: fallback, not split; n lo=1 hi=0)
+Pctx	N[2,3) ctx<500	10	68.446 (meanN=2.0)
+Pctx	N[2,3) ctx>=500	17	62.033 (meanN=2.0)
+Pctx	N[3,4) ctx<500	115	84.949 (meanN=3.0)
+Pctx	N[3,4) ctx>=500	44	78.644 (meanN=3.0)
+Pctx	N[4,5) ctx<500	4	(not split: n lo=4 hi=3)
+Pctx	N[4,5) ctx>=500	3	(not split: n lo=4 hi=3)
+Pctx	N[6,8) ctx<500	26	117.918 (meanN=6.0)
+Pctx	N[6,8) ctx>=500	11	120.112 (meanN=6.0)
+Pctx	N[8,12) ctx<500	3	(not split: n lo=3 hi=4)
+Pctx	N[8,12) ctx>=500	4	(not split: n lo=3 hi=4)
+Pctx	N[24,33) ctx<500	1	(not split: n lo=1 hi=0)
+Pctx	N[24,33) ctx>=500	0	(not split: n lo=1 hi=0)
+Pctx	N[40,48) ctx<500	1	(not split: n lo=1 hi=0)
+Pctx	N[40,48) ctx>=500	0	(not split: n lo=1 hi=0)
+Pctx	N[48,56) ctx<500	2	(not split: n lo=2 hi=0)
+Pctx	N[48,56) ctx>=500	0	(not split: n lo=2 hi=0)
+Pctx	N[56,64) ctx<500	63	938.785 (meanN=60.5)
+Pctx	N[56,64) ctx>=500	45	945.720 (meanN=61.0)
+Pctx	N[64,96) ctx<500	6	762.923 (meanN=78.8)
+Pctx	N[64,96) ctx>=500	35	1057.506 (meanN=81.2)
+Pctx	N[96,128) ctx<500	4	(not split: n lo=4 hi=1)
+Pctx	N[96,128) ctx>=500	1	(not split: n lo=4 hi=1)
+Pctx	N[128,192) ctx<500	21	(not split: n lo=21 hi=2)
+Pctx	N[128,192) ctx>=500	2	(not split: n lo=21 hi=2)
+Pctx	N[192,256) ctx<500	12	(not split: n lo=12 hi=0)
+Pctx	N[192,256) ctx>=500	0	(not split: n lo=12 hi=0)
+Pctx	N[256,384) ctx<500	5	(not split: n lo=5 hi=0)
+Pctx	N[256,384) ctx>=500	0	(not split: n lo=5 hi=0)
+Pctx	N[384,513) ctx<500	8	(not split: n lo=8 hi=0)
+Pctx	N[384,513) ctx>=500	0	(not split: n lo=8 hi=0)

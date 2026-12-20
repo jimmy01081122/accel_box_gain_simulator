@@ -1,0 +1,162 @@
+{
+ "data": [
+  "data/nlohmann__json_dataset.jsonl",
+  "data/fmtlib__fmt_dataset.jsonl"
+ ],
+ "tasks": "json#18,fmt#493,json#508,json#545,json#609,json#708,json#807,json#944,fmt#967,json#969,fmt#974,json#986,json#1138,fmt#1171,json#1221,json#1301,json#1303,json#1314,json#1323,json#1343,fmt#1361,fmt#1390,fmt#1407,json#1446,json#1555,fmt#1663,json#1769,json#1821,fmt#1837,json#2019,fmt#2070,json#2099,fmt#2158,json#2212,json#2225,json#2258,json#2273,fmt#2292,json#2297,fmt#2310,fmt#2317,json#2319,json#2332,json#2352,fmt#2394,json#2576,fmt#2610,json#2866,fmt#2940,json#2963,json#2989,json#3008,json#3037,json#3073,json#3109,fmt#3158,fmt#3248,fmt#3260,fmt#3271,fmt#3272,fmt#3279,json#3332,json#3415,json#3446,json#3463,json#3514,json#3523,fmt#3537,json#3543,fmt#3555,json#3564,fmt#3569,json#3590,fmt#3713,fmt#3727,fmt#3729,fmt#3732,fmt#3734,fmt#3750,fmt#3819",
+ "rec": "/home/USER/workspace/round9/t202/runs/T202-a4/REC",
+ "rtl_loop_dir": "/home/USER/workspace/round9/t198/src",
+ "endpoint": "http://127.0.0.1:18193",
+ "model": "qwen3.8-flash-next",
+ "reference": false,
+ "expected": "/home/USER/workspace/round9/t202/runs/T202-a4/expected.jsonl",
+ "agents": 4,
+ "cpus": "8-15",
+ "max_attempts": 4,
+ "max_tokens": 4096,
+ "request_limit_s": 3600.0,
+ "run_id": "T202-a4",
+ "ratio": 0.75,
+ "offload_min_batch": 32,
+ "server_flags": "/home/USER/workspace/round9/build/6f9dfadb66-stepend/bin/llama-server -m /home/USER/workspace/round6/models/Qwen3.8-Flash-Next-Q4_K_M/Qwen3.8-Flash-Next-Q4_K_M-00001-of-00004.gguf -ngl 99 --n-cpu-moe 48 --jinja -c 131072 --load-mode none -np 32 -ub 512 -t 7 --host 127.0.0.1 --port 18193 --alias qwen3.8-flash-next --metrics -lzm on --moe-cache-mib 8384 -kvu --moe-cache-cpu-share 0.75 --no-cache-idle-slots --ctx-checkpoints 4 --cache-ram 0 ",
+ "warmup_tasks": "json#3601,json#3605,json#3663,json#3664,fmt#3824,fmt#3863,fmt#3912,fmt#3913,fmt#4055,fmt#4057,fmt#4286,fmt#4310,json#4512,json#4525,json#4536,json#4537",
+ "jobs": 8,
+ "reuse_check": "stop",
+ "server_log": "/home/USER/workspace/round9/t202/runs/T202-a4/server/server.log",
+ "step_limit_s": 4200,
+ "warmup_min_s": 120.0,
+ "warmup_max_s": 600.0,
+ "measure_s": 1200.0,
+ "hard_limit_s": 3600.0,
+ "sample_period_s": 1.0,
+ "inf_cores": "0-7",
+ "argv": [
+  "repo_loop.py",
+  "--data",
+  "data/nlohmann__json_dataset.jsonl",
+  "data/fmtlib__fmt_dataset.jsonl",
+  "--rtl-loop-dir",
+  "/home/USER/workspace/round9/t198/src",
+  "--tasks",
+  "json#18,fmt#493,json#508,json#545,json#609,json#708,json#807,json#944,fmt#967,json#969,fmt#974,json#986,json#1138,fmt#1171,json#1221,json#1301,json#1303,json#1314,json#1323,json#1343,fmt#1361,fmt#1390,fmt#1407,json#1446,json#1555,fmt#1663,json#1769,json#1821,fmt#1837,json#2019,fmt#2070,json#2099,fmt#2158,json#2212,json#2225,json#2258,json#2273,fmt#2292,json#2297,fmt#2310,fmt#2317,json#2319,json#2332,json#2352,fmt#2394,json#2576,fmt#2610,json#2866,fmt#2940,json#2963,json#2989,json#3008,json#3037,json#3073,json#3109,fmt#3158,fmt#3248,fmt#3260,fmt#3271,fmt#3272,fmt#3279,json#3332,json#3415,json#3446,json#3463,json#3514,json#3523,fmt#3537,json#3543,fmt#3555,json#3564,fmt#3569,json#3590,fmt#3713,fmt#3727,fmt#3729,fmt#3732,fmt#3734,fmt#3750,fmt#3819",
+  "--warmup-tasks",
+  "json#3601,json#3605,json#3663,json#3664,fmt#3824,fmt#3863,fmt#3912,fmt#3913,fmt#4055,fmt#4057,fmt#4286,fmt#4310,json#4512,json#4525,json#4536,json#4537",
+  "--warmup-min-s",
+  "120",
+  "--warmup-max-s",
+  "600",
+  "--measure-s",
+  "1200",
+  "--hard-limit-s",
+  "3600",
+  "--expected",
+  "/home/USER/workspace/round9/t202/runs/T202-a4/expected.jsonl",
+  "--rec",
+  "/home/USER/workspace/round9/t202/runs/T202-a4/REC",
+  "--agents",
+  "4",
+  "--jobs",
+  "8",
+  "--request-limit-s",
+  "3600",
+  "--step-limit-s",
+  "4200",
+  "--endpoint",
+  "http://127.0.0.1:18193",
+  "--model",
+  "qwen3.8-flash-next",
+  "--run-id",
+  "T202-a4",
+  "--ratio",
+  "0.75",
+  "--offload-min-batch",
+  "32",
+  "--server-flags=/home/USER/workspace/round9/build/6f9dfadb66-stepend/bin/llama-server -m /home/USER/workspace/round6/models/Qwen3.8-Flash-Next-Q4_K_M/Qwen3.8-Flash-Next-Q4_K_M-00001-of-00004.gguf -ngl 99 --n-cpu-moe 48 --jinja -c 131072 --load-mode none -np 32 -ub 512 -t 7 --host 127.0.0.1 --port 18193 --alias qwen3.8-flash-next --metrics -lzm on --moe-cache-mib 8384 -kvu --moe-cache-cpu-share 0.75 --no-cache-idle-slots --ctx-checkpoints 4 --cache-ram 0 ",
+  "--reuse-check",
+  "stop",
+  "--server-log",
+  "/home/USER/workspace/round9/t202/runs/T202-a4/server/server.log"
+ ],
+ "inference_cpus": "0-7",
+ "shared_queue": true,
+ "also_in_warmup": [],
+ "warmup_actual_s": 609.708,
+ "t0_monotonic_ns": 5066780720734296,
+ "t0_unix": 1797392790.8167458,
+ "t_line_monotonic_ns": 5067980720734296,
+ "t_hard_monotonic_ns": 5070380720734296,
+ "t_end_monotonic_ns": 5068370108695135,
+ "agent_end_s": {
+  "0": 1370.617,
+  "1": 1343.969,
+  "2": 1589.388,
+  "3": 1269.633
+ },
+ "problems_completed": {
+  "0": 3,
+  "1": 4,
+  "2": 4,
+  "3": 5
+ },
+ "cut_tasks": {},
+ "exhausted_agents": [],
+ "agent_errors": [],
+ "completed_after_line": {
+  "0": [
+   "fmt#974"
+  ],
+  "1": [
+   "json#1301"
+  ],
+  "2": [
+   "json#1221"
+  ],
+  "3": [
+   "fmt#1171"
+  ]
+ },
+ "warmup_completed": {
+  "0": [
+   "json#3601",
+   "fmt#3824"
+  ],
+  "1": [
+   "json#3605"
+  ],
+  "2": [
+   "json#3663"
+  ],
+  "3": []
+ },
+ "warmup_queue_ran_out": false,
+ "samples": {
+  "file": "samples.tsv",
+  "period_s": 1.0,
+  "busy_inf_cores": "0-7",
+  "busy_work_cores": "8-15",
+  "gpu": "nvidia-smi utilization.gpu"
+ },
+ "memory": {
+  "file": "memory.tsv",
+  "period_s": 1.0
+ },
+ "reuse_misses": [
+  {
+   "phase": "measure",
+   "agent": 0,
+   "task": "json#807",
+   "round": 3,
+   "cache_tokens": 0,
+   "previous_prompt_tokens": 1819,
+   "previous_reply_tokens": 95,
+   "purged": false
+  }
+ ],
+ "warmup_rule": {
+  "min_s": 120.0,
+  "max_s": 600.0
+ },
+ "repo_start_from_steps": [
+  95
+ ]
+}

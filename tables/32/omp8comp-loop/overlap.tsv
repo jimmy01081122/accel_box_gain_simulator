@@ -1,0 +1,129 @@
+tool	cores	copies	mult	source	basis	threads	mult_compile	src_compile	mult_startup	src_startup	mult_check	src_check	seg_basis
+omp_num	8	1	1.000000	one		8	1.000000	one	1.000000	one	1.000000	one	compile: one; startup: one; check: one
+omp_num	8	2	3.749157	measured	rounds 32905 in 3 groups	8	1.519386	measured	1.346448	measured	1.289288	measured	compile: measured own 30 copies in 3 groups; startup: measured own 29 copies in 3 groups; check: measured own 24 copies in 3 groups
+omp_num	8	3	4.832436	measured	rounds 20943.6 in 3 groups	8	2.074158	measured	1.775479	measured	1.730188	measured	compile: measured own 39 copies in 3 groups; startup: measured own 39 copies in 3 groups; check: measured own 30 copies in 3 groups
+omp_num	8	4	8.739431	measured	rounds 21526.5 in 3 groups	8	3.236108	measured	2.821817	measured	2.571050	measured	compile: measured own 32 copies in 3 groups; startup: measured own 31 copies in 3 groups; check: measured own 21 copies in 3 groups
+omp_num	8	5	9.878000	interp	4,6	8	3.719042	interp	3.361930	interp	3.200865	interp	compile: interp 4,6; startup: interp 4,6; check: interp 4,6
+omp_num	8	6	11.016569	measured	rounds 17608.5 in 3 groups	8	4.201975	measured	3.902043	measured	3.830680	measured	compile: measured own 49 copies in 3 groups; startup: measured own 48 copies in 3 groups; check: measured own 35 copies in 3 groups
+omp_num	8	7	13.990625	interp	6,8	8	4.847769	interp	4.637563	interp	4.220188	interp	compile: interp 6,8; startup: interp 6,8; check: interp 6,8
+omp_num	8	8	16.964681	measured	rounds 18918.5 in 3 groups	8	5.493563	measured	5.373083	measured	4.609697	measured	compile: measured own 53 copies in 3 groups; startup: measured own 52 copies in 3 groups; check: measured own 34 copies in 3 groups
+omp_num	8	9	17.929831	interp	8,12	8	5.884891	interp	5.906914	interp	5.209143	interp	compile: interp 8,12; startup: interp 8,12; check: interp 8,12
+omp_num	8	10	18.894980	interp	8,12	8	6.276220	interp	6.440746	interp	5.808590	interp	compile: interp 8,12; startup: interp 8,12; check: interp 8,12
+omp_num	8	11	19.860130	interp	8,12	8	6.667549	interp	6.974577	interp	6.408037	interp	compile: interp 8,12; startup: interp 8,12; check: interp 8,12
+omp_num	8	12	20.825280	measured	rounds 17054.6 in 3 groups	8	7.058877	measured	7.508409	measured	7.007483	measured	compile: measured own 70 copies in 3 groups; startup: measured own 65 copies in 3 groups; check: measured own 41 copies in 3 groups
+omp_num	8	13	22.370186	interp	12,16	8	7.724605	interp	8.282334	interp	7.446374	interp	compile: interp 12,16; startup: interp 12,16; check: interp 12,16
+omp_num	8	14	23.915093	interp	12,16	8	8.390332	interp	9.056259	interp	7.885264	interp	compile: interp 12,16; startup: interp 12,16; check: interp 12,16
+omp_num	8	15	25.459999	interp	12,16	8	9.056059	interp	9.830184	interp	8.324154	interp	compile: interp 12,16; startup: interp 12,16; check: interp 12,16
+omp_num	8	16	27.004905	measured	rounds 16367.9 in 3 groups	8	9.721786	measured	10.604109	measured	8.763044	measured	compile: measured own 111 copies in 3 groups; startup: measured own 100 copies in 3 groups; check: measured own 68 copies in 3 groups
+omp_num	8	17	29.077259	interp	16,24	8	10.114999	interp	11.094828	interp	9.416657	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_num	8	18	31.149613	interp	16,24	8	10.508212	interp	11.585546	interp	10.070270	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_num	8	19	33.221967	interp	16,24	8	10.901425	interp	12.076264	interp	10.723883	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_num	8	20	35.294321	interp	16,24	8	11.294637	interp	12.566982	interp	11.377495	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_num	8	21	37.366676	interp	16,24	8	11.687850	interp	13.057701	interp	12.031108	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_num	8	22	39.439030	interp	16,24	8	12.081063	interp	13.548419	interp	12.684721	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_num	8	23	41.511384	interp	16,24	8	12.474276	interp	14.039137	interp	13.338334	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_num	8	24	43.583738	measured	rounds 14907.1 in 3 groups	8	12.867489	measured	14.529855	measured	13.991947	measured	compile: measured own 149 copies in 3 groups; startup: measured own 127 copies in 3 groups; check: measured own 91 copies in 3 groups
+omp_num	8	25	44.758965	interp	24,32	8	13.233996	interp	15.050341	interp	14.260763	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_num	8	26	45.934193	interp	24,32	8	13.600503	interp	15.570827	interp	14.529579	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_num	8	27	47.109420	interp	24,32	8	13.967010	interp	16.091313	interp	14.798395	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_num	8	28	48.284647	interp	24,32	8	14.333517	interp	16.611799	interp	15.067212	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_num	8	29	49.459875	interp	24,32	8	14.700024	interp	17.132284	interp	15.336028	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_num	8	30	50.635102	interp	24,32	8	15.066531	interp	17.652770	interp	15.604844	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_num	8	31	51.810330	interp	24,32	8	15.433039	interp	18.173256	interp	15.873660	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_num	8	32	52.985557	measured	rounds 15023.8 in 3 groups	8	15.799546	measured	18.693742	measured	16.142476	measured	compile: measured own 169 copies in 3 groups; startup: measured own 155 copies in 3 groups; check: measured own 88 copies in 3 groups
+omp_num	15	1	1.000000	one		15	1.000000	one	1.000000	one	1.000000	one	compile: one; startup: one; check: one
+omp_num	15	2	1.920763	measured	rounds 69413.5 in 3 groups	8+7	1.116387	measured	1.074065	measured	1.041410	measured	compile: measured own 70 copies in 3 groups; startup: measured own 70 copies in 3 groups; check: measured own 65 copies in 3 groups
+omp_num	15	3	2.913749	measured	rounds 63829.4 in 3 groups	5+5+5	1.194988	measured	1.127705	measured	1.171078	measured	compile: measured own 81 copies in 3 groups; startup: measured own 80 copies in 3 groups; check: measured own 75 copies in 3 groups
+omp_num	15	4	4.000291	measured	rounds 64611.5 in 3 groups	4+4+4+3	1.200951	measured	1.144493	measured	1.187012	measured	compile: measured own 90 copies in 3 groups; startup: measured own 88 copies in 3 groups; check: measured own 80 copies in 3 groups
+omp_num	15	5	5.109543	interp	4,6	3+3+3+3+3	1.205859	interp	1.160612	interp	1.216545	interp	compile: interp 4,6; startup: interp 4,6; check: interp 4,6
+omp_num	15	6	6.218795	measured	rounds 54834.3 in 3 groups	3+3+3+2+2+2	1.210767	measured	1.176731	measured	1.246079	measured	compile: measured own 106 copies in 3 groups; startup: measured own 104 copies in 3 groups; check: measured own 92 copies in 3 groups
+omp_num	15	7	7.264192	interp	6,8	3+2+2+2+2+2+2	1.216124	interp	1.176206	interp	1.265315	interp	compile: interp 6,8; startup: interp 6,8; check: interp 6,8
+omp_num	15	8	8.309589	measured	rounds 65767.3 in 3 groups	2+2+2+2+2+2+2+1	1.221481	measured	1.175681	measured	1.284552	measured	compile: measured own 138 copies in 3 groups; startup: measured own 137 copies in 3 groups; check: measured own 117 copies in 3 groups
+omp_num	15	9	9.569448	interp	8,12	2+2+2+2+2+2+1+1+1	1.219968	interp	1.180930	interp	1.306299	interp	compile: interp 8,12; startup: interp 8,12; check: interp 8,12
+omp_num	15	10	10.829306	interp	8,12	2+2+2+2+2+1+1+1+1+1	1.218456	interp	1.186178	interp	1.328046	interp	compile: interp 8,12; startup: interp 8,12; check: interp 8,12
+omp_num	15	11	12.089165	interp	8,12	2+2+2+2+1+1+1+1+1+1+1	1.216944	interp	1.191427	interp	1.349793	interp	compile: interp 8,12; startup: interp 8,12; check: interp 8,12
+omp_num	15	12	13.349023	measured	rounds 79697.1 in 3 groups	2+2+2+1+1+1+1+1+1+1+1+1	1.215431	measured	1.196675	measured	1.371540	measured	compile: measured own 160 copies in 3 groups; startup: measured own 160 copies in 3 groups; check: measured own 130 copies in 3 groups
+omp_num	15	13	14.163074	interp	12,16	2+2+1+1+1+1+1+1+1+1+1+1+1	1.377777	interp	1.317342	interp	1.377844	interp	compile: interp 12,16; startup: interp 12,16; check: interp 12,16
+omp_num	15	14	14.977125	interp	12,16	2+1+1+1+1+1+1+1+1+1+1+1+1+1	1.540122	interp	1.438008	interp	1.384148	interp	compile: interp 12,16; startup: interp 12,16; check: interp 12,16
+omp_num	15	15	15.791176	interp	12,16	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	1.702468	interp	1.558675	interp	1.390451	interp	compile: interp 12,16; startup: interp 12,16; check: interp 12,16
+omp_num	15	16	16.605227	measured	rounds 67032.7 in 3 groups	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	1.864813	measured	1.679341	measured	1.396755	measured	compile: measured own 217 copies in 3 groups; startup: measured own 215 copies in 3 groups; check: measured own 182 copies in 3 groups
+omp_num	15	17	17.861388	interp	16,24	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	1.896664	interp	1.719977	interp	1.482625	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_num	15	18	19.117549	interp	16,24	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	1.928515	interp	1.760613	interp	1.568496	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_num	15	19	20.373710	interp	16,24	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	1.960365	interp	1.801249	interp	1.654366	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_num	15	20	21.629871	interp	16,24	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	1.992216	interp	1.841885	interp	1.740236	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_num	15	21	22.886032	interp	16,24	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.024066	interp	1.882521	interp	1.826107	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_num	15	22	24.142193	interp	16,24	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.055917	interp	1.923157	interp	1.911977	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_num	15	23	25.398354	interp	16,24	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.087768	interp	1.963792	interp	1.997848	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_num	15	24	26.654515	measured	rounds 63722.7 in 3 groups	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.119618	measured	2.004428	measured	2.083718	measured	compile: measured own 243 copies in 3 groups; startup: measured own 243 copies in 3 groups; check: measured own 193 copies in 3 groups
+omp_num	15	25	27.715093	interp	24,32	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.191327	interp	2.063251	interp	2.168496	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_num	15	26	28.775671	interp	24,32	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.263036	interp	2.122073	interp	2.253274	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_num	15	27	29.836249	interp	24,32	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.334746	interp	2.180895	interp	2.338052	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_num	15	28	30.896827	interp	24,32	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.406455	interp	2.239718	interp	2.422830	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_num	15	29	31.957404	interp	24,32	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.478164	interp	2.298540	interp	2.507608	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_num	15	30	33.017982	interp	24,32	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.549873	interp	2.357362	interp	2.592386	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_num	15	31	34.078560	interp	24,32	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.621582	interp	2.416184	interp	2.677164	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_num	15	32	35.139138	measured	rounds 60638.6 in 3 groups	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.693291	measured	2.475007	measured	2.761941	measured	compile: measured own 254 copies in 3 groups; startup: measured own 252 copies in 3 groups; check: measured own 179 copies in 3 groups
+omp_lbm	8	1	1.000000	one		8	1.000000	one	1.000000	one	1.000000	one	compile: one; startup: one; check: one
+omp_lbm	8	2	3.652131	pooled	omp_lbm rounds 57.4973 in 2 groups (need 100 in 2 groups), all classes rounds 32962.5 in 3 groups	8	1.534813	pooled	1.362171	pooled	1.304844	pooled	compile: pooled all 34 copies in 3 groups; startup: pooled all 33 copies in 3 groups; check: pooled all 28 copies in 3 groups
+omp_lbm	8	3	3.087286	measured	rounds 204.429 in 2 groups	8	1.989287	pooled	1.743190	pooled	1.728423	pooled	compile: pooled all 46 copies in 3 groups; startup: pooled all 46 copies in 3 groups; check: pooled all 37 copies in 3 groups
+omp_lbm	8	4	4.089728	measured	rounds 163.23 in 2 groups	8	2.139076	measured	2.319104	measured	2.144933	measured	compile: measured own 13 copies in 3 groups; startup: measured own 13 copies in 3 groups; check: measured own 13 copies in 3 groups
+omp_lbm	8	5	5.108816	interp	4,6	8	2.920683	interp	2.988126	interp	2.591643	interp	compile: interp 4,6; startup: interp 4,6; check: interp 4,6
+omp_lbm	8	6	6.127904	measured	rounds 389.791 in 2 groups	8	3.702290	measured	3.657149	measured	3.038353	measured	compile: measured own 13 copies in 3 groups; startup: measured own 13 copies in 3 groups; check: measured own 10 copies in 3 groups
+omp_lbm	8	7	7.211075	interp	6,8	8	5.007866	interp	4.862615	interp	3.780581	interp	compile: interp 6,8; startup: interp 6,8; check: interp 6,8
+omp_lbm	8	8	8.294245	measured	rounds 194.757 in 3 groups	8	6.313441	measured	6.068080	measured	4.522809	pooled	compile: measured own 11 copies in 3 groups; startup: measured own 11 copies in 3 groups; check: pooled all 42 copies in 3 groups
+omp_lbm	8	9	9.423362	interp	8,12	8	6.887553	interp	6.900712	interp	4.417743	interp	compile: interp 8,12; startup: interp 8,12; check: interp 8,12
+omp_lbm	8	10	10.552479	interp	8,12	8	7.461666	interp	7.733344	interp	4.312676	interp	compile: interp 8,12; startup: interp 8,12; check: interp 8,12
+omp_lbm	8	11	11.681596	interp	8,12	8	8.035778	interp	8.565977	interp	4.207609	interp	compile: interp 8,12; startup: interp 8,12; check: interp 8,12
+omp_lbm	8	12	12.810713	measured	rounds 469.092 in 3 groups	8	8.609891	measured	9.398609	measured	4.102542	measured	compile: measured own 25 copies in 3 groups; startup: measured own 24 copies in 3 groups; check: measured own 18 copies in 3 groups
+omp_lbm	8	13	13.879202	interp	12,16	8	8.242686	interp	9.170879	interp	4.723508	interp	compile: interp 12,16; startup: interp 12,16; check: interp 12,16
+omp_lbm	8	14	14.947691	interp	12,16	8	7.875480	interp	8.943148	interp	5.344475	interp	compile: interp 12,16; startup: interp 12,16; check: interp 12,16
+omp_lbm	8	15	16.016180	interp	12,16	8	7.508275	interp	8.715418	interp	5.965442	interp	compile: interp 12,16; startup: interp 12,16; check: interp 12,16
+omp_lbm	8	16	17.084669	measured	rounds 197.369 in 3 groups	8	7.141070	measured	8.487688	measured	6.586409	measured	compile: measured own 21 copies in 3 groups; startup: measured own 21 copies in 3 groups; check: measured own 16 copies in 3 groups
+omp_lbm	8	17	18.172938	interp	16,24	8	7.687210	interp	8.942301	interp	6.818623	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_lbm	8	18	19.261207	interp	16,24	8	8.233351	interp	9.396915	interp	7.050838	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_lbm	8	19	20.349476	interp	16,24	8	8.779491	interp	9.851529	interp	7.283053	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_lbm	8	20	21.437745	interp	16,24	8	9.325631	interp	10.306142	interp	7.515267	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_lbm	8	21	22.526015	interp	16,24	8	9.871772	interp	10.760756	interp	7.747482	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_lbm	8	22	23.614284	interp	16,24	8	10.417912	interp	11.215369	interp	7.979696	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_lbm	8	23	24.702553	interp	16,24	8	10.964052	interp	11.669983	interp	8.211911	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_lbm	8	24	25.790822	measured	rounds 363.357 in 3 groups	8	11.510193	measured	12.124596	measured	8.444126	measured	compile: measured own 33 copies in 3 groups; startup: measured own 31 copies in 3 groups; check: measured own 26 copies in 3 groups
+omp_lbm	8	25	26.910431	interp	24,32	8	11.745461	interp	12.560836	interp	8.971942	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_lbm	8	26	28.030040	interp	24,32	8	11.980728	interp	12.997075	interp	9.499759	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_lbm	8	27	29.149649	interp	24,32	8	12.215996	interp	13.433314	interp	10.027576	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_lbm	8	28	30.269258	interp	24,32	8	12.451264	interp	13.869554	interp	10.555393	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_lbm	8	29	31.388867	interp	24,32	8	12.686531	interp	14.305793	interp	11.083209	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_lbm	8	30	32.508476	interp	24,32	8	12.921799	interp	14.742033	interp	11.611026	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_lbm	8	31	33.628085	interp	24,32	8	13.157067	interp	15.178272	interp	12.138843	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_lbm	8	32	34.747694	measured	rounds 306.108 in 3 groups	8	13.392335	measured	15.614512	measured	12.666659	measured	compile: measured own 43 copies in 3 groups; startup: measured own 40 copies in 3 groups; check: measured own 32 copies in 3 groups
+omp_lbm	15	1	1.000000	one		15	1.000000	one	1.000000	one	1.000000	one	compile: one; startup: one; check: one
+omp_lbm	15	2	1.600613	measured	rounds 294.835 in 3 groups	8+7	1.123639	pooled	1.077582	pooled	1.035856	pooled	compile: pooled all 79 copies in 3 groups; startup: pooled all 79 copies in 3 groups; check: pooled all 73 copies in 3 groups
+omp_lbm	15	3	2.405585	measured	rounds 747.206 in 3 groups	5+5+5	1.172962	measured	1.154352	measured	0.970903	measured	compile: measured own 20 copies in 3 groups; startup: measured own 20 copies in 3 groups; check: measured own 17 copies in 3 groups
+omp_lbm	15	4	3.298029	measured	rounds 785.817 in 3 groups	4+4+4+3	1.182757	measured	1.203778	measured	1.002149	measured	compile: measured own 28 copies in 3 groups; startup: measured own 28 copies in 3 groups; check: measured own 26 copies in 3 groups
+omp_lbm	15	5	4.158209	interp	4,6	3+3+3+3+3	1.192717	interp	1.242538	interp	0.933919	interp	compile: interp 4,6; startup: interp 4,6; check: interp 4,6
+omp_lbm	15	6	5.018389	measured	rounds 1117.27 in 3 groups	3+3+3+2+2+2	1.202677	measured	1.281298	measured	0.865688	measured	compile: measured own 32 copies in 3 groups; startup: measured own 32 copies in 3 groups; check: measured own 29 copies in 3 groups
+omp_lbm	15	7	5.731362	interp	6,8	3+2+2+2+2+2+2	1.201445	interp	1.308646	interp	0.863167	interp	compile: interp 6,8; startup: interp 6,8; check: interp 6,8
+omp_lbm	15	8	6.444336	measured	rounds 757.176 in 3 groups	2+2+2+2+2+2+2+1	1.200213	measured	1.335995	measured	0.860647	measured	compile: measured own 28 copies in 3 groups; startup: measured own 28 copies in 3 groups; check: measured own 25 copies in 3 groups
+omp_lbm	15	9	7.062817	interp	8,12	2+2+2+2+2+2+1+1+1	1.204572	interp	1.381806	interp	0.828494	interp	compile: interp 8,12; startup: interp 8,12; check: interp 8,12
+omp_lbm	15	10	7.681298	interp	8,12	2+2+2+2+2+1+1+1+1+1	1.208931	interp	1.427617	interp	0.796341	interp	compile: interp 8,12; startup: interp 8,12; check: interp 8,12
+omp_lbm	15	11	8.299778	interp	8,12	2+2+2+2+1+1+1+1+1+1+1	1.213289	interp	1.473428	interp	0.764189	interp	compile: interp 8,12; startup: interp 8,12; check: interp 8,12
+omp_lbm	15	12	8.918259	measured	rounds 834.442 in 3 groups	2+2+2+1+1+1+1+1+1+1+1+1	1.217648	measured	1.519239	measured	0.732036	measured	compile: measured own 46 copies in 3 groups; startup: measured own 46 copies in 3 groups; check: measured own 41 copies in 3 groups
+omp_lbm	15	13	10.006083	interp	12,16	2+2+1+1+1+1+1+1+1+1+1+1+1	1.365265	interp	1.729685	interp	0.738612	interp	compile: interp 12,16; startup: interp 12,16; check: interp 12,16
+omp_lbm	15	14	11.093906	interp	12,16	2+1+1+1+1+1+1+1+1+1+1+1+1+1	1.512882	interp	1.940130	interp	0.745188	interp	compile: interp 12,16; startup: interp 12,16; check: interp 12,16
+omp_lbm	15	15	12.181730	interp	12,16	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	1.660499	interp	2.150576	interp	0.751764	interp	compile: interp 12,16; startup: interp 12,16; check: interp 12,16
+omp_lbm	15	16	13.269554	measured	rounds 756.467 in 3 groups	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	1.808115	measured	2.361022	measured	0.758340	measured	compile: measured own 49 copies in 3 groups; startup: measured own 48 copies in 3 groups; check: measured own 37 copies in 3 groups
+omp_lbm	15	17	14.143523	interp	16,24	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	1.851139	interp	2.411344	interp	0.808602	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_lbm	15	18	15.017492	interp	16,24	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	1.894163	interp	2.461667	interp	0.858865	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_lbm	15	19	15.891461	interp	16,24	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	1.937187	interp	2.511989	interp	0.909127	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_lbm	15	20	16.765429	interp	16,24	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	1.980211	interp	2.562312	interp	0.959389	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_lbm	15	21	17.639398	interp	16,24	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.023235	interp	2.612634	interp	1.009651	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_lbm	15	22	18.513367	interp	16,24	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.066259	interp	2.662957	interp	1.059913	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_lbm	15	23	19.387336	interp	16,24	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.109283	interp	2.713279	interp	1.110175	interp	compile: interp 16,24; startup: interp 16,24; check: interp 16,24
+omp_lbm	15	24	20.261305	measured	rounds 1034.73 in 3 groups	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.152307	measured	2.763602	measured	1.160437	measured	compile: measured own 68 copies in 3 groups; startup: measured own 68 copies in 3 groups; check: measured own 46 copies in 3 groups
+omp_lbm	15	25	21.049254	interp	24,32	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.197652	interp	2.817222	interp	1.191542	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_lbm	15	26	21.837202	interp	24,32	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.242996	interp	2.870842	interp	1.222646	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_lbm	15	27	22.625151	interp	24,32	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.288341	interp	2.924463	interp	1.253751	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_lbm	15	28	23.413100	interp	24,32	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.333686	interp	2.978083	interp	1.284856	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_lbm	15	29	24.201048	interp	24,32	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.379030	interp	3.031703	interp	1.315960	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_lbm	15	30	24.988997	interp	24,32	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.424375	interp	3.085323	interp	1.347065	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_lbm	15	31	25.776945	interp	24,32	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.469720	interp	3.138943	interp	1.378169	interp	compile: interp 24,32; startup: interp 24,32; check: interp 24,32
+omp_lbm	15	32	26.564894	measured	rounds 862.834 in 3 groups	1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1+1	2.515064	measured	3.192564	measured	1.409274	measured	compile: measured own 69 copies in 3 groups; startup: measured own 68 copies in 3 groups; check: measured own 48 copies in 3 groups

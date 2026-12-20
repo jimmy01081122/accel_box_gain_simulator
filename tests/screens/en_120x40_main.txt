@@ -1,0 +1,41 @@
+=== main (120 columns x 40 rows) ===
+ Accelerator box gain simulator
+ Estimated total time of the agent flow (not measured)
+  1. Run a simulation
+  2. Recent runs
+  3. Help and glossary
+  4. Switch language (now: English)
+  5. Quit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Up/Down move  Enter select  digit jump  ? help  q quit

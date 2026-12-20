@@ -1,0 +1,5 @@
+# External decode time table for stepsim.py whatif --decode-table (fill in the values of your device; none are made up here).
+# k = number of sequences decoding at the same time; ms = time of one decode step with k sequences (milliseconds).
+# ctx (optional column): lo = context < 500 tokens, hi = context >= 500, any (or no ctx column) = one value for all contexts.
+# Every k from 1 to the number of agents must be given; a missing k stops the run.
+k	ms
