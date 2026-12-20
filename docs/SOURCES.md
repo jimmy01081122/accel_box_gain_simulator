@@ -12,10 +12,10 @@
 |---|---|---|---|---|
 | 只有 Verilog 題（`verilog-loop`） | VerilogEval v2（NVlabs/verilog-eval） | 規格轉 RTL 的題目、測試台 | MIT | [1] [2] |
 | Verilog＋C++ 混合題（`verilog-cpp-loop`） | VerilogEval v2（NVlabs/verilog-eval，commit `c498220`） | 規格轉 RTL 的題目 | MIT | [1] [2] |
-| 同上 | VerilogEval-v2-EXT（Hugging Face `xyjoey/VerilogEval-v2-EXT`，版本 `b2ec9ae`） | 只用到其中 VerilogEval v2 的 156 題（題目檔取自這份資料集；它新增的 53 題沒有用到） | MIT | [3] |
-| 同上 | ChipBench Verified（Hugging Face `chipagents/ChipBench-verified`，版本 `39a8f2b`；上游 `zhongkaiyu/ChipBench`） | Verilog 生成 45 題 | MIT（資料卡所記） | 來源頁沒有指定引用方式；請標示資料集名稱與網址 |
+| 同上 | VerilogEval-v2-EXT（Hugging Face `xyjoey/VerilogEval-v2-EXT`，版本 `b2ec9ae`） | 只用到其中 VerilogEval v2 的 156 題（題目檔取自這份資料集，題目清單用了 152 題；它新增的 53 題沒有用到） | MIT | [3] |
+| 同上 | ChipBench Verified（Hugging Face `chipagents/ChipBench-verified`，版本 `39a8f2b`；上游 `zhongkaiyu/ChipBench`） | Verilog 生成類 45 題，題目清單用了其中 30 題 | MIT（資料卡所記） | 來源頁沒有指定引用方式；請標示資料集名稱與網址 |
 | 同上 | MultiPL-E（Hugging Face `nuprl/MultiPL-E`，版本 `28441b6`）的 `humaneval-cpp`、`mbpp-cpp` | C++ 題目與測試 | 資料卡記 MIT；程式 repo 另有「不得作為機器學習訓練資料」的 BSD 3-Clause 條款 | [4] [5] [6] |
-| 修真實 C++ 專案（`repo-loop`） | Multi-SWE-bench | nlohmann/json 與 fmt 兩個專案的題目（首輪提示 6,000 token 以內的 78 題）、對應的容器映像 | 程式 Apache-2.0；題目資料 CC0，另受各專案自己的授權約束 | [7] |
+| 修真實 C++ 專案（`repo-loop`） | Multi-SWE-bench | nlohmann/json 與 fmt 兩個專案的題目（可用的 96 題中，首輪提示 6,000 token 以內的 78 題）、對應的容器映像 | 程式 Apache-2.0；題目資料 CC0，另受各專案自己的授權約束 | [7] |
 | 同上 | nlohmann/json（JSON for Modern C++） | 被修改與建置測試的專案 | MIT | [8] |
 | 同上 | {fmt} | 被修改與建置測試的專案 | MIT | 來源頁沒有指定引用方式 |
 | 數值運算題（`omp-loop`） | ParEval（parallelcodefoundry/ParEval，commit `9e2a9af`） | OpenMP 題目的提示格式與驅動程式，20 題；標準答案是本專案另外寫的 | MIT | [9] |

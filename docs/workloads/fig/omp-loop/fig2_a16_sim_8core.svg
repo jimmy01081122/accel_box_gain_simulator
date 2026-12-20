@@ -1,0 +1,817 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 686" width="1300" height="686" font-family="'Microsoft JhengHei','Noto Sans TC','PingFang TC',sans-serif">
+<rect width="1300" height="686" fill="#ffffff"/>
+<text x="30" y="26" font-size="16" fill="#191919">數值運算題、16 個 agent：模擬 8 核原系統（每個工具 2 條執行緒，不乘推論拖慢）【推估】</text>
+<text x="30" y="46" font-size="12" fill="#666666">每個 agent 一列；讀入、decode、任務三種色塊。decode 照原系統的速度表（沒有外部值）；任務＝8 核單獨時長 × 同時份數的 8 核倍數（不乘推論拖慢）。照佇列領題。</text>
+<line x1="200.0" y1="74" x2="200.0" y2="596" stroke="#ececec" stroke-width="0.8"/>
+<text x="200.0" y="612" font-size="11" fill="#666666" text-anchor="middle">0</text>
+<line x1="348.6" y1="74" x2="348.6" y2="596" stroke="#ececec" stroke-width="0.8"/>
+<text x="348.6" y="612" font-size="11" fill="#666666" text-anchor="middle">200</text>
+<line x1="497.2" y1="74" x2="497.2" y2="596" stroke="#ececec" stroke-width="0.8"/>
+<text x="497.2" y="612" font-size="11" fill="#666666" text-anchor="middle">400</text>
+<line x1="645.8" y1="74" x2="645.8" y2="596" stroke="#ececec" stroke-width="0.8"/>
+<text x="645.8" y="612" font-size="11" fill="#666666" text-anchor="middle">600</text>
+<line x1="794.4" y1="74" x2="794.4" y2="596" stroke="#ececec" stroke-width="0.8"/>
+<text x="794.4" y="612" font-size="11" fill="#666666" text-anchor="middle">800</text>
+<line x1="943.1" y1="74" x2="943.1" y2="596" stroke="#ececec" stroke-width="0.8"/>
+<text x="943.1" y="612" font-size="11" fill="#666666" text-anchor="middle">1000</text>
+<line x1="1091.7" y1="74" x2="1091.7" y2="596" stroke="#ececec" stroke-width="0.8"/>
+<text x="1091.7" y="612" font-size="11" fill="#666666" text-anchor="middle">1200</text>
+<line x1="1240.3" y1="74" x2="1240.3" y2="596" stroke="#ececec" stroke-width="0.8"/>
+<text x="1240.3" y="612" font-size="11" fill="#666666" text-anchor="middle">1400</text>
+<line x1="200" y1="596" x2="1270" y2="596" stroke="#d9d9d9"/>
+<text x="735" y="632" font-size="12" fill="#191919" text-anchor="middle">時間（s；0＝量測開始）</text>
+<text x="192" y="95" font-size="12" fill="#191919" text-anchor="end">agent 0</text>
+<rect x="200.00" y="78" width="16.50" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 0 讀入  22.209 s</title></rect>
+<rect x="216.50" y="78" width="9.11" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 0 decode  12.259 s</title></rect>
+<rect x="225.61" y="78" width="26.32" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 0 任務 omp_write 35.423 s</title></rect>
+<rect x="251.93" y="78" width="1.01" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 1 讀入  1.353 s</title></rect>
+<rect x="252.94" y="78" width="3.42" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 1 decode  4.599 s</title></rect>
+<rect x="256.36" y="78" width="35.01" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 1 任務 omp_write 47.117 s</title></rect>
+<rect x="291.37" y="78" width="1.63" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 2 讀入  2.191 s</title></rect>
+<rect x="293.00" y="78" width="89.56" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 2 decode  120.533 s</title></rect>
+<text x="337.8" y="95" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="382.56" y="78" width="1.35" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 2 任務 omp_read 1.821 s</title></rect>
+<rect x="383.91" y="78" width="2.65" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 3 讀入  3.560 s</title></rect>
+<rect x="386.56" y="78" width="35.01" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 3 decode  47.123 s</title></rect>
+<rect x="421.57" y="78" width="1.28" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 3 任務 omp_read 1.720 s</title></rect>
+<rect x="422.85" y="78" width="1.29" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 4 讀入  1.734 s</title></rect>
+<rect x="424.14" y="78" width="29.70" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 4 decode  39.973 s</title></rect>
+<rect x="453.84" y="78" width="1.48" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 4 任務 omp_read 1.994 s</title></rect>
+<rect x="455.32" y="78" width="2.80" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 5 讀入  3.765 s</title></rect>
+<rect x="458.12" y="78" width="27.12" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 5 decode  36.495 s</title></rect>
+<rect x="485.24" y="78" width="3.69" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 5 任務 omp_read 4.970 s</title></rect>
+<rect x="488.93" y="78" width="1.64" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 6 讀入  2.200 s</title></rect>
+<rect x="490.56" y="78" width="25.58" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 6 decode  34.431 s</title></rect>
+<rect x="516.15" y="78" width="11.21" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 6 任務 omp_read 15.086 s</title></rect>
+<rect x="527.36" y="78" width="1.43" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 7 讀入  1.925 s</title></rect>
+<rect x="528.79" y="78" width="21.25" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 7 decode  28.599 s</title></rect>
+<rect x="550.04" y="78" width="20.85" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 7 任務 omp_read 28.057 s</title></rect>
+<rect x="570.89" y="78" width="2.56" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 8 讀入  3.449 s</title></rect>
+<rect x="573.45" y="78" width="97.15" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 8 decode  130.745 s</title></rect>
+<text x="622.0" y="95" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="670.60" y="78" width="0.50" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 8 任務 omp_read 0.331 s</title></rect>
+<rect x="670.85" y="78" width="1.53" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 9 讀入  2.062 s</title></rect>
+<rect x="672.38" y="78" width="57.71" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 9 decode  77.668 s</title></rect>
+<text x="701.2" y="95" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="730.09" y="78" width="12.35" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 9 任務 omp_read 16.623 s</title></rect>
+<rect x="742.44" y="78" width="4.23" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 10 讀入  5.699 s</title></rect>
+<rect x="746.68" y="78" width="55.90" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 10 decode  75.229 s</title></rect>
+<text x="774.6" y="95" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="802.58" y="78" width="19.77" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 10 任務 omp_read 26.609 s</title></rect>
+<rect x="822.35" y="78" width="2.87" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 11 讀入  3.866 s</title></rect>
+<rect x="825.22" y="78" width="34.86" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 11 decode  46.920 s</title></rect>
+<rect x="860.09" y="78" width="0.79" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 11 任務 omp_read 1.061 s</title></rect>
+<rect x="860.88" y="78" width="1.36" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 12 讀入  1.834 s</title></rect>
+<rect x="862.24" y="78" width="27.58" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 12 decode  37.119 s</title></rect>
+<rect x="889.82" y="78" width="0.69" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 12 任務 omp_read 0.929 s</title></rect>
+<rect x="890.51" y="78" width="2.74" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 13 讀入  3.689 s</title></rect>
+<rect x="893.25" y="78" width="29.50" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 13 decode  39.702 s</title></rect>
+<rect x="922.75" y="78" width="0.78" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 13 任務 omp_read 1.049 s</title></rect>
+<rect x="923.53" y="78" width="2.69" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 14 讀入  3.623 s</title></rect>
+<rect x="926.22" y="78" width="26.04" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 14 decode  35.040 s</title></rect>
+<rect x="952.26" y="78" width="1.44" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 14 任務 omp_read 1.941 s</title></rect>
+<rect x="953.70" y="78" width="3.90" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 15 讀入  5.250 s</title></rect>
+<rect x="957.60" y="78" width="29.10" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 15 decode  39.164 s</title></rect>
+<rect x="986.70" y="78" width="16.31" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 15 任務 omp_read 21.949 s</title></rect>
+<rect x="1003.01" y="78" width="2.27" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 16 讀入  3.056 s</title></rect>
+<rect x="1005.28" y="78" width="36.68" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 16 decode  49.364 s</title></rect>
+<rect x="1041.96" y="78" width="15.57" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 16 任務 omp_read 20.948 s</title></rect>
+<rect x="1057.53" y="78" width="3.17" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 17 讀入  4.264 s</title></rect>
+<rect x="1060.70" y="78" width="25.46" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 17 decode  34.264 s</title></rect>
+<rect x="1086.16" y="78" width="11.84" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 17 任務 omp_read 15.933 s</title></rect>
+<rect x="1098.00" y="78" width="1.35" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 18 讀入  1.816 s</title></rect>
+<rect x="1099.35" y="78" width="12.54" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 18 decode  16.878 s</title></rect>
+<rect x="1111.89" y="78" width="10.80" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 18 任務 omp_read 14.528 s</title></rect>
+<text x="192" y="127" font-size="12" fill="#191919" text-anchor="end">agent 1</text>
+<rect x="200.00" y="110" width="11.54" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 0 讀入  15.525 s</title></rect>
+<rect x="211.54" y="110" width="22.46" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 0 decode  30.223 s</title></rect>
+<rect x="233.99" y="110" width="32.15" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 0 任務 omp_read 43.267 s</title></rect>
+<rect x="266.14" y="110" width="1.52" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 1 讀入  2.051 s</title></rect>
+<rect x="267.67" y="110" width="11.80" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 1 decode  15.881 s</title></rect>
+<rect x="279.47" y="110" width="24.77" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 1 任務 omp_read 33.339 s</title></rect>
+<rect x="304.24" y="110" width="2.17" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 2 讀入  2.926 s</title></rect>
+<rect x="306.41" y="110" width="31.32" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 2 decode  42.144 s</title></rect>
+<rect x="337.73" y="110" width="8.75" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 2 任務 omp_read 11.775 s</title></rect>
+<rect x="346.48" y="110" width="1.69" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 3 讀入  2.271 s</title></rect>
+<rect x="348.17" y="110" width="33.75" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 3 decode  45.419 s</title></rect>
+<rect x="381.92" y="110" width="8.92" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 3 任務 omp_read 12.010 s</title></rect>
+<rect x="390.84" y="110" width="1.74" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 4 讀入  2.343 s</title></rect>
+<rect x="392.58" y="110" width="33.98" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 4 decode  45.729 s</title></rect>
+<rect x="426.56" y="110" width="10.80" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 4 任務 omp_read 14.536 s</title></rect>
+<rect x="437.36" y="110" width="1.64" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 5 讀入  2.204 s</title></rect>
+<rect x="439.00" y="110" width="36.40" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 5 decode  48.993 s</title></rect>
+<rect x="475.40" y="110" width="17.85" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 5 任務 omp_read 24.025 s</title></rect>
+<rect x="493.25" y="110" width="1.81" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 6 讀入  2.431 s</title></rect>
+<rect x="495.06" y="110" width="72.97" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 6 decode  98.203 s</title></rect>
+<text x="531.5" y="127" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="568.03" y="110" width="33.97" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 6 任務 omp_read 45.710 s</title></rect>
+<rect x="602.00" y="110" width="1.53" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 7 讀入  2.061 s</title></rect>
+<rect x="603.53" y="110" width="88.81" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 7 decode  119.514 s</title></rect>
+<text x="647.9" y="127" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="692.33" y="110" width="9.76" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 7 任務 omp_read 13.140 s</title></rect>
+<rect x="702.10" y="110" width="1.53" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 8 讀入  2.063 s</title></rect>
+<rect x="703.63" y="110" width="51.69" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 8 decode  69.568 s</title></rect>
+<text x="729.5" y="127" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="755.32" y="110" width="14.46" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 8 任務 omp_read 19.464 s</title></rect>
+<rect x="769.79" y="110" width="1.38" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 9 讀入  1.859 s</title></rect>
+<rect x="771.17" y="110" width="47.95" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 9 decode  64.529 s</title></rect>
+<text x="795.1" y="127" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="819.12" y="110" width="12.05" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 9 任務 omp_read 16.220 s</title></rect>
+<rect x="831.17" y="110" width="1.88" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 10 讀入  2.532 s</title></rect>
+<rect x="833.05" y="110" width="43.78" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 10 decode  58.922 s</title></rect>
+<text x="854.9" y="127" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="876.83" y="110" width="12.95" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 10 任務 omp_write 17.431 s</title></rect>
+<rect x="889.78" y="110" width="2.57" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 11 讀入  3.458 s</title></rect>
+<rect x="892.35" y="110" width="96.87" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 11 decode  130.363 s</title></rect>
+<text x="940.8" y="127" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="989.22" y="110" width="17.96" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 11 任務 omp_write 24.173 s</title></rect>
+<rect x="1007.18" y="110" width="3.19" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 12 讀入  4.287 s</title></rect>
+<rect x="1010.37" y="110" width="25.93" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 12 decode  34.891 s</title></rect>
+<rect x="1036.29" y="110" width="15.96" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 12 任務 omp_read 21.476 s</title></rect>
+<rect x="1052.25" y="110" width="1.76" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 13 讀入  2.368 s</title></rect>
+<rect x="1054.01" y="110" width="30.38" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 13 decode  40.880 s</title></rect>
+<rect x="1084.39" y="110" width="11.60" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 13 任務 omp_read 15.607 s</title></rect>
+<text x="192" y="159" font-size="12" fill="#191919" text-anchor="end">agent 2</text>
+<rect x="200.00" y="142" width="16.50" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 0 讀入  22.208 s</title></rect>
+<rect x="216.50" y="142" width="20.37" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 0 decode  27.408 s</title></rect>
+<rect x="236.87" y="142" width="36.29" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 0 任務 omp_write 48.835 s</title></rect>
+<rect x="273.16" y="142" width="1.11" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 1 讀入  1.495 s</title></rect>
+<rect x="274.27" y="142" width="18.44" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 1 decode  24.820 s</title></rect>
+<rect x="292.71" y="142" width="15.85" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 1 任務 omp_write 21.331 s</title></rect>
+<rect x="308.56" y="142" width="2.91" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 2 讀入  3.923 s</title></rect>
+<rect x="311.47" y="142" width="17.57" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 2 decode  23.649 s</title></rect>
+<rect x="329.05" y="142" width="8.88" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 2 任務 omp_write 11.954 s</title></rect>
+<rect x="337.93" y="142" width="1.69" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 3 讀入  2.280 s</title></rect>
+<rect x="339.62" y="142" width="19.06" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 3 decode  25.651 s</title></rect>
+<rect x="358.68" y="142" width="11.68" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 3 任務 omp_write 15.716 s</title></rect>
+<rect x="370.36" y="142" width="2.18" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 4 讀入  2.935 s</title></rect>
+<rect x="372.54" y="142" width="163.33" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 4 decode  219.805 s</title></rect>
+<text x="454.2" y="159" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="535.87" y="142" width="0.89" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 4 任務 omp_write 1.196 s</title></rect>
+<rect x="536.76" y="142" width="1.19" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 5 讀入  1.602 s</title></rect>
+<rect x="537.95" y="142" width="154.65" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 5 decode  208.134 s</title></rect>
+<text x="615.3" y="159" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="692.60" y="142" width="0.79" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 5 任務 omp_write 1.060 s</title></rect>
+<rect x="693.39" y="142" width="1.37" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 6 讀入  1.846 s</title></rect>
+<rect x="694.76" y="142" width="159.46" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 6 decode  214.597 s</title></rect>
+<text x="774.5" y="159" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="854.22" y="142" width="0.79" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 6 任務 omp_write 1.060 s</title></rect>
+<rect x="855.01" y="142" width="1.41" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 7 讀入  1.891 s</title></rect>
+<rect x="856.41" y="142" width="156.52" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 7 decode  210.645 s</title></rect>
+<text x="934.7" y="159" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="1012.94" y="142" width="0.99" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 7 任務 omp_write 1.337 s</title></rect>
+<rect x="1013.93" y="142" width="1.80" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 8 讀入  2.418 s</title></rect>
+<rect x="1015.72" y="142" width="30.77" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 8 decode  41.412 s</title></rect>
+<rect x="1046.50" y="142" width="16.35" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 8 任務 omp_read 22.002 s</title></rect>
+<rect x="1062.85" y="142" width="1.45" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 9 讀入  1.948 s</title></rect>
+<rect x="1064.29" y="142" width="31.51" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 9 decode  42.404 s</title></rect>
+<rect x="1095.80" y="142" width="10.17" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 9 任務 omp_read 13.692 s</title></rect>
+<text x="192" y="191" font-size="12" fill="#191919" text-anchor="end">agent 3</text>
+<rect x="200.00" y="174" width="16.50" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 0 讀入  22.205 s</title></rect>
+<rect x="216.50" y="174" width="52.33" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 0 decode  70.430 s</title></rect>
+<text x="242.7" y="191" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="268.84" y="174" width="5.07" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 0 任務 omp_write 6.827 s</title></rect>
+<rect x="273.91" y="174" width="1.85" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 1 讀入  2.492 s</title></rect>
+<rect x="275.76" y="174" width="143.37" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 1 decode  192.946 s</title></rect>
+<text x="347.4" y="191" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="419.13" y="174" width="1.34" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 1 任務 omp_write 1.798 s</title></rect>
+<rect x="420.47" y="174" width="2.40" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 2 讀入  3.235 s</title></rect>
+<rect x="422.87" y="174" width="162.89" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 2 decode  219.216 s</title></rect>
+<text x="504.3" y="191" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="585.76" y="174" width="1.18" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 2 任務 omp_write 1.594 s</title></rect>
+<rect x="586.94" y="174" width="1.24" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 3 讀入  1.662 s</title></rect>
+<rect x="588.18" y="174" width="145.48" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 3 decode  195.787 s</title></rect>
+<text x="660.9" y="191" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="733.66" y="174" width="1.90" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 3 任務 omp_write 2.551 s</title></rect>
+<rect x="735.56" y="174" width="1.67" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 4 讀入  2.250 s</title></rect>
+<rect x="737.23" y="174" width="24.44" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 4 decode  32.891 s</title></rect>
+<rect x="761.67" y="174" width="12.16" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 4 任務 omp_write 16.366 s</title></rect>
+<rect x="773.83" y="174" width="3.57" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 5 讀入  4.801 s</title></rect>
+<rect x="777.40" y="174" width="70.24" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 5 decode  94.527 s</title></rect>
+<text x="812.5" y="191" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="847.63" y="174" width="10.19" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 5 任務 omp_write 13.710 s</title></rect>
+<rect x="857.82" y="174" width="1.76" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 6 讀入  2.363 s</title></rect>
+<rect x="859.58" y="174" width="35.77" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 6 decode  48.144 s</title></rect>
+<rect x="895.35" y="174" width="11.60" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 6 任務 omp_read 15.610 s</title></rect>
+<rect x="906.95" y="174" width="3.05" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 7 讀入  4.105 s</title></rect>
+<rect x="910.00" y="174" width="32.01" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 7 decode  43.082 s</title></rect>
+<rect x="942.01" y="174" width="13.21" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 7 任務 omp_read 17.780 s</title></rect>
+<rect x="955.22" y="174" width="2.65" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 8 讀入  3.572 s</title></rect>
+<rect x="957.88" y="174" width="29.89" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 8 decode  40.223 s</title></rect>
+<rect x="987.77" y="174" width="18.34" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 8 任務 omp_read 24.686 s</title></rect>
+<rect x="1006.11" y="174" width="4.26" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 9 讀入  5.731 s</title></rect>
+<rect x="1010.37" y="174" width="31.96" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 9 decode  43.014 s</title></rect>
+<rect x="1042.33" y="174" width="16.64" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 9 任務 omp_read 22.390 s</title></rect>
+<rect x="1058.97" y="174" width="1.97" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 10 讀入  2.658 s</title></rect>
+<rect x="1060.94" y="174" width="57.53" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 10 decode  77.421 s</title></rect>
+<text x="1089.7" y="191" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="1118.47" y="174" width="32.60" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 10 任務 omp_read 43.870 s</title></rect>
+<rect x="1151.07" y="174" width="1.02" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 11 讀入  1.366 s</title></rect>
+<rect x="1152.08" y="174" width="31.19" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 11 decode  41.976 s</title></rect>
+<rect x="1183.27" y="174" width="9.15" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 11 任務 omp_read 12.308 s</title></rect>
+<text x="192" y="223" font-size="12" fill="#191919" text-anchor="end">agent 4</text>
+<rect x="200.00" y="206" width="16.73" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 0 讀入  22.517 s</title></rect>
+<rect x="216.73" y="206" width="12.00" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 0 decode  16.144 s</title></rect>
+<rect x="228.73" y="206" width="28.16" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 0 任務 omp_read 37.892 s</title></rect>
+<rect x="256.88" y="206" width="0.99" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 1 讀入  1.330 s</title></rect>
+<rect x="257.87" y="206" width="5.62" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 1 decode  7.558 s</title></rect>
+<rect x="263.49" y="206" width="34.26" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 1 任務 omp_read 46.111 s</title></rect>
+<rect x="297.75" y="206" width="1.70" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 2 讀入  2.291 s</title></rect>
+<rect x="299.45" y="206" width="19.33" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 2 decode  26.017 s</title></rect>
+<rect x="318.79" y="206" width="11.60" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 2 任務 omp_write 15.613 s</title></rect>
+<rect x="330.39" y="206" width="1.41" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 3 讀入  1.895 s</title></rect>
+<rect x="331.80" y="206" width="17.70" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 3 decode  23.820 s</title></rect>
+<rect x="349.50" y="206" width="15.04" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 3 任務 omp_write 20.237 s</title></rect>
+<rect x="364.53" y="206" width="2.62" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 4 讀入  3.528 s</title></rect>
+<rect x="367.15" y="206" width="51.64" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 4 decode  69.495 s</title></rect>
+<text x="393.0" y="223" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="418.79" y="206" width="8.82" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 4 任務 omp_read 11.865 s</title></rect>
+<rect x="427.61" y="206" width="1.38" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 5 讀入  1.859 s</title></rect>
+<rect x="428.99" y="206" width="50.86" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 5 decode  68.444 s</title></rect>
+<text x="454.4" y="223" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="479.85" y="206" width="21.74" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 5 任務 omp_read 29.261 s</title></rect>
+<rect x="501.59" y="206" width="1.86" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 6 讀入  2.497 s</title></rect>
+<rect x="503.44" y="206" width="40.80" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 6 decode  54.909 s</title></rect>
+<rect x="544.25" y="206" width="14.71" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 6 任務 omp_write 19.797 s</title></rect>
+<rect x="558.96" y="206" width="1.45" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 7 讀入  1.948 s</title></rect>
+<rect x="560.40" y="206" width="60.02" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 7 decode  80.768 s</title></rect>
+<text x="590.4" y="223" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="620.42" y="206" width="14.82" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 7 任務 omp_write 19.939 s</title></rect>
+<rect x="635.23" y="206" width="2.73" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 8 讀入  3.676 s</title></rect>
+<rect x="637.97" y="206" width="44.02" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 8 decode  59.242 s</title></rect>
+<text x="660.0" y="223" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="681.99" y="206" width="10.24" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 8 任務 omp_read 13.783 s</title></rect>
+<rect x="692.23" y="206" width="1.59" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 9 讀入  2.135 s</title></rect>
+<rect x="693.81" y="206" width="50.59" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 9 decode  68.088 s</title></rect>
+<text x="719.1" y="223" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="744.41" y="206" width="0.50" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 9 任務 omp_read 0.315 s</title></rect>
+<rect x="744.64" y="206" width="2.27" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 10 讀入  3.056 s</title></rect>
+<rect x="746.91" y="206" width="21.84" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 10 decode  29.392 s</title></rect>
+<rect x="768.75" y="206" width="12.54" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 10 任務 omp_write 16.872 s</title></rect>
+<rect x="781.29" y="206" width="2.68" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 11 讀入  3.606 s</title></rect>
+<rect x="783.97" y="206" width="19.02" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 11 decode  25.602 s</title></rect>
+<rect x="802.99" y="206" width="19.72" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 11 任務 omp_write 26.541 s</title></rect>
+<rect x="822.71" y="206" width="2.51" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 12 讀入  3.377 s</title></rect>
+<rect x="825.22" y="206" width="29.88" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 12 decode  40.218 s</title></rect>
+<rect x="855.11" y="206" width="8.30" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 12 任務 omp_read 11.176 s</title></rect>
+<rect x="863.41" y="206" width="1.41" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 13 讀入  1.896 s</title></rect>
+<rect x="864.82" y="206" width="31.89" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 13 decode  42.913 s</title></rect>
+<rect x="896.71" y="206" width="10.20" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 13 任務 omp_read 13.729 s</title></rect>
+<rect x="906.91" y="206" width="2.87" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 14 讀入  3.858 s</title></rect>
+<rect x="909.78" y="206" width="170.09" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 14 decode  228.901 s</title></rect>
+<text x="994.8" y="223" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="1079.86" y="206" width="0.80" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 14 任務 omp_write 1.071 s</title></rect>
+<rect x="1080.66" y="206" width="1.35" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 15 讀入  1.822 s</title></rect>
+<rect x="1082.01" y="206" width="58.05" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 15 decode  78.117 s</title></rect>
+<text x="1111.0" y="223" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="1140.06" y="206" width="0.82" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 15 任務 omp_write 1.104 s</title></rect>
+<rect x="1140.88" y="206" width="0.81" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 16 讀入  1.086 s</title></rect>
+<rect x="1141.68" y="206" width="33.09" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 16 decode  44.536 s</title></rect>
+<rect x="1174.78" y="206" width="0.75" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 16 任務 omp_write 1.012 s</title></rect>
+<rect x="1175.53" y="206" width="0.81" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 17 讀入  1.086 s</title></rect>
+<rect x="1176.34" y="206" width="20.01" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 17 decode  26.929 s</title></rect>
+<rect x="1196.35" y="206" width="0.75" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 17 任務 omp_write 1.012 s</title></rect>
+<text x="192" y="255" font-size="12" fill="#191919" text-anchor="end">agent 5</text>
+<rect x="200.00" y="238" width="16.50" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 0 讀入  22.209 s</title></rect>
+<rect x="216.50" y="238" width="39.26" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 0 decode  52.840 s</title></rect>
+<rect x="255.77" y="238" width="36.97" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 0 任務 omp_write 49.752 s</title></rect>
+<rect x="292.74" y="238" width="1.58" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 1 讀入  2.124 s</title></rect>
+<rect x="294.31" y="238" width="101.64" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 1 decode  136.790 s</title></rect>
+<text x="345.1" y="255" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="395.96" y="238" width="10.82" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 1 任務 omp_write 14.559 s</title></rect>
+<rect x="406.77" y="238" width="2.28" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 2 讀入  3.073 s</title></rect>
+<rect x="409.06" y="238" width="35.56" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 2 decode  47.850 s</title></rect>
+<rect x="444.61" y="238" width="9.62" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 2 任務 omp_read 12.944 s</title></rect>
+<rect x="454.23" y="238" width="1.68" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 3 讀入  2.266 s</title></rect>
+<rect x="455.91" y="238" width="27.61" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 3 decode  37.152 s</title></rect>
+<rect x="483.52" y="238" width="22.06" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 3 任務 omp_read 29.690 s</title></rect>
+<rect x="505.58" y="238" width="2.62" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 4 讀入  3.520 s</title></rect>
+<rect x="508.20" y="238" width="48.62" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 4 decode  65.437 s</title></rect>
+<text x="532.5" y="255" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="556.82" y="238" width="12.10" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 4 任務 omp_write 16.291 s</title></rect>
+<rect x="568.93" y="238" width="1.43" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 5 讀入  1.920 s</title></rect>
+<rect x="570.35" y="238" width="35.11" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 5 decode  47.246 s</title></rect>
+<rect x="605.46" y="238" width="6.24" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 5 任務 omp_write 8.400 s</title></rect>
+<rect x="611.70" y="238" width="1.65" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 6 讀入  2.214 s</title></rect>
+<rect x="613.35" y="238" width="45.57" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 6 decode  61.333 s</title></rect>
+<text x="636.1" y="255" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="658.92" y="238" width="0.50" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 6 任務 omp_read 0.304 s</title></rect>
+<rect x="659.14" y="238" width="1.42" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 7 讀入  1.915 s</title></rect>
+<rect x="660.57" y="238" width="49.52" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 7 decode  66.649 s</title></rect>
+<text x="685.3" y="255" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="710.09" y="238" width="18.77" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 7 任務 omp_read 25.262 s</title></rect>
+<rect x="728.86" y="238" width="1.48" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 8 讀入  1.991 s</title></rect>
+<rect x="730.34" y="238" width="58.86" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 8 decode  79.218 s</title></rect>
+<text x="759.8" y="255" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="789.21" y="238" width="32.56" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 8 任務 omp_read 43.814 s</title></rect>
+<rect x="821.76" y="238" width="3.19" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 9 讀入  4.296 s</title></rect>
+<rect x="824.95" y="238" width="15.34" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 9 decode  20.649 s</title></rect>
+<rect x="840.30" y="238" width="13.47" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 9 任務 omp_write 18.133 s</title></rect>
+<rect x="853.77" y="238" width="1.68" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 10 讀入  2.255 s</title></rect>
+<rect x="855.45" y="238" width="16.86" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 10 decode  22.686 s</title></rect>
+<rect x="872.30" y="238" width="12.81" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 10 任務 omp_write 17.238 s</title></rect>
+<rect x="885.11" y="238" width="1.68" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 11 讀入  2.266 s</title></rect>
+<rect x="886.80" y="238" width="102.25" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 11 decode  137.610 s</title></rect>
+<text x="937.9" y="255" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="989.05" y="238" width="18.92" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 11 任務 omp_write 25.461 s</title></rect>
+<rect x="1007.97" y="238" width="3.55" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 12 讀入  4.777 s</title></rect>
+<rect x="1011.52" y="238" width="92.85" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 12 decode  124.962 s</title></rect>
+<text x="1057.9" y="255" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="1104.37" y="238" width="11.45" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 12 任務 omp_write 15.406 s</title></rect>
+<text x="192" y="287" font-size="12" fill="#191919" text-anchor="end">agent 6</text>
+<rect x="200.00" y="270" width="16.50" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 0 讀入  22.206 s</title></rect>
+<rect x="216.50" y="270" width="33.64" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 0 decode  45.268 s</title></rect>
+<rect x="250.14" y="270" width="69.83" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 0 任務 omp_read 93.981 s</title></rect>
+<text x="285.1" y="287" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">omp_read</text>
+<rect x="319.97" y="270" width="2.48" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 1 讀入  3.335 s</title></rect>
+<rect x="322.45" y="270" width="90.87" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 1 decode  122.294 s</title></rect>
+<text x="367.9" y="287" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="413.32" y="270" width="8.19" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 1 任務 omp_read 11.026 s</title></rect>
+<rect x="421.52" y="270" width="1.67" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 2 讀入  2.250 s</title></rect>
+<rect x="423.19" y="270" width="24.10" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 2 decode  32.428 s</title></rect>
+<rect x="447.28" y="270" width="10.41" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 2 任務 omp_read 14.004 s</title></rect>
+<rect x="457.69" y="270" width="1.87" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 3 讀入  2.511 s</title></rect>
+<rect x="459.56" y="270" width="20.90" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 3 decode  28.130 s</title></rect>
+<rect x="480.46" y="270" width="24.48" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 3 任務 omp_read 32.945 s</title></rect>
+<rect x="504.94" y="270" width="3.04" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 4 讀入  4.089 s</title></rect>
+<rect x="507.98" y="270" width="121.26" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 4 decode  163.196 s</title></rect>
+<text x="568.6" y="287" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="629.24" y="270" width="0.60" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 4 任務 omp_read 0.809 s</title></rect>
+<rect x="629.84" y="270" width="1.40" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 5 讀入  1.887 s</title></rect>
+<rect x="631.24" y="270" width="63.68" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 5 decode  85.703 s</title></rect>
+<text x="663.1" y="287" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="694.92" y="270" width="15.40" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 5 任務 omp_read 20.721 s</title></rect>
+<rect x="710.32" y="270" width="1.58" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 6 讀入  2.123 s</title></rect>
+<rect x="711.90" y="270" width="81.98" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 6 decode  110.323 s</title></rect>
+<text x="752.9" y="287" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="793.88" y="270" width="22.78" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 6 任務 omp_read 30.659 s</title></rect>
+<rect x="816.66" y="270" width="1.77" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 7 讀入  2.384 s</title></rect>
+<rect x="818.43" y="270" width="118.13" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 7 decode  158.978 s</title></rect>
+<text x="877.5" y="287" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="936.56" y="270" width="28.92" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 7 任務 omp_read 38.923 s</title></rect>
+<rect x="965.48" y="270" width="1.52" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 8 讀入  2.040 s</title></rect>
+<rect x="967.00" y="270" width="79.96" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 8 decode  107.607 s</title></rect>
+<text x="1007.0" y="287" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="1046.95" y="270" width="29.65" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 8 任務 omp_read 39.904 s</title></rect>
+<rect x="1076.61" y="270" width="2.07" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 9 讀入  2.783 s</title></rect>
+<rect x="1078.67" y="270" width="18.37" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 9 decode  24.718 s</title></rect>
+<rect x="1097.04" y="270" width="12.80" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 9 任務 omp_read 17.221 s</title></rect>
+<rect x="1109.84" y="270" width="1.35" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 10 讀入  1.818 s</title></rect>
+<rect x="1111.19" y="270" width="10.02" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 10 decode  13.489 s</title></rect>
+<rect x="1121.21" y="270" width="11.49" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 10 任務 omp_read 15.470 s</title></rect>
+<text x="192" y="319" font-size="12" fill="#191919" text-anchor="end">agent 7</text>
+<rect x="200.01" y="302" width="16.73" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 0 讀入  22.512 s</title></rect>
+<rect x="216.73" y="302" width="27.69" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 0 decode  37.260 s</title></rect>
+<rect x="244.42" y="302" width="44.48" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 0 任務 omp_read 59.861 s</title></rect>
+<rect x="288.90" y="302" width="2.20" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 1 讀入  2.958 s</title></rect>
+<rect x="291.10" y="302" width="54.61" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 1 decode  73.499 s</title></rect>
+<text x="318.4" y="319" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="345.71" y="302" width="13.76" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 1 任務 omp_read 18.523 s</title></rect>
+<rect x="359.47" y="302" width="2.66" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 2 讀入  3.586 s</title></rect>
+<rect x="362.14" y="302" width="41.18" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 2 decode  55.425 s</title></rect>
+<rect x="403.32" y="302" width="6.26" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 2 任務 omp_write 8.426 s</title></rect>
+<rect x="409.58" y="302" width="1.48" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 3 讀入  1.987 s</title></rect>
+<rect x="411.06" y="302" width="48.49" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 3 decode  65.263 s</title></rect>
+<text x="435.3" y="319" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="459.56" y="302" width="5.93" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 3 任務 omp_write 7.976 s</title></rect>
+<rect x="465.48" y="302" width="1.65" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 4 讀入  2.226 s</title></rect>
+<rect x="467.14" y="302" width="15.83" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 4 decode  21.309 s</title></rect>
+<rect x="482.97" y="302" width="27.78" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 4 任務 omp_write 37.390 s</title></rect>
+<rect x="510.75" y="302" width="2.70" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 5 讀入  3.632 s</title></rect>
+<rect x="513.45" y="302" width="19.54" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 5 decode  26.292 s</title></rect>
+<rect x="532.99" y="302" width="9.75" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 5 任務 omp_write 13.119 s</title></rect>
+<rect x="542.74" y="302" width="1.85" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 6 讀入  2.496 s</title></rect>
+<rect x="544.59" y="302" width="17.64" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 6 decode  23.740 s</title></rect>
+<rect x="562.23" y="302" width="13.99" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 6 任務 omp_write 18.834 s</title></rect>
+<rect x="576.23" y="302" width="1.61" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 7 讀入  2.163 s</title></rect>
+<rect x="577.83" y="302" width="19.74" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 7 decode  26.567 s</title></rect>
+<rect x="597.57" y="302" width="9.18" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 7 任務 omp_write 12.354 s</title></rect>
+<rect x="606.75" y="302" width="1.70" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 8 讀入  2.284 s</title></rect>
+<rect x="608.45" y="302" width="34.29" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 8 decode  46.145 s</title></rect>
+<rect x="642.74" y="302" width="8.73" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 8 任務 omp_read 11.743 s</title></rect>
+<rect x="651.46" y="302" width="1.50" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 9 讀入  2.024 s</title></rect>
+<rect x="652.97" y="302" width="30.79" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 9 decode  41.438 s</title></rect>
+<rect x="683.76" y="302" width="0.50" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 9 任務 omp_read 0.393 s</title></rect>
+<rect x="684.05" y="302" width="1.80" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 10 讀入  2.419 s</title></rect>
+<rect x="685.85" y="302" width="36.72" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 10 decode  49.421 s</title></rect>
+<rect x="722.57" y="302" width="10.66" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 10 任務 omp_write 14.350 s</title></rect>
+<rect x="733.23" y="302" width="1.56" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 11 讀入  2.099 s</title></rect>
+<rect x="734.79" y="302" width="41.40" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 11 decode  55.713 s</title></rect>
+<rect x="776.19" y="302" width="9.95" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 11 任務 omp_write 13.397 s</title></rect>
+<rect x="786.15" y="302" width="1.87" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 12 讀入  2.510 s</title></rect>
+<rect x="788.01" y="302" width="47.14" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 12 decode  63.440 s</title></rect>
+<text x="811.6" y="319" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="835.15" y="302" width="9.18" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 12 任務 omp_read 12.357 s</title></rect>
+<rect x="844.33" y="302" width="1.44" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 13 讀入  1.932 s</title></rect>
+<rect x="845.77" y="302" width="51.12" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 13 decode  68.791 s</title></rect>
+<text x="871.3" y="319" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="896.88" y="302" width="0.50" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 13 任務 omp_read 0.394 s</title></rect>
+<rect x="897.18" y="302" width="1.94" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 14 讀入  2.610 s</title></rect>
+<rect x="899.12" y="302" width="36.76" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 14 decode  49.478 s</title></rect>
+<rect x="935.88" y="302" width="6.51" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 14 任務 omp_write 8.765 s</title></rect>
+<rect x="942.39" y="302" width="1.58" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 15 讀入  2.122 s</title></rect>
+<rect x="943.97" y="302" width="45.25" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 15 decode  60.898 s</title></rect>
+<text x="966.6" y="319" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="989.22" y="302" width="13.26" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 15 任務 omp_write 17.845 s</title></rect>
+<rect x="1002.48" y="302" width="1.67" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 16 讀入  2.252 s</title></rect>
+<rect x="1004.15" y="302" width="28.03" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 16 decode  37.726 s</title></rect>
+<rect x="1032.19" y="302" width="10.19" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 16 任務 omp_read 13.713 s</title></rect>
+<rect x="1042.38" y="302" width="1.59" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 17 讀入  2.139 s</title></rect>
+<rect x="1043.96" y="302" width="21.71" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 17 decode  29.213 s</title></rect>
+<rect x="1065.67" y="302" width="12.53" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 17 任務 omp_read 16.859 s</title></rect>
+<text x="192" y="351" font-size="12" fill="#191919" text-anchor="end">agent 8</text>
+<rect x="200.01" y="334" width="16.73" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 0 讀入  22.512 s</title></rect>
+<rect x="216.73" y="334" width="24.12" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 0 decode  32.454 s</title></rect>
+<rect x="240.85" y="334" width="40.34" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 0 任務 omp_read 54.296 s</title></rect>
+<rect x="281.19" y="334" width="1.11" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 1 讀入  1.498 s</title></rect>
+<rect x="282.31" y="334" width="37.33" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 1 decode  50.235 s</title></rect>
+<rect x="319.63" y="334" width="0.50" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 1 任務 omp_read 0.343 s</title></rect>
+<rect x="319.89" y="334" width="2.33" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 2 讀入  3.136 s</title></rect>
+<rect x="322.22" y="334" width="104.17" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 2 decode  140.192 s</title></rect>
+<text x="374.3" y="351" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="426.39" y="334" width="12.89" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 2 任務 omp_write 17.352 s</title></rect>
+<rect x="439.28" y="334" width="3.40" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 3 讀入  4.574 s</title></rect>
+<rect x="442.68" y="334" width="103.72" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 3 decode  139.580 s</title></rect>
+<text x="494.5" y="351" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="546.40" y="334" width="18.29" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 3 任務 omp_write 24.618 s</title></rect>
+<rect x="564.69" y="334" width="3.34" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 4 讀入  4.496 s</title></rect>
+<rect x="568.03" y="334" width="45.31" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 4 decode  60.983 s</title></rect>
+<text x="590.7" y="351" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="613.35" y="334" width="18.39" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 4 任務 omp_read 24.755 s</title></rect>
+<rect x="631.74" y="334" width="5.97" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 5 讀入  8.039 s</title></rect>
+<rect x="637.71" y="334" width="37.23" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 5 decode  50.099 s</title></rect>
+<rect x="674.94" y="334" width="11.15" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 5 任務 omp_read 15.004 s</title></rect>
+<rect x="686.09" y="334" width="1.76" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 6 讀入  2.370 s</title></rect>
+<rect x="687.85" y="334" width="20.78" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 6 decode  27.961 s</title></rect>
+<rect x="708.63" y="334" width="10.94" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 6 任務 omp_read 14.717 s</title></rect>
+<rect x="719.56" y="334" width="1.48" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 7 讀入  1.993 s</title></rect>
+<rect x="721.04" y="334" width="26.51" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 7 decode  35.681 s</title></rect>
+<rect x="747.56" y="334" width="10.29" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 7 任務 omp_read 13.842 s</title></rect>
+<rect x="757.84" y="334" width="1.73" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 8 讀入  2.325 s</title></rect>
+<rect x="759.57" y="334" width="29.46" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 8 decode  39.647 s</title></rect>
+<rect x="789.03" y="334" width="20.68" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 8 任務 omp_read 27.830 s</title></rect>
+<rect x="809.71" y="334" width="2.30" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 9 讀入  3.099 s</title></rect>
+<rect x="812.01" y="334" width="28.96" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 9 decode  38.981 s</title></rect>
+<rect x="840.98" y="334" width="11.04" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 9 任務 omp_read 14.859 s</title></rect>
+<rect x="852.02" y="334" width="1.91" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 10 讀入  2.575 s</title></rect>
+<rect x="853.93" y="334" width="21.30" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 10 decode  28.669 s</title></rect>
+<rect x="875.23" y="334" width="12.77" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 10 任務 omp_write 17.192 s</title></rect>
+<rect x="888.01" y="334" width="1.81" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 11 讀入  2.438 s</title></rect>
+<rect x="889.82" y="334" width="25.41" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 11 decode  34.202 s</title></rect>
+<rect x="915.23" y="334" width="8.85" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 11 任務 omp_write 11.906 s</title></rect>
+<rect x="924.08" y="334" width="2.38" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 12 讀入  3.198 s</title></rect>
+<rect x="926.46" y="334" width="68.12" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 12 decode  91.677 s</title></rect>
+<text x="960.5" y="351" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="994.58" y="334" width="39.17" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 12 任務 omp_read 52.718 s</title></rect>
+<rect x="1033.75" y="334" width="1.53" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 13 讀入  2.053 s</title></rect>
+<rect x="1035.28" y="334" width="87.53" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 13 decode  117.800 s</title></rect>
+<text x="1079.0" y="351" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="1122.81" y="334" width="10.68" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 13 任務 omp_read 14.372 s</title></rect>
+<text x="192" y="383" font-size="12" fill="#191919" text-anchor="end">agent 9</text>
+<rect x="200.00" y="366" width="16.50" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 0 讀入  22.210 s</title></rect>
+<rect x="216.50" y="366" width="24.73" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 0 decode  33.278 s</title></rect>
+<rect x="241.23" y="366" width="44.30" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 0 任務 omp_read 59.619 s</title></rect>
+<rect x="285.53" y="366" width="1.03" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 1 讀入  1.386 s</title></rect>
+<rect x="286.56" y="366" width="45.23" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 1 decode  60.877 s</title></rect>
+<text x="309.2" y="383" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="331.80" y="366" width="0.50" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 1 任務 omp_read 0.343 s</title></rect>
+<rect x="332.05" y="366" width="1.56" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 2 讀入  2.093 s</title></rect>
+<rect x="333.61" y="366" width="22.03" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 2 decode  29.647 s</title></rect>
+<rect x="355.64" y="366" width="13.73" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 2 任務 omp_read 18.479 s</title></rect>
+<rect x="369.37" y="366" width="2.95" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 3 讀入  3.972 s</title></rect>
+<rect x="372.32" y="366" width="21.28" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 3 decode  28.639 s</title></rect>
+<rect x="393.60" y="366" width="10.37" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 3 任務 omp_read 13.959 s</title></rect>
+<rect x="403.97" y="366" width="1.69" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 4 讀入  2.278 s</title></rect>
+<rect x="405.66" y="366" width="21.43" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 4 decode  28.837 s</title></rect>
+<rect x="427.09" y="366" width="11.32" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 4 任務 omp_write 15.241 s</title></rect>
+<rect x="438.41" y="366" width="3.15" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 5 讀入  4.244 s</title></rect>
+<rect x="441.57" y="366" width="21.69" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 5 decode  29.185 s</title></rect>
+<rect x="463.25" y="366" width="9.24" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 5 任務 omp_write 12.436 s</title></rect>
+<rect x="472.50" y="366" width="1.84" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 6 讀入  2.479 s</title></rect>
+<rect x="474.34" y="366" width="25.18" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 6 decode  33.881 s</title></rect>
+<rect x="499.51" y="366" width="17.37" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 6 任務 omp_read 23.373 s</title></rect>
+<rect x="516.88" y="366" width="1.70" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 7 讀入  2.287 s</title></rect>
+<rect x="518.58" y="366" width="33.52" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 7 decode  45.105 s</title></rect>
+<rect x="552.10" y="366" width="18.37" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 7 任務 omp_read 24.717 s</title></rect>
+<rect x="570.46" y="366" width="2.74" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 8 讀入  3.687 s</title></rect>
+<rect x="573.20" y="366" width="16.91" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 8 decode  22.755 s</title></rect>
+<rect x="590.11" y="366" width="9.31" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 8 任務 omp_write 12.532 s</title></rect>
+<rect x="599.42" y="366" width="1.52" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 9 讀入  2.050 s</title></rect>
+<rect x="600.95" y="366" width="15.17" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 9 decode  20.410 s</title></rect>
+<rect x="616.11" y="366" width="16.47" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 9 任務 omp_write 22.164 s</title></rect>
+<rect x="632.58" y="366" width="5.13" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 10 讀入  6.908 s</title></rect>
+<rect x="637.71" y="366" width="26.31" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 10 decode  35.403 s</title></rect>
+<rect x="664.02" y="366" width="7.84" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 10 任務 omp_read 10.558 s</title></rect>
+<rect x="671.86" y="366" width="1.63" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 11 讀入  2.190 s</title></rect>
+<rect x="673.49" y="366" width="33.36" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 11 decode  44.900 s</title></rect>
+<rect x="706.86" y="366" width="10.56" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 11 任務 omp_read 14.218 s</title></rect>
+<rect x="717.42" y="366" width="1.84" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 12 讀入  2.481 s</title></rect>
+<rect x="719.26" y="366" width="28.97" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 12 decode  38.989 s</title></rect>
+<rect x="748.23" y="366" width="13.07" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 12 任務 omp_read 17.595 s</title></rect>
+<rect x="761.31" y="366" width="1.51" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 13 讀入  2.027 s</title></rect>
+<rect x="762.81" y="366" width="30.24" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 13 decode  40.697 s</title></rect>
+<rect x="793.05" y="366" width="26.29" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 13 任務 omp_read 35.380 s</title></rect>
+<rect x="819.34" y="366" width="1.75" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 14 讀入  2.360 s</title></rect>
+<rect x="821.10" y="366" width="38.48" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 14 decode  51.787 s</title></rect>
+<rect x="859.58" y="366" width="9.38" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 14 任務 omp_read 12.627 s</title></rect>
+<rect x="868.96" y="366" width="1.40" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 15 讀入  1.888 s</title></rect>
+<rect x="870.36" y="366" width="33.72" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 15 decode  45.374 s</title></rect>
+<rect x="904.08" y="366" width="0.50" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 15 任務 omp_read 0.394 s</title></rect>
+<rect x="904.37" y="366" width="1.52" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 16 讀入  2.043 s</title></rect>
+<rect x="905.89" y="366" width="46.54" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 16 decode  62.636 s</title></rect>
+<text x="929.2" y="383" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="952.43" y="366" width="10.72" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 16 任務 omp_read 14.427 s</title></rect>
+<rect x="963.15" y="366" width="1.43" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 17 讀入  1.928 s</title></rect>
+<rect x="964.58" y="366" width="41.56" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 17 decode  55.928 s</title></rect>
+<rect x="1006.14" y="366" width="10.74" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 17 任務 omp_read 14.456 s</title></rect>
+<rect x="1016.88" y="366" width="1.75" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 18 讀入  2.361 s</title></rect>
+<rect x="1018.64" y="366" width="16.64" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 18 decode  22.391 s</title></rect>
+<rect x="1035.28" y="366" width="17.06" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 18 任務 omp_write 22.953 s</title></rect>
+<rect x="1052.33" y="366" width="1.68" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 19 讀入  2.260 s</title></rect>
+<rect x="1054.01" y="366" width="18.60" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 19 decode  25.037 s</title></rect>
+<rect x="1072.61" y="366" width="9.85" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 19 任務 omp_write 13.250 s</title></rect>
+<text x="192" y="415" font-size="12" fill="#191919" text-anchor="end">agent 10</text>
+<rect x="200.00" y="398" width="16.73" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 0 讀入  22.513 s</title></rect>
+<rect x="216.73" y="398" width="12.71" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 0 decode  17.103 s</title></rect>
+<rect x="229.44" y="398" width="36.31" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 0 任務 omp_write 48.860 s</title></rect>
+<rect x="265.75" y="398" width="1.05" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 1 讀入  1.419 s</title></rect>
+<rect x="266.80" y="398" width="6.34" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 1 decode  8.530 s</title></rect>
+<rect x="273.14" y="398" width="29.98" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 1 任務 omp_write 40.350 s</title></rect>
+<rect x="303.12" y="398" width="3.04" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 2 讀入  4.095 s</title></rect>
+<rect x="306.17" y="398" width="90.68" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 2 decode  122.032 s</title></rect>
+<text x="351.5" y="415" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="396.84" y="398" width="9.30" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 2 任務 omp_read 12.517 s</title></rect>
+<rect x="406.14" y="398" width="2.68" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 3 讀入  3.609 s</title></rect>
+<rect x="408.82" y="398" width="38.46" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 3 decode  51.758 s</title></rect>
+<rect x="447.28" y="398" width="8.94" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 3 任務 omp_read 12.026 s</title></rect>
+<rect x="456.22" y="398" width="2.24" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 4 讀入  3.014 s</title></rect>
+<rect x="458.46" y="398" width="29.11" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 4 decode  39.171 s</title></rect>
+<rect x="487.57" y="398" width="20.56" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 4 任務 omp_read 27.669 s</title></rect>
+<rect x="508.13" y="398" width="1.52" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 5 讀入  2.041 s</title></rect>
+<rect x="509.64" y="398" width="36.76" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 5 decode  49.465 s</title></rect>
+<rect x="546.40" y="398" width="16.11" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 5 任務 omp_read 21.685 s</title></rect>
+<rect x="562.51" y="398" width="1.53" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 6 讀入  2.061 s</title></rect>
+<rect x="564.04" y="398" width="162.25" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 6 decode  218.353 s</title></rect>
+<text x="645.2" y="415" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="726.29" y="398" width="0.50" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 6 任務 omp_write 0.387 s</title></rect>
+<rect x="726.58" y="398" width="1.44" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 7 讀入  1.937 s</title></rect>
+<rect x="728.02" y="398" width="121.03" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 7 decode  162.887 s</title></rect>
+<text x="788.5" y="415" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="849.05" y="398" width="2.07" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 7 任務 omp_write 2.780 s</title></rect>
+<rect x="851.12" y="398" width="2.57" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 8 讀入  3.459 s</title></rect>
+<rect x="853.69" y="398" width="120.92" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 8 decode  162.740 s</title></rect>
+<text x="914.1" y="415" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="974.61" y="398" width="1.80" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 8 任務 omp_write 2.426 s</title></rect>
+<rect x="976.41" y="398" width="2.46" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 9 讀入  3.307 s</title></rect>
+<rect x="978.87" y="398" width="114.03" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 9 decode  153.465 s</title></rect>
+<text x="1035.9" y="415" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="1092.91" y="398" width="2.07" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 9 任務 omp_write 2.780 s</title></rect>
+<text x="192" y="447" font-size="12" fill="#191919" text-anchor="end">agent 11</text>
+<rect x="200.00" y="430" width="16.50" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 0 讀入  22.206 s</title></rect>
+<rect x="216.50" y="430" width="13.97" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 0 decode  18.807 s</title></rect>
+<rect x="230.48" y="430" width="43.75" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 0 任務 omp_read 58.876 s</title></rect>
+<rect x="274.23" y="430" width="1.67" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 1 讀入  2.250 s</title></rect>
+<rect x="275.90" y="430" width="9.53" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 1 decode  12.829 s</title></rect>
+<rect x="285.43" y="430" width="24.21" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 1 任務 omp_read 32.587 s</title></rect>
+<rect x="309.64" y="430" width="2.06" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 2 讀入  2.777 s</title></rect>
+<rect x="311.71" y="430" width="33.12" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 2 decode  44.569 s</title></rect>
+<rect x="344.83" y="430" width="14.76" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 2 任務 omp_read 19.860 s</title></rect>
+<rect x="359.58" y="430" width="2.80" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 3 讀入  3.766 s</title></rect>
+<rect x="362.38" y="430" width="36.66" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 3 decode  49.336 s</title></rect>
+<rect x="399.04" y="430" width="0.50" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 3 任務 omp_read 0.521 s</title></rect>
+<rect x="399.43" y="430" width="2.58" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 4 讀入  3.471 s</title></rect>
+<rect x="402.01" y="430" width="32.66" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 4 decode  43.960 s</title></rect>
+<rect x="434.67" y="430" width="9.83" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 4 任務 omp_read 13.227 s</title></rect>
+<rect x="444.50" y="430" width="1.50" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 5 讀入  2.014 s</title></rect>
+<rect x="446.00" y="430" width="31.79" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 5 decode  42.780 s</title></rect>
+<rect x="477.78" y="430" width="21.66" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 5 任務 omp_read 29.154 s</title></rect>
+<rect x="499.45" y="430" width="1.64" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 6 讀入  2.206 s</title></rect>
+<rect x="501.09" y="430" width="31.26" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 6 decode  42.067 s</title></rect>
+<rect x="532.34" y="430" width="10.62" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 6 任務 omp_read 14.298 s</title></rect>
+<rect x="542.97" y="430" width="2.75" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 7 讀入  3.702 s</title></rect>
+<rect x="545.72" y="430" width="22.84" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 7 decode  30.734 s</title></rect>
+<rect x="568.56" y="430" width="12.72" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 7 任務 omp_read 17.117 s</title></rect>
+<rect x="581.28" y="430" width="2.23" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 8 讀入  3.004 s</title></rect>
+<rect x="583.51" y="430" width="32.25" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 8 decode  43.402 s</title></rect>
+<rect x="615.76" y="430" width="15.89" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 8 任務 omp_write 21.379 s</title></rect>
+<rect x="631.64" y="430" width="6.07" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 9 讀入  8.169 s</title></rect>
+<rect x="637.71" y="430" width="30.01" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 9 decode  40.381 s</title></rect>
+<rect x="667.72" y="430" width="8.44" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 9 任務 omp_write 11.353 s</title></rect>
+<rect x="676.15" y="430" width="1.63" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 10 讀入  2.200 s</title></rect>
+<rect x="677.79" y="430" width="106.35" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 10 decode  143.124 s</title></rect>
+<text x="731.0" y="447" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="784.14" y="430" width="12.44" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 10 任務 omp_write 16.743 s</title></rect>
+<rect x="796.58" y="430" width="1.43" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 11 讀入  1.921 s</title></rect>
+<rect x="798.01" y="430" width="97.34" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 11 decode  131.005 s</title></rect>
+<text x="846.7" y="447" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="895.35" y="430" width="10.67" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 11 任務 omp_write 14.357 s</title></rect>
+<rect x="906.02" y="430" width="2.81" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 12 讀入  3.776 s</title></rect>
+<rect x="908.83" y="430" width="21.91" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 12 decode  29.484 s</title></rect>
+<rect x="930.73" y="430" width="8.75" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 12 任務 omp_read 11.780 s</title></rect>
+<rect x="939.49" y="430" width="1.51" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 13 讀入  2.029 s</title></rect>
+<rect x="940.99" y="430" width="26.32" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 13 decode  35.427 s</title></rect>
+<rect x="967.32" y="430" width="8.74" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 13 任務 omp_read 11.766 s</title></rect>
+<rect x="976.06" y="430" width="1.86" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 14 讀入  2.504 s</title></rect>
+<rect x="977.92" y="430" width="82.78" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 14 decode  111.399 s</title></rect>
+<text x="1019.3" y="447" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="1060.70" y="430" width="13.90" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 14 任務 omp_read 18.705 s</title></rect>
+<rect x="1074.60" y="430" width="2.34" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 15 讀入  3.155 s</title></rect>
+<rect x="1076.94" y="430" width="27.43" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 15 decode  36.914 s</title></rect>
+<rect x="1104.37" y="430" width="10.68" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 15 任務 omp_read 14.371 s</title></rect>
+<text x="192" y="479" font-size="12" fill="#191919" text-anchor="end">agent 12</text>
+<rect x="200.00" y="462" width="16.50" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 0 讀入  22.206 s</title></rect>
+<rect x="216.50" y="462" width="12.76" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 0 decode  17.168 s</title></rect>
+<rect x="229.26" y="462" width="29.21" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 0 任務 omp_write 39.312 s</title></rect>
+<rect x="258.47" y="462" width="1.02" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 1 讀入  1.374 s</title></rect>
+<rect x="259.49" y="462" width="4.76" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 1 decode  6.407 s</title></rect>
+<rect x="264.25" y="462" width="31.75" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 1 任務 omp_write 42.731 s</title></rect>
+<rect x="296.00" y="462" width="1.72" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 2 讀入  2.314 s</title></rect>
+<rect x="297.72" y="462" width="38.77" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 2 decode  52.171 s</title></rect>
+<rect x="336.49" y="462" width="10.69" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 2 任務 omp_read 14.387 s</title></rect>
+<rect x="347.18" y="462" width="2.14" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 3 讀入  2.875 s</title></rect>
+<rect x="349.32" y="462" width="34.09" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 3 decode  45.877 s</title></rect>
+<rect x="383.41" y="462" width="0.50" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 3 任務 omp_read 0.362 s</title></rect>
+<rect x="383.67" y="462" width="1.93" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 4 讀入  2.600 s</title></rect>
+<rect x="385.61" y="462" width="78.50" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 4 decode  105.639 s</title></rect>
+<text x="424.9" y="479" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="464.10" y="462" width="54.03" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 4 任務 omp_read 72.709 s</title></rect>
+<rect x="518.13" y="462" width="1.60" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 5 讀入  2.153 s</title></rect>
+<rect x="519.73" y="462" width="186.96" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 5 decode  251.605 s</title></rect>
+<text x="613.2" y="479" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="706.69" y="462" width="60.61" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 5 任務 omp_read 81.563 s</title></rect>
+<text x="737.0" y="479" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">omp_read</text>
+<rect x="767.29" y="462" width="1.46" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 6 讀入  1.966 s</title></rect>
+<rect x="768.75" y="462" width="44.93" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 6 decode  60.471 s</title></rect>
+<text x="791.2" y="479" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="813.69" y="462" width="13.89" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 6 任務 omp_read 18.694 s</title></rect>
+<rect x="827.58" y="462" width="1.42" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 7 讀入  1.910 s</title></rect>
+<rect x="829.00" y="462" width="47.65" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 7 decode  64.133 s</title></rect>
+<text x="852.8" y="479" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="876.65" y="462" width="14.02" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 7 任務 omp_read 18.865 s</title></rect>
+<rect x="890.67" y="462" width="2.36" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 8 讀入  3.172 s</title></rect>
+<rect x="893.03" y="462" width="24.30" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 8 decode  32.701 s</title></rect>
+<rect x="917.32" y="462" width="8.99" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 8 任務 omp_read 12.097 s</title></rect>
+<rect x="926.31" y="462" width="1.51" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 9 讀入  2.036 s</title></rect>
+<rect x="927.82" y="462" width="20.04" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 9 decode  26.965 s</title></rect>
+<rect x="947.86" y="462" width="11.83" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 9 任務 omp_read 15.923 s</title></rect>
+<rect x="959.69" y="462" width="1.73" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 10 讀入  2.327 s</title></rect>
+<rect x="961.42" y="462" width="20.02" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 10 decode  26.948 s</title></rect>
+<rect x="981.45" y="462" width="10.28" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 10 任務 omp_write 13.832 s</title></rect>
+<rect x="991.72" y="462" width="1.48" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 11 讀入  1.996 s</title></rect>
+<rect x="993.21" y="462" width="22.27" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 11 decode  29.967 s</title></rect>
+<rect x="1015.47" y="462" width="9.29" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 11 任務 omp_write 12.500 s</title></rect>
+<rect x="1024.76" y="462" width="1.63" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 12 讀入  2.197 s</title></rect>
+<rect x="1026.39" y="462" width="19.59" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 12 decode  26.358 s</title></rect>
+<rect x="1045.98" y="462" width="18.40" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 12 任務 omp_write 24.758 s</title></rect>
+<rect x="1064.38" y="462" width="1.52" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 13 讀入  2.043 s</title></rect>
+<rect x="1065.89" y="462" width="23.74" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 13 decode  31.955 s</title></rect>
+<rect x="1089.64" y="462" width="11.59" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 13 任務 omp_write 15.599 s</title></rect>
+<text x="192" y="511" font-size="12" fill="#191919" text-anchor="end">agent 13</text>
+<rect x="200.01" y="494" width="16.73" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 0 讀入  22.513 s</title></rect>
+<rect x="216.73" y="494" width="13.90" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 0 decode  18.704 s</title></rect>
+<rect x="230.63" y="494" width="39.05" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 0 任務 omp_read 52.552 s</title></rect>
+<rect x="269.68" y="494" width="1.02" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 1 讀入  1.376 s</title></rect>
+<rect x="270.70" y="494" width="10.16" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 1 decode  13.677 s</title></rect>
+<rect x="280.87" y="494" width="25.71" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 1 任務 omp_read 34.599 s</title></rect>
+<rect x="306.57" y="494" width="1.89" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 2 讀入  2.542 s</title></rect>
+<rect x="308.46" y="494" width="45.80" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 2 decode  61.633 s</title></rect>
+<text x="331.4" y="511" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="354.26" y="494" width="14.14" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 2 任務 omp_write 19.028 s</title></rect>
+<rect x="368.40" y="494" width="1.58" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 3 讀入  2.125 s</title></rect>
+<rect x="369.98" y="494" width="101.93" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 3 decode  137.183 s</title></rect>
+<text x="420.9" y="511" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="471.91" y="494" width="13.91" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 3 任務 omp_write 18.715 s</title></rect>
+<rect x="485.82" y="494" width="1.50" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 4 讀入  2.023 s</title></rect>
+<rect x="487.32" y="494" width="22.84" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 4 decode  30.732 s</title></rect>
+<rect x="510.16" y="494" width="12.83" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 4 任務 omp_write 17.272 s</title></rect>
+<rect x="522.99" y="494" width="2.67" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 5 讀入  3.590 s</title></rect>
+<rect x="525.66" y="494" width="21.29" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 5 decode  28.648 s</title></rect>
+<rect x="546.95" y="494" width="18.03" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 5 任務 omp_write 24.271 s</title></rect>
+<rect x="564.98" y="494" width="3.27" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 6 讀入  4.404 s</title></rect>
+<rect x="568.25" y="494" width="47.50" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 6 decode  63.932 s</title></rect>
+<text x="592.0" y="511" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="615.76" y="494" width="15.76" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 6 任務 omp_write 21.206 s</title></rect>
+<rect x="631.51" y="494" width="3.77" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 7 讀入  5.079 s</title></rect>
+<rect x="635.29" y="494" width="95.76" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 7 decode  128.879 s</title></rect>
+<text x="683.2" y="511" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="731.05" y="494" width="10.49" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 7 任務 omp_write 14.114 s</title></rect>
+<rect x="741.54" y="494" width="2.87" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 8 讀入  3.858 s</title></rect>
+<rect x="744.41" y="494" width="165.76" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 8 decode  223.072 s</title></rect>
+<text x="827.3" y="511" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="910.16" y="494" width="1.08" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 8 任務 omp_write 1.456 s</title></rect>
+<rect x="911.24" y="494" width="1.24" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 9 讀入  1.671 s</title></rect>
+<rect x="912.49" y="494" width="152.30" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 9 decode  204.960 s</title></rect>
+<text x="988.6" y="511" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="1064.78" y="494" width="2.10" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 9 任務 omp_write 2.829 s</title></rect>
+<rect x="1066.88" y="494" width="1.47" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 10 讀入  1.979 s</title></rect>
+<rect x="1068.35" y="494" width="68.41" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 10 decode  92.061 s</title></rect>
+<text x="1102.6" y="511" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="1136.76" y="494" width="1.33" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 10 任務 omp_write 1.792 s</title></rect>
+<rect x="1138.09" y="494" width="0.82" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 11 讀入  1.104 s</title></rect>
+<rect x="1138.91" y="494" width="31.84" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 11 decode  42.850 s</title></rect>
+<rect x="1170.75" y="494" width="1.08" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 11 任務 omp_write 1.456 s</title></rect>
+<text x="192" y="543" font-size="12" fill="#191919" text-anchor="end">agent 14</text>
+<rect x="200.00" y="526" width="16.50" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 0 讀入  22.205 s</title></rect>
+<rect x="216.50" y="526" width="8.10" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 0 decode  10.904 s</title></rect>
+<rect x="224.61" y="526" width="16.84" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 0 任務 omp_write 22.660 s</title></rect>
+<rect x="241.44" y="526" width="1.18" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 1 讀入  1.583 s</title></rect>
+<rect x="242.62" y="526" width="5.33" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 1 decode  7.168 s</title></rect>
+<rect x="247.95" y="526" width="40.39" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 1 任務 omp_write 54.355 s</title></rect>
+<rect x="288.33" y="526" width="1.79" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 2 讀入  2.407 s</title></rect>
+<rect x="290.12" y="526" width="43.24" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 2 decode  58.194 s</title></rect>
+<text x="311.7" y="543" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="333.37" y="526" width="5.59" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 2 任務 omp_write 7.527 s</title></rect>
+<rect x="338.96" y="526" width="1.80" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 3 讀入  2.417 s</title></rect>
+<rect x="340.75" y="526" width="47.25" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 3 decode  63.590 s</title></rect>
+<text x="364.4" y="543" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="388.00" y="526" width="5.49" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 3 任務 omp_write 7.384 s</title></rect>
+<rect x="393.49" y="526" width="1.62" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 4 讀入  2.175 s</title></rect>
+<rect x="395.11" y="526" width="101.46" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 4 decode  136.550 s</title></rect>
+<text x="445.8" y="543" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="496.57" y="526" width="17.48" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 4 任務 omp_write 23.528 s</title></rect>
+<rect x="514.05" y="526" width="1.55" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 5 讀入  2.080 s</title></rect>
+<rect x="515.60" y="526" width="103.44" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 5 decode  139.213 s</title></rect>
+<text x="567.3" y="543" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="619.04" y="526" width="15.70" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 5 任務 omp_write 21.131 s</title></rect>
+<rect x="634.74" y="526" width="3.22" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 6 讀入  4.335 s</title></rect>
+<rect x="637.97" y="526" width="13.62" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 6 decode  18.327 s</title></rect>
+<rect x="651.58" y="526" width="10.41" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 6 任務 omp_write 14.005 s</title></rect>
+<rect x="661.99" y="526" width="1.38" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 7 讀入  1.861 s</title></rect>
+<rect x="663.37" y="526" width="15.22" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 7 decode  20.484 s</title></rect>
+<rect x="678.59" y="526" width="9.18" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 7 任務 omp_write 12.356 s</title></rect>
+<rect x="687.77" y="526" width="1.82" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 8 讀入  2.454 s</title></rect>
+<rect x="689.60" y="526" width="76.15" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 8 decode  102.480 s</title></rect>
+<text x="727.7" y="543" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="765.75" y="526" width="43.55" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 8 任務 omp_read 58.616 s</title></rect>
+<rect x="809.30" y="526" width="1.62" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 9 讀入  2.181 s</title></rect>
+<rect x="810.92" y="526" width="133.22" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 9 decode  179.284 s</title></rect>
+<text x="877.5" y="543" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="944.14" y="526" width="10.80" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 9 任務 omp_read 14.535 s</title></rect>
+<rect x="954.94" y="526" width="2.94" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 10 讀入  3.953 s</title></rect>
+<rect x="957.88" y="526" width="103.75" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 10 decode  139.626 s</title></rect>
+<text x="1009.8" y="543" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="1061.63" y="526" width="13.27" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 10 任務 omp_write 17.858 s</title></rect>
+<rect x="1074.90" y="526" width="3.53" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 11 讀入  4.755 s</title></rect>
+<rect x="1078.43" y="526" width="51.50" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 11 decode  69.302 s</title></rect>
+<text x="1104.2" y="543" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="1129.93" y="526" width="9.82" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 11 任務 omp_write 13.211 s</title></rect>
+<text x="192" y="575" font-size="12" fill="#191919" text-anchor="end">agent 15</text>
+<rect x="200.00" y="558" width="16.50" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 0 讀入  22.206 s</title></rect>
+<rect x="216.50" y="558" width="27.83" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 0 decode  37.456 s</title></rect>
+<rect x="244.34" y="558" width="48.34" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 0 任務 omp_read 65.052 s</title></rect>
+<rect x="292.67" y="558" width="1.64" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 1 讀入  2.208 s</title></rect>
+<rect x="294.31" y="558" width="53.51" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 1 decode  72.017 s</title></rect>
+<text x="321.1" y="575" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="347.83" y="558" width="17.05" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 1 任務 omp_read 22.943 s</title></rect>
+<rect x="364.87" y="558" width="2.53" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 2 讀入  3.406 s</title></rect>
+<rect x="367.41" y="558" width="22.46" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 2 decode  30.233 s</title></rect>
+<rect x="389.87" y="558" width="9.58" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 2 任務 omp_read 12.889 s</title></rect>
+<rect x="399.45" y="558" width="2.81" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 3 讀入  3.783 s</title></rect>
+<rect x="402.26" y="558" width="24.83" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 3 decode  33.419 s</title></rect>
+<rect x="427.09" y="558" width="11.68" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 3 任務 omp_read 15.719 s</title></rect>
+<rect x="438.77" y="558" width="2.80" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 4 讀入  3.765 s</title></rect>
+<rect x="441.57" y="558" width="25.74" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 4 decode  34.638 s</title></rect>
+<rect x="467.31" y="558" width="13.93" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 4 任務 omp_read 18.741 s</title></rect>
+<rect x="481.23" y="558" width="1.43" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 5 讀入  1.930 s</title></rect>
+<rect x="482.67" y="558" width="22.15" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 5 decode  29.813 s</title></rect>
+<rect x="504.82" y="558" width="16.50" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 5 任務 omp_read 22.200 s</title></rect>
+<rect x="521.31" y="558" width="1.53" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 6 讀入  2.065 s</title></rect>
+<rect x="522.85" y="558" width="15.61" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 6 decode  21.007 s</title></rect>
+<rect x="538.46" y="558" width="12.17" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 6 任務 omp_write 16.383 s</title></rect>
+<rect x="550.63" y="558" width="1.46" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 7 讀入  1.969 s</title></rect>
+<rect x="552.10" y="558" width="14.23" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 7 decode  19.149 s</title></rect>
+<rect x="566.32" y="558" width="13.79" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 7 任務 omp_write 18.565 s</title></rect>
+<rect x="580.12" y="558" width="3.16" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 8 讀入  4.247 s</title></rect>
+<rect x="583.27" y="558" width="40.19" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 8 decode  54.092 s</title></rect>
+<rect x="623.47" y="558" width="14.27" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 8 任務 omp_write 19.202 s</title></rect>
+<rect x="637.74" y="558" width="1.61" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 9 讀入  2.164 s</title></rect>
+<rect x="639.34" y="558" width="92.62" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 9 decode  124.653 s</title></rect>
+<text x="685.7" y="575" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="731.97" y="558" width="11.07" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 9 任務 omp_write 14.903 s</title></rect>
+<rect x="743.04" y="558" width="2.30" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 10 讀入  3.091 s</title></rect>
+<rect x="745.34" y="558" width="15.29" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 10 decode  20.584 s</title></rect>
+<rect x="760.63" y="558" width="12.77" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 10 任務 omp_write 17.190 s</title></rect>
+<rect x="773.41" y="558" width="3.74" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 11 讀入  5.029 s</title></rect>
+<rect x="777.14" y="558" width="16.43" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 11 decode  22.106 s</title></rect>
+<rect x="793.57" y="558" width="20.97" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 11 任務 omp_write 28.225 s</title></rect>
+<rect x="814.54" y="558" width="1.93" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 12 讀入  2.603 s</title></rect>
+<rect x="816.48" y="558" width="58.08" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 12 decode  78.161 s</title></rect>
+<text x="845.5" y="575" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="874.55" y="558" width="12.59" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 12 任務 omp_write 16.937 s</title></rect>
+<rect x="887.14" y="558" width="1.55" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 13 讀入  2.090 s</title></rect>
+<rect x="888.69" y="558" width="73.58" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 13 decode  99.020 s</title></rect>
+<text x="925.5" y="575" font-size="11" fill="#ffffff" text-anchor="middle" pointer-events="none">decode</text>
+<rect x="962.27" y="558" width="59.51" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 13 任務 omp_write 80.090 s</title></rect>
+<rect x="1021.78" y="558" width="1.73" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 14 讀入  2.322 s</title></rect>
+<rect x="1023.51" y="558" width="27.02" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 14 decode  36.364 s</title></rect>
+<rect x="1050.53" y="558" width="16.98" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 14 任務 omp_read 22.849 s</title></rect>
+<rect x="1067.51" y="558" width="1.99" height="26" fill="#9e9e9e" stroke="#ffffff" stroke-width="0.6"><title>round 15 讀入  2.681 s</title></rect>
+<rect x="1069.50" y="558" width="28.40" height="26" fill="#257de0" stroke="#ffffff" stroke-width="0.6"><title>round 15 decode  38.219 s</title></rect>
+<rect x="1097.90" y="558" width="11.55" height="26" fill="#f47230" stroke="#ffffff" stroke-width="0.6"><title>round 15 任務 omp_read 15.540 s</title></rect>
+<rect x="200" y="641" width="14" height="14" fill="#9e9e9e"/>
+<text x="220" y="652" font-size="12" fill="#191919">讀入（prefill）</text>
+<rect x="335" y="641" width="14" height="14" fill="#257de0"/>
+<text x="355" y="652" font-size="12" fill="#191919">decode</text>
+<rect x="415" y="641" width="14" height="14" fill="#f47230"/>
+<text x="435" y="652" font-size="12" fill="#191919">任務（工具呼叫）</text>
+</svg>

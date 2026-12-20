@@ -138,7 +138,8 @@ tables/<N>/<workload>/    每個 cell 的表與時間紀錄
 results/                  speedup_15core.tsv：26 個預設 cell 各一列：實測與模擬時間、誤差與加速倍數（不含 10 個變體與比較用 cell）
 tests/                    自我測試（selftest.py）與介面測試（run_tests.py）
 docs/                     API.md、UI.md、TABLES.md（cell 資料夾裡每個檔的欄位，與模擬器怎麼用它們）、
-                          ENVIRONMENT.md（量測環境）、SOURCES.md（題庫與專案出處）
+                          ENVIRONMENT.md（量測環境）、SOURCES.md（題庫與專案出處）、
+                          workloads/（每種 workload 的特徵、時間軸圖與加速比的原因）
 ```
 
 ### Workload 與 cell
@@ -154,6 +155,9 @@ docs/                     API.md、UI.md、TABLES.md（cell 資料夾裡每個�
 
 不在預設清單、但存在的 10 個 cell：`repo-loop-a4`、`verilog-cpp-loop-mb32`、`omp8mem-byproblem` 與 `omp8comp-byproblem`（各 4 格）（比較用資料與變體；用 `python3 boxsim_api.py list --all` 列出、用 `boxsim_api.py run` 跑；終端機介面 `boxsim.py` 只列 26 個預設 cell，不能跑這幾個）。
 題庫與專案的出處與引用見 [docs/SOURCES.md](docs/SOURCES.md)；量測環境見 [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md)。
+
+每種 workload 的特徵數據、時間軸與運算資源的圖、15 核加速比的原因，各有一份說明：
+[verilog-loop](docs/workloads/verilog-loop.md)、[verilog-cpp-loop](docs/workloads/verilog-cpp-loop.md)、[repo-loop](docs/workloads/repo-loop.md)、[omp-loop](docs/workloads/omp-loop.md)、[omp8-loop](docs/workloads/omp8-loop.md)、[omp8mem-loop](docs/workloads/omp8mem-loop.md)、[omp8comp-loop](docs/workloads/omp8comp-loop.md)。
 
 ### 限制
 
