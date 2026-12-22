@@ -32,7 +32,7 @@
 | Verilator | Verilog 題的建置與模擬 | LGPL-3.0 或 Artistic-2.0 | 該專案的 `CITATION.cff`：<https://github.com/verilator/verilator> |
 | Yosys | Verilog 題的合成與數 cell | ISC | 來源頁沒有指定引用方式：<https://github.com/YosysHQ/yosys> |
 | llama.cpp（上游 commit `e95426f16982`，加上本專案量測用的修改） | 推論伺服器 | MIT | 來源頁沒有指定引用方式：<https://github.com/ggml-org/llama.cpp> |
-| 模型 Qwen3.8-Flash-Next（GGUF，Q4_K_M 量化） | 被量測的語言模型；這個 repo 不含模型檔 | 依模型發布頁 | 依模型發布頁 |
+| 模型 Qwen3.8-Flash-Next（GGUF，Q4_K_M 量化，分成 4 個檔） | 被量測的語言模型；這個 repo 不含模型檔 | 量化檔的發布頁標示 `qwen-community-1.0`（2026-12-22 查看） | 量化檔：<https://huggingface.co/bartowski/Qwen3.8-Flash-Next-GGUF>；原始模型：<https://huggingface.co/Qwen/Qwen3.8-Flash-Next> |
 | GCC（g++、OpenMP 執行庫） | C++ 題的編譯與執行 | GPL（含執行庫例外） | — |
 
 ## 引用條目
